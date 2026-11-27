@@ -518,10 +518,10 @@ Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 91
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libcurl4t64 | libcurl4, libjson-glib-1.0-0, pkexec | policykit-1
 Filename: ./desert-release-upgrader_6.0_all.deb
-Size: 23240
-MD5sum: 424cab5ef87e4f02d0e1700ae3720137
-SHA1: 88f9caeff73005e620e87165bd38dc0a9800a1e4
-SHA256: 82d69af9fe5aa1edff805817fc27f0ab9dd2a4e59732bb5a72a8b5358c1f1706
+Size: 23540
+MD5sum: 13011b724a58d057989c41397e97d185
+SHA1: fba6e2384c75932fce25b64fe900c769c5a16376
+SHA256: 2ee01acbfe288c44a515342fd2c6b2d7ad6de70ff31496756b0328cdde7d8530
 Section: admin
 Priority: optional
 Description: Graphical system release upgrader for DESERT OS Linux
