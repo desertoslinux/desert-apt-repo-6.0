@@ -534,14 +534,14 @@ Package: desert-settings
 Version: 6.0
 Architecture: all
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 14612
+Installed-Size: 14613
 Depends: python3, python3-gi, python3-ephem, libcairo2, libgtk-3-0, libglib2.0-0, plymouth
 Recommends: desert-release-upgrader
 Filename: ./desert-settings_6.0_all.deb
-Size: 5414732
-MD5sum: 3b024fa33a21d9772717eb082a440010
-SHA1: 1dfdcfe01f0b985371b0947a8845fcd530f662b3
-SHA256: db56ef60ac3b6c7e208fab68f47e859351272e0e0406b9a2a7554ce9725900b4
+Size: 5414780
+MD5sum: 01847dec01828db632835475a9b6aca5
+SHA1: d7b8fa7b140a71ba238d6f504633997d2245c7c1
+SHA256: 9582dafa903adb6bcd0d7fcd67c7feeafea7c1ca482a320e6b4c037ab34e09a1
 Section: utils
 Priority: extra
 Description: System settings center for DESERT OS
