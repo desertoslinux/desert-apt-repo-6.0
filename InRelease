@@ -1,0 +1,36 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: DESERT OS Software Repository
+Label: DESERT OS Software Repository
+Suite: resolute
+Codename: resolute
+Date: Fri, 27 Nov 2026 07:59:30 UTC
+Architectures: amd64
+Components: main
+Description: Official APT repository for DESERT OS Linux applications
+MD5Sum:
+ 290815a9e2c8f127154b94eb662d45b3 37652 Packages
+ 1f1da3fbac48cf69ac2554db07bd3243 13689 Packages.gz
+SHA1:
+ b760722ab3e071d15ec5329e94d394d5513f6b94 37652 Packages
+ 0aa6240c80abd2ae7ba699e2fd7dae4db63ca7aa 13689 Packages.gz
+SHA256:
+ 29fe525ee0bfe3c16d959da11006d667b03eb1989359dc31982abb856abe7aab 37652 Packages
+ 5f3bb5427eedf626aaf043e67ed5a61804c024720375b8267875c3bae43f8d0d 13689 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE+O6Hb01WHwV4xsjtue6rFacx3RIFAmsJOGIACgkQue6rFacx
+3RIGLg/5AROduT9iXGsotOUTAjniEZZVbb9yjNP7gxLo/eTMR/+X0BnJ3/aTp7xF
+UuyGhgDwpAr49ysp0e1w3QlCOFOmi08bMjR15Ru3UPEVbEE6XO9jZFH6Vhff4Os2
+Q6VcJ2AWDVqyF9E4LIZPZSCt0k18MRyN5SoEpR+o/NZZwrgutWL/62ELx+HZjF2d
+YBoqYacIOj714BgyUKfg6x57nslSIT0ese/fPT8Y4KQopX5ev40Haq+x+dhcXZsQ
+rYCHNr7LyByVwJxTI7dg9Lo7unkXaZoFpgKKmZLt/qo/j8+j8/HbUGGpPSdTPGbJ
+7xNW2IxY3ZZi2u0kyXwczCvngoTdjj9UcuSFNOYF4XzzqHKWxb2uitbuxN3OJEcs
+2AU8I+39YraJxmfRFmHTy475c0kUIA+2YFd4EVbS/ULqPrbGr4ISThWzGEHKWxOZ
+f9OZNYzwnqGMwE5kNEQrwN/DUfxvmBige27cqtfbygDe5ahQ72aRQu+o0D+EgFdh
+oveQbDl/jrt/xRWy4SsbrWWm/jWNMeXxcGQLUFJhPwAGly/kmQeMHq8D5WzMJ0Ih
+2lg4UehzHVpd9mLSv5A00oqtZLpR6BJIYOtBn3eiyGG9C/yTOVnpbu1ijy3BHzzA
+/VMKf5aZFsMsXs4c0IGk56FKYLLLAMjjIXJ7d2yq66GZHUlRg/o=
+=bBZ3
+-----END PGP SIGNATURE-----

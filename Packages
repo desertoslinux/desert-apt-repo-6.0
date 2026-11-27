@@ -1,0 +1,933 @@
+Package: base-files
+Version: 14ubuntu6.5desert6.0
+Architecture: amd64
+Essential: yes
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 466
+Pre-Depends: awk
+Depends: libc6 (>= 2.34), libcrypt1 (>= 1:4.4.10-10ubuntu3)
+Breaks: debian-security-support (<< 2019.04.25), initscripts (<< 2.88dsf-13.3), sendfile (<< 2.1b.20080616-5.2~), ubuntu-server (<< 1.453)
+Replaces: base, dpkg (<= 1.15.0), miscutils
+Provides: base, usr-is-merged
+Filename: ./base-files_14ubuntu6.5desert6.0_amd64.deb
+Size: 111458
+MD5sum: 07ef20fcf83f52fa30671020bb0e7946
+SHA1: 2d00ecd59a509bf54eb9d3197c75b91570ab4735
+SHA256: a1f07c1e5078b4c75696e3f10493469e719fd381fe5160853ad6c95cb91e33b8
+Section: admin
+Priority: required
+Multi-Arch: foreign
+Description: DESERT OS base system miscellaneous files
+ This package contains the basic filesystem hierarchy of a DESERT OS system, and
+ several important miscellaneous files, such as /etc/debian_version,
+ /etc/host.conf, /etc/issue, /etc/motd, /etc/profile, and others,
+ and the text of several common licenses in use on DESERT OS systems.
+
+Package: coreutils-from-uutils
+Version: 9.9.9-desert
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 9
+Filename: ./coreutils-from-uutils_9.9.9-desert_all.deb
+Size: 676
+MD5sum: 08c9ffcb0693b9380ce31c3a97670d0c
+SHA1: 392761ab70481014e86715f3ec2967e0b16e8a42
+SHA256: f001d3b1c911fd8479466ab31ec3fdb379c3e3a61512ff5b98527f0ee01d4db2
+Section: misc
+Priority: optional
+Multi-Arch: foreign
+Description: Dummy package for DESERT OS
+ This package is a placeholder to satisfy build-essential dependencies
+ without installing the actual Rust-based coreutils.
+
+Package: desert-app-plugins
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 148
+Filename: ./desert-app-plugins_6.0_all.deb
+Size: 33860
+MD5sum: 57dc666f3fef82a2710fdefc327e0468
+SHA1: faac5f964ace52b59f8567cadef7653fa85efd74
+SHA256: 0083ccdc1eeaa4fddab72b7e6ef7f0993ebcb07a4b60aa9da9d58daa28ac4a8c
+Section: x11
+Priority: optional
+Description: Plugins application launcher for panel XFCE
+  A lightweight and high-performance fullscreen application menu plugin
+  built with Vala and GTK3 for DESERT OS. Features RAM caching for instant
+  popup display, automatic desktop entry monitoring, smooth transparency,
+  and real-time application filtering.
+
+Package: desert-builder
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 19146
+Depends: coreutils, dialog, mkisofs | genisoimage, findutils, bash, passwd, sed, squashfs-tools, casper, rsync, mount, eject, libdebian-installer4, os-prober, user-setup, discover1 | discover, laptop-detect, syslinux, syslinux-common, isolinux, util-linux, dpkg-dev, python3:any (>= 3.3~), python3-gi, gir1.2-gtk-3.0, gir1.2-vte-2.91, plymouth-x11
+Filename: ./desert-builder_6.0_all.deb
+Size: 4207412
+MD5sum: 19bd3319367054b2d6ffc75dd0ddc5c4
+SHA1: a8f1dde7775b159f599d080481f5f3af6d2b3755
+SHA256: ad18176fce61643dac2d1882f3e58410cc8bf1b950f76d7ec38533696faed7b9
+Section: utils
+Priority: optional
+Description: GUI tool for creating a clean bootable system ISO image
+ desert-builder is a graphical utility designed to create a customized,
+ bootable Live CD/USB hybrid ISO image strictly from the system files
+ of the currently running OS.
+ .
+ It builds an entirely clean system environment by completely ignoring
+ all user-specific data, personal settings, home directories, logs,
+ and network configurations. The result is a fresh, redistributable
+ system image that contains only the core operating system files.
+ .
+ Developed specifically for DESERT OS Linux, it includes support for both
+ modern UEFI and legacy BIOS systems, alongside squashfs compression tuning.
+
+Package: desert-calculator
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 190
+Depends: python3
+Filename: ./desert-calculator_6.0_all.deb
+Size: 26888
+MD5sum: 71717d2076485d9dad61571930c5003d
+SHA1: 9a968f0e44c66c6e1ae9e93531fb6c2ea19e38f7
+SHA256: be109b34120ef061dac39b101159a670f9182e2787a76026b67c37f219df3931
+Section: x11
+Priority: optional
+Description: Fast and lightweight GTK3 calculator for DESERT OS
+ DESERT Calculator is a native C application featuring both basic
+ and scientific calculation modes. It includes a built-in history tracker,
+ clipboard support, and a modern UI optimized for the DESERT OS Linux
+ desktop environment.
+
+Package: desert-calendar
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 216
+Depends: python3
+Filename: ./desert-calendar_6.0_all.deb
+Size: 30874
+MD5sum: 665ce0836a4963f62e2f2c0efeed6713
+SHA1: 47d5d60cddfc8f314219890431ff5914edaf4cbf
+SHA256: 79f2f3258dc928bff9123ae1818a1b2d8a8eec6f9bdbc4007b78486934e2b7df
+Section: x11
+Priority: optional
+Description: Simple calendar
+ DESERT Calendar is a lightweight and intuitive calendar application designed
+ specifically for DESERT OS Linux. It provides a clean user interface to
+ navigate through months and years, manage personal schedules, and seamlessly
+ create, view, or delete local events with reminders.
+
+Package: desert-cleaner
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 74
+Depends: python3, python3-gi, gir1.2-gtk-3.0, libgsound0t64
+Recommends: desert-sounds
+Filename: ./desert-cleaner_6.0_all.deb
+Size: 23186
+MD5sum: 977c98e8a3aa4135e3a880f97882e192
+SHA1: 0f2dcb6ac5bef11c0d1584b0083804517f1f7032
+SHA256: e7938a3c23350c4c23361c845fd4082161701ade88a7e1ab310f8eda5a108d95
+Section: utils
+Priority: optional
+Description: Advanced system cleaning utility for DESERT OS Linux
+ desert-cleaner is a comprehensive system maintenance tool designed
+ specifically to free up disk space and optimize system performance.
+ .
+ Key features include:
+  * Clearing browser caches (Chromium, Firefox, Chrome, Brave, Opera, Yandex).
+  * Cleaning Flatpak application caches and removing unused runtimes.
+  * Clearing application caches, thumbnails, and temporary system files.
+  * Removing orphaned dependencies and leftover package configurations.
+  * Safely uninstalling old and unused Linux kernels.
+ .
+ Built natively for DESERT OS Linux, it provides a safe, efficient, and
+ user-friendly way to keep your operating system clean and responsive.
+
+Package: desert-clock
+Version: 6.0
+Architecture: amd64
+Maintainer: Kernitskiy Yaroslav
+Installed-Size: 35
+Depends: libc6 (>= 2.4), libsdl-gfx1.2-5 (>= 2.0.25), libsdl-ttf2.0-0, libsdl1.2debian (>= 1.2.11), libx11-6
+Filename: ./desert-clock_6.0_amd64.deb
+Size: 11900
+MD5sum: e2e7618928316890f32d2b74924231d8
+SHA1: bd3acfa12fdc5fd6c09c50a4ef060b9e9b5f4411
+SHA256: b95b546e6faa191d05fc950e6c9f0db61c49ee8e51e40f4bb047e3322f79218f
+Section: misc
+Priority: extra
+Description: Digital Clock Screensaver.
+
+Package: desert-cloud-master
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 148
+Depends: python3, python3-gi, gnome-keyring, libsecret-1-dev, rclone, python3-keyrings.alt
+Filename: ./desert-cloud-master_6.0_all.deb
+Size: 18782
+MD5sum: 81c72159fcb8c81395f61e7ec150f2f6
+SHA1: 7c3d84a5e0be8095d8ef9ddc64aa68ff1e87d05b
+SHA256: 4cfa7c8c9fa7530574a7e196668abc92fd2644101c55a7f2a435b02e60981f17
+Section: x11
+Priority: optional
+Description: Cloud storage management.
+
+Package: desert-control-center-plugins
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 369
+Depends: redshift
+Replaces: desert-search
+Filename: ./desert-control-center-plugins_6.0_all.deb
+Size: 82806
+MD5sum: bf3ce5d99bf7d3a1f1984126a3f31b4c
+SHA1: 4ee9b8bebabac77e936359efa3ad073e9de383f6
+SHA256: 70aa65d908e5263e7fc9e8a8474e61fdbedd077b7293cdd181d935b4efcfa11e
+Section: x11
+Priority: optional
+Description: Control Center panel plugin for XFCE desktop environment
+ A native, modern control center applet designed specifically for the XFCE
+ panel in DESERT OS. Provides quick access and management for network
+ connections (Wi-Fi/Ethernet), Bluetooth, Airplane mode, display brightness,
+ audio volume, active MPRIS media players, and system shortcuts with a
+ cohesive and polished look.
+ .
+ Features built-in Redshift integration with dedicated pop-up controls to adjust
+ color temperature and gamma brightness on the fly, offering customizable
+ presets (Daylight, Warm, Night) and quick settings reset capabilities.
+
+Package: desert-datetime-plugins
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 75
+Filename: ./desert-datetime-plugins_6.0_all.deb
+Size: 22918
+MD5sum: 4c0359a929b71b42149e6b7095adab41
+SHA1: 4add5deea50977299fa826f801b08e1b439fe879
+SHA256: ec500bcc922294a7e5355cc4fc5e9c78ffe5e52b50ed5bf6aba25e763791a40f
+Section: x11
+Priority: optional
+Description: Date and time panel plugin for XFCE
+ Modern and customizable date and time plugin for the XFCE desktop
+ environment. Provides an interactive clock display on the panel with
+ a feature-rich popup calendar, support for 12/24-hour time formats,
+ customizable date layouts, week numbers.
+
+Package: desert-deb-installer
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 156
+Depends: python3 (>= 3.5)
+Filename: ./desert-deb-installer_6.0_all.deb
+Size: 21432
+MD5sum: fc2de39c3c73b7450618f8b6ae8270ad
+SHA1: d6470d89915d5ea08d403d0d62a4f20d3a389cb2
+SHA256: 5dc3ad6c54a0ab31e67e43e01eb0ef80c4c1941f9c12638c7f57d4f0defedda8
+Section: utils
+Priority: optional
+Description: Working with deb packages.
+ DESERT Deb Installer is a graphical utility designed for DESERT OS Linux.
+ It provides a user-friendly GTK interface to easily install, upgrade,
+ reinstall, or safely downgrade local .deb packages.
+ .
+ Key features include:
+  * Automatic dependency checking and validation.
+  * User protection from system package manager locks.
+  * Safe privilege elevation via pkexec.
+  * Seamless integration with DESERT OS UI and notifications.
+
+Package: desert-disk-manager
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 64
+Depends: python3, python3-gi, gir1.2-gtk-3.0
+Filename: ./desert-disk-manager_6.0_all.deb
+Size: 17726
+MD5sum: e12dfdcd8a3c80773c91a0238bf378b1
+SHA1: eee7db2ae020340b6b114d8e41612922400653a0
+SHA256: fb02e885e1949a1760cf8a7f65b66633c9f8fd06b50c647b77b778a0599f6508
+Section: utils
+Priority: optional
+Description: System and disk status information.
+
+Package: desert-dynamic-cursor
+Version: 6.0
+Architecture: amd64
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 21
+Depends: libx11-6, xfconf
+Filename: ./desert-dynamic-cursor_6.0_all.deb
+Size: 3700
+MD5sum: 3aefe52b409ba5f5aad85992cc9d3282
+SHA1: f3baf907db4c89194a711a07609502c78bd808f8
+SHA256: 0860839088e9bc1b8dcc8fc98fc3c7375fe28775802b012c9efb66142e1c5fe4
+Section: x11
+Priority: optional
+Description: Dynamic cursor resizing utility on mouse shake
+ This utility monitors mouse pointer speed via X11 and dynamically
+ increases the cursor size when shaken.
+ It automatically integrates with the XFCE desktop environment by
+ adjusting Gtk/CursorThemeSize via xfconf.
+
+Package: desert-exec-bridge
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 32
+Depends: python3, python3-gi, gir1.2-gtk-3.0, libglib2.0-0
+Filename: ./desert-exec-bridge_6.0_all.deb
+Size: 8060
+MD5sum: b778900eea5f4d586a36bac6c3b4bc02
+SHA1: 79dd43721b195a77084917c20f06224ced985490
+SHA256: 253e3af369cd79d93b206258f406eb4fc43ab4e694b7eeed1255e3a444db655b
+Section: misc
+Priority: extra
+Description: Universal execution bridge.
+
+Package: desert-facetimehd
+Version: 6.0
+Architecture: amd64
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 467.1
+Depends: dkms (>= 2.1.0.0), libc6-dev, linux-headers-generic | linux-headers
+Filename: ./desert-facetimehd_6.0_amd64.deb
+Size: 472172
+MD5sum: 4b46d5003cba247046fbbf4d8c689d8d
+SHA1: 765873baf2dc38d8073056e9e7335bb854a6e6dd
+SHA256: dd5aa72bdb6e5455bdfdb7797272cde0fbd5c8c7ae2bc759054c137320ffa2a8
+Section: kernel
+Priority: optional
+Description: Broadcom Facetime HD Camera Driver for MacBook.
+
+Package: desert-global-menu-plugins
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 195
+Filename: ./desert-global-menu-plugins_6.0_all.deb
+Size: 45310
+MD5sum: 4e29261cd1d9a0967ab537aab0f76048
+SHA1: cac4df7ca13518f11c6e54d4af2d7c41b38cae75
+SHA256: f7273418f94109941ff303e69024aba01e70eaf9ef650cc4d6c68c37116222ae
+Section: x11
+Priority: optional
+Description: Global menu for panel XFCE.
+ This package provides a global menu plugin for the Xfce panel.
+ It exports application menus via D-Bus and displays them directly
+ on the panel, saving valuable vertical screen space and providing
+ a unified desktop experience.
+ .
+ Key features:
+  * Seamless integration with standard DBusMenu interfaces.
+  * Real-time active window tracking using Wnck.
+  * Fallback menu generation with standard window actions.
+  * Quick access to XDG user directories (Desktop, Downloads, etc.).
+ .
+ Designed and optimized for the DESERT OS Linux environment.
+
+Package: desert-image-writer
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 209
+Depends: python3
+Filename: ./desert-image-writer_6.0_all.deb
+Size: 61806
+MD5sum: 980b5aef4c373a28135b3247f21ee7b6
+SHA1: 429f1e06f2f88590267a9f23071f5b4093b8d16c
+SHA256: 324c87ab721884ee2cbdd725f7918cbed5a5b2db2eb5d748e0269b23dd8791b5
+Section: utils
+Priority: optional
+Description: Graphical utility to write ISO and IMG images to USB drives
+ DESERT Image Writer is a lightweight and reliable GTK3-based application
+ designed to safely burn operating system images onto removable storage
+ devices. It provides a clean, native interface for image deployment.
+ .
+ Features include:
+  * Automatic detection of removable USB drives using lsblk.
+  * Safe auto-unmounting of active partitions via udisksctl before writing.
+  * Reliable backend implementation utilizing the native 'dd' command.
+  * Real-time write progress bar mirroring the actual data transfer.
+  * Desktop notification integration (Notify) for process status and errors.
+  * Secured privilege elevation using pkexec only during the execution phase.
+
+Package: desert-installer
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 7397
+Depends: live-boot, live-tools, locales, python3-parted, gparted, python3-gi, gir1.2-gtk-3.0, python3-cairo, python3-defusedxml, python3-yaml, gettext-base, isoquery, librsvg2-common, parted, dosfstools, console-setup, btrfs-progs
+Filename: ./desert-installer_6.0_all.deb
+Size: 6388160
+MD5sum: 57008703da0210c7de326ee84beb6936
+SHA1: 3b364443cc67eca4135321eb89341f74b1b891bc
+SHA256: 159214d0d0aa5f9dae13d97e02974fd2fd3eef2518c72d47b0f93648e81364b5
+Section: utils
+Priority: extra
+Description: Graphical system installer for DESERT OS
+ DESERT Installer is the official system installation utility for
+ DESERT OS Linux. It provides a user-friendly graphical interface
+ built with GTK3 to guide users through the deployment process.
+ .
+ Key features include:
+  * Automated and manual disk partitioning
+  * Support for Ext4, Btrfs (with subvolumes), and LVM setups
+  * Full LUKS disk encryption integration
+  * UEFI and Legacy BIOS bootloader configuration
+  * Locale, timezone, and interactive keyboard layout setup
+  * User account and password strength validation
+ .
+ This package contains all necessary scripts and resources to
+ deploy DESERT OS from a live USB/CD environment to a local drive.
+
+Package: desert-keyboard-layout
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 1.4
+Filename: ./desert-keyboard-layout_6.0_all.deb
+Size: 1276
+MD5sum: e6e954a23aeae2df33129ad5f4769316
+SHA1: 08b57966100573482e83124c5e63be042e447741
+SHA256: 9bf4096253886e572588ec4e0bc40b92bee0f79140d0a6fe862f29a4493d72eb
+Section: x11
+Priority: optional
+Description: DESERT Keyboard Layout.
+
+Package: desert-lightdm
+Version: 6.0
+Architecture: amd64
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 12487
+Depends: liblightdm-gobject-1-0, python3, python3-gi, python3-pyqt5, pyqt5-dev, python3-pyinotify, libqt5webengine5, python3-pyqt5.qtwebengine, python3-ruamel.yaml, libxcb1, libx11-6, gir1.2-lightdm-1
+Replaces: lightdm-webkit-greeter
+Provides: lightdm-greeter
+Filename: ./desert-lightdm_6.0_amd64.deb
+Size: 2136214
+MD5sum: 6d5025403fed57d7ba077c6996c291a1
+SHA1: d1d4185e13c2566c046990a54b73680d332ac02e
+SHA256: 358935d06042f968d71e5750ca5bd3ceec981f98e20c42ce0acdff2d9623e00c
+Section: x11
+Priority: optional
+Description: Modern web-based LightDM greeter for DESERT OS
+ desert-lightdm is a customized, visually rich login screen designed
+ specifically for DESERT OS Linux. It utilizes web technologies
+ (HTML, CSS, JavaScript) rendered through PyQt5 WebEngine to provide
+ a seamless and interactive user experience.
+ .
+ Key features include:
+  * Dynamic video background support.
+  * Integrated on-screen keyboard (OSK).
+  * Multi-language localization.
+  * Intuitive session and user management.
+  * Smooth animations and frosted glass UI effects.
+
+Package: desert-menu-plugins
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 147
+Filename: ./desert-menu-plugins_6.0_all.deb
+Size: 35948
+MD5sum: fcdffb8e411f47acd4262a8c6d65e1a1
+SHA1: 9e6e164f451c174b4d97021684c5e7e7093784e2
+SHA256: bc8731aba667dbc98229d21a32a51a21c7ae09a3dddf6311074bb1666cbcd783
+Section: x11
+Priority: optional
+Description: Custom application menu and system plugins for XFCE panel
+ A feature-rich and lightweight panel plugin designed specifically for
+ the DESERT OS XFCE desktop environment. It provides a modern application
+ menu, quick system controls, live package update notifications, and an
+ integrated "About DESERT" system information dialog with hardware detection.
+
+Package: desert-mirror-optimizer
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 208
+Depends: python3, python3-gi, gir1.2-gtk-3.0, iputils-ping
+Filename: ./desert-mirror-optimizer_6.0_all.deb
+Size: 29580
+MD5sum: ebfb5e1adefd7a53130acbcbdc3a2f12
+SHA1: 4551a7d4de4a4eff94512bf06012f923cd3aa769
+SHA256: c2c1afb74320a264143d5da2bfd94cf409e2adafc63e1adbc98ba24a5c273b9e
+Section: x11
+Priority: optional
+Description: Graphical utility for selecting and testing Ubuntu mirrors
+ DESERT Mirror Optimizer automatically detects, pings, and benchmarks
+ available APT repository mirrors to find the fastest connection.
+ .
+ Features:
+  * Automatic country and region detection for Ubuntu mirrors
+  * Interactive mirror latency testing with real-time ping results
+  * One-click configuration update for /etc/apt/sources.list.d/ubuntu.sources
+  * Seamless integration with DESERT OS system monitoring services
+
+Package: desert-pen
+Version: 6.0
+Architecture: amd64
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 135
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.2.0) | libqt5gui5-gles (>= 5.2.0), libqt5network5 (>= 5.0.2), libqt5widgets5 (>= 5.0.2), libstdc++6 (>= 5.2), libqt5svg5, scrot
+Filename: ./desert-pen_6.0_amd64.deb
+Size: 59120
+MD5sum: 8bee552f24e67964fefbe595d6d3a552
+SHA1: 585e83877881001e414fef05c15c47675a1bea36
+SHA256: 72f136ce6355d7cf663acb919b471e50b6154bd70df2ea125e99f09210d649e2
+Section: education
+Priority: optional
+Description: Drawing on the screen.
+
+Package: desert-power-mode
+Version: 6.0
+Architecture: amd64
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 34
+Depends: power-profiles-daemon, libayatana-appindicator3-1, libgtk-3-0
+Filename: ./desert-power-mode_6.0_all.deb
+Size: 8352
+MD5sum: ad916de7849b47e23627c03eeb88229b
+SHA1: a073673a4358e19d7501595f4c657f0cad6d27ef
+SHA256: 1c9e037129a1cc5710179b2fd79de3eb5dc5421e447aff781e0237e504fb5f33
+Section: x11
+Priority: optional
+Description: Power profile mode indicator for DESERT OS
+ A native power profile selector and system tray indicator designed for
+ DESERT OS. Provides seamless switching between Performance, Balanced, and
+ Power Saver profiles directly via power-profiles-daemon integration.
+ .
+ Features real-time CPU energy preference management, dynamic status-colored
+ tray icons (Performance, Balanced, Power Saver), and native GTK3 integration.
+
+Package: desert-settings
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 14612
+Depends: python3, python3-gi, python3-ephem, libcairo2, libgtk-3-0, libglib2.0-0, plymouth
+Filename: ./desert-settings_6.0_all.deb
+Size: 5414756
+MD5sum: 8edf4d1003e0a1389e0906c9c16f1fd5
+SHA1: 009e4edae49a2476a61c45c3a561358c0a00bba3
+SHA256: ec6882e5a8ebd61abbc6bd2482eb23a9cfc6c35a10b7329be26edeccc367b71b
+Section: utils
+Priority: extra
+Description: System settings center for DESERT OS
+ desert-settings is a comprehensive, intuitive control center built
+ specifically for DESERT OS Linux. Written in Python and GTK3, it provides
+ a unified interface to easily manage core system configurations and customize
+ the XFCE desktop environment.
+ .
+ Key features include:
+  * System Info: View hardware, OS, and kernel details.
+  * Wallpapers: Manage static backgrounds and dynamic video wallpapers (mp4)
+    with Plymouth boot screen integration.
+  * Themes: One-click toggle between Light and Dark system modes, plus granular
+    control over GTK, Icon, Cursor, and Notification (notifyd) themes.
+  * Display & Fonts: Control brightness, UI scaling (DPI), font rendering
+    (hinting/subpixel), and element sizes (icons/cursors).
+  * Sound: Manage audio input/output devices and volume levels.
+  * Hot Corners: Configure automated actions for screen corners.
+  * Tweaks: Widgets, startup sound effects, dynamic workspaces,
+    and switch compositors (Picom/XFWM4) on the fly.
+
+Package: desert-snap-layouts
+Version: 6.0
+Architecture: amd64
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 37
+Depends: libc6, libgtk-3-0, libwnck-3-0, libgdk-pixbuf-2.0-0, libglib2.0-0, libx11-6, wmctrl, x11-utils
+Filename: ./desert-snap-layouts_6.0_amd64.deb
+Size: 9766
+MD5sum: 000bb4e1912ce41bb7faa3fa03159a6b
+SHA1: 8c2522ce3be090e4aaa7803e80baa57f6f19878e
+SHA256: 717e191f57a06068dddf7e04fd4fab16379ed02ae6b27a83b64b1efa96b0860d
+Section: x11
+Priority: optional
+Description: Smart window snapping assistant for DESERT OS
+ DESERT Snap Layouts is an intelligent window tiling and positioning
+ assistant designed specifically for XFCE desktop environment in DESERT OS.
+ .
+ Key features:
+  * Interactive snap layout selector popup triggered by hovering near window controls.
+  * Live visual preview of window placement on screen.
+  * Full awareness of dynamic workarea boundaries and XFCE panels.
+  * Accurate 10px margin calculations with native support for both CSD (GTK/GNOME)
+    and SSD (Xfwm4) window decorations.
+  * Automatic detection and ignoring of borderless custom application frames.
+  * High-performance lightweight core written natively in C.
+
+Package: desert-snapshots
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 96
+Depends: btrfs-progs, util-linux, gawk, libgtk-3-0, libglib2.0-0, pkexec, inotify-tools, rsync
+Filename: ./desert-snapshots_6.0_all.deb
+Size: 24678
+MD5sum: 3af887910e9049f197f57bcd3e112c44
+SHA1: aa93e1e18db6e936546d5a513eb21a2417efa3bc
+SHA256: 635a090ba09b63d69c2bb0f8788c6dd12cb34963efa8d3794930f30e04c4f7a9
+Section: utils
+Priority: optional
+Description: Native system snapshot manager for DESERT OS
+ DESERT Snapshots is a lightweight GTK3 graphical utility designed to safely
+ manage system snapshots. It automatically detects the root filesystem and
+ supports both BTRFS (via subvolumes) and ext4 (via rsync and hard links).
+ .
+ Key features include visual indication of the currently active system snapshot,
+ a safe restore architecture, and automatic integration with the GRUB
+ bootloader to ensure seamless system recovery for both file systems.
+
+Package: desert-software
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 387
+Depends: python3, python3-gi, python3-apt, gir1.2-gtk-3.0, gir1.2-appstream-1.0, gir1.2-pango-1.0, gir1.2-gdkpixbuf-2.0, flatpak
+Filename: ./desert-software_6.0_all.deb
+Size: 339564
+MD5sum: ef8e355011d25edef4d1de1a0605069a
+SHA1: 93cc8a1c41fd841a0db684325066faa43772c59e
+SHA256: cd7adff16dfed0e3f849af40aacad17bc0d4e6396d3e549d53f89e78517ad681
+Section: utils
+Priority: optional
+Description: Advanced Software Center for DESERT OS
+ A modern and fast graphical interface for managing system packages
+ and Flatpak applications. Specifically designed for DESERT OS,
+ providing a seamless experience for software installation,
+ removal, and updates.
+ .
+ Key features:
+  * Full integration with APT and AppStream.
+  * Native support for Flatpak applications.
+  * Dynamic localization support (gettext).
+  * Smooth UI transitions and category-based browsing.
+  * Real-time update monitoring.
+
+Package: desert-sounds
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 932
+Filename: ./desert-sounds_6.0_all.deb
+Size: 572806
+MD5sum: 8fc86ddb7ecfc91475a13f0ee32ac296
+SHA1: a60d63e343c4715e5f8aa489d5570b8da71f2c4f
+SHA256: 0212f5a9929ac1dc6c78766fc4c156a82a8a4b150d3b9e2b9219e2d149f91a22
+Section: x11
+Priority: optional
+Description: DESERT sounds themes.
+
+Package: desert-templates
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 39
+Filename: ./desert-templates_6.0_all.deb
+Size: 30270
+MD5sum: c6e1cffb31f5e25011fa58f7a8c103c5
+SHA1: 962c26daa157ca1ad70786b4d55753d014e5ac9d
+SHA256: ab96d36cc5d8d77f204a713aebd22991d4621f0b639c5fe5f66091cc93041ba6
+Section: x11
+Priority: optional
+Description: Copies file templates into the Templates folder.
+
+Package: desert-timezone
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 186
+Filename: ./desert-timezone_6.0_all.deb
+Size: 24686
+MD5sum: a620ae3f7e989b82d800c4b3f0686632
+SHA1: e6120ba5527591e7b0d501a0d456bde516302f1b
+SHA256: 6b89321becc5a7a35019b675d97ebe41ba72e3ad1e67826cb3985d2fe45c4211
+Section: x11
+Priority: optional
+Description: Settings timezone/language.
+
+Package: desert-touch
+Version: 6.0
+Architecture: amd64
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 419
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.2.4), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.68.0), libgtk-3-0 (>= 3.19.12), libinput10 (>= 0.21.0), libpugixml1v5 (>= 1.4), libstdc++6 (>= 11), libudev1 (>= 183), libx11-6, libxi6 (>= 2:1.2.99.4), libxrandr2 (>= 2:1.2.99.2), libxtst6
+Filename: ./desert-touch_6.0_amd64.deb
+Size: 134328
+MD5sum: 38d8d215987617aa32da29abdc29146f
+SHA1: e98dca86ca989176d2689b0ae7c64121687ae88a
+SHA256: e6b8d8e7d3c7970456ad2cc5da35deeba212c7c755eaf8d05aaf665eedea445e
+Section: misc
+Priority: optional
+Description: Gesture control.
+
+Package: desert-update-notifier
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 3
+Depends: aptitude, libnotify-bin, alsa-utils, gettext
+Filename: ./desert-update-notifier_6.0_all.deb
+Size: 3656
+MD5sum: b9f33b44e945070d52c6871940c520da
+SHA1: 60d4cf194bb21a8389360a1766638e1531f131d5
+SHA256: 32c6bc09819f4a42d5ce128fce7d70972ea0bcf674973a15bcdd8a25ff9a5496
+Section: x11
+Priority: optional
+Description: Update notification service.
+
+Package: desert-user-admin
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 212
+Filename: ./desert-user-admin_6.0_all.deb
+Size: 30292
+MD5sum: 0496282933c38b7e090625dc0ede36cb
+SHA1: 2e6ca35ae516a363e9f72d3671e8ddd8a5e57524
+SHA256: 13305c2f0579d768ef23c56013687eda20cdb31250c32fbe42653f2f45d72a26
+Section: x11
+Priority: optional
+Description: User account and group management utility for DESERT OS
+ Lightweight GTK3 graphical interface for managing system users, changing
+ user passwords, configuring privilege groups, and setting up autologin.
+ Specifically designed for DESERT OS XFCE desktop environment.
+
+Package: desert-weather-plugins
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 388
+Filename: ./desert-weather-plugins_6.0_all.deb
+Size: 238920
+MD5sum: 7d9ed50f19aa4195b7c563735f99f69e
+SHA1: d549c964daf09982c040854de190efe445275c39
+SHA256: 49c40c5a9d843db196d46f4148729c604f74e58b51caa233c43093432efd0a6b
+Section: x11
+Priority: optional
+Description: Plugins weather for panel XFCE
+ .
+ Key features include:
+  * Automatic location detection based on IP address with fallbacks for network
+    or connection errors.
+  * Live geographic search with a custom GtkHeaderBar integration for immediate
+    manual city configuration.
+  * Interactive expandable popup window showing current temperature, wind speed,
+    humidity, atmospheric pressure, and weather status icons.
+  * Multi-day extended forecast structure with detailed morning, noon, and evening
+    predictions.
+  * Full localization support with persistent GKeyFile configuration management
+    and metric/imperial unit toggling.
+
+Package: desert-welcome
+Version: 6.0
+Architecture: all
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 592
+Depends: python3
+Breaks: desert-welcome
+Filename: ./desert-welcome_6.0_all.deb
+Size: 390548
+MD5sum: b27b4dd3c5f12876846329ef53dec3df
+SHA1: ce285bb5f2576c948e1d4ce16b3d918d4e250119
+SHA256: 1b1d437bba7b5522dbf8f93a21ff98d8b23742ba82e2c59ad12349e4cf583670
+Section: utils
+Priority: optional
+Description: System setup at startup.
+
+Package: fingwit
+Version: 1.0.8-desert
+Architecture: all
+Maintainer: Linux Mint <root@linuxmint.com>
+Installed-Size: 382
+Depends: python3, python3-gi, python3-pam, python3-setproctitle, gir1.2-xapp-1.0 (>= 2.5.0), libpam-fprintd, dconf-gsettings-backend | gsettings-backend, libpam-fingwit (= 1.0.8-desert)
+Recommends: xapp-symbolic-icons
+Filename: ./fingwit_1.0.8-desert_all.deb
+Size: 41598
+MD5sum: 5b71550ec23607bd45213375bc15a15b
+SHA1: 5dc510ac92bdb4346a1acfc7ff5de8ade4ebda18
+SHA256: ddfc2d11b8145b8205a8a95a0e0391be4350b324784be70b84f06413b77cd982
+Section: misc
+Priority: optional
+Description: Fingerprint Configuration Tool
+ Utility application used to configure fingerprint authentication.
+
+Package: libgbinder
+Version: 1.1.43
+Architecture: amd64
+Maintainer: Slava Monich <slava.monich@jolla.com>
+Installed-Size: 176
+Depends: libglibutil (>= 1.0.52), libc6 (>= 2.34), libglib2.0-0t64 (>= 2.32.0)
+Filename: ./libgbinder_1.1.43_amd64.deb
+Size: 56398
+MD5sum: 97c54409f40fa9647590d3f34a9bf1e3
+SHA1: 86369a4b1a38b7db05453c5b04223ab3435b9ad7
+SHA256: d6f94797015206f5317dcfb666d06d79cb54eeaaa58c19b43af5f5e8c0398ae1
+Section: libs
+Priority: optional
+Description: Binder client library
+
+Package: libglibutil
+Version: 1.0.80
+Architecture: amd64
+Maintainer: Slava Monich <slava.monich@jolla.com>
+Installed-Size: 99
+Depends: libc6 (>= 2.14), libglib2.0-0t64 (>= 2.32.0)
+Filename: ./libglibutil_1.0.80_amd64.deb
+Size: 28570
+MD5sum: f8d2505d8f2354ac190655546e92fcc5
+SHA1: 55453f16c41b81d9aa366c0d07521e99e05a1eaf
+SHA256: 3fc7d38bf1c06c627c0a32ba2ccfcc56c0ff8ce254ea03f43d0a30de6a3cdb69
+Section: libs
+Priority: optional
+Description: Library of glib utilities
+
+Package: libpam-fingwit
+Source: fingwit
+Version: 1.0.8-desert
+Architecture: amd64
+Maintainer: Linux Mint <root@linuxmint.com>
+Installed-Size: 39
+Depends: libc6 (>= 2.14), libpam0g (>= 0.99.7.1), python3, python3-gi, fprintd
+Filename: ./libpam-fingwit_1.0.8-desert_amd64.deb
+Size: 5964
+MD5sum: 9b1244d14a27312481ebf14e828e3e13
+SHA1: 2c0b3043adcb97ded5b4d3421aa662f995bab764
+SHA256: bade6fc23d74ac04d76da30a4598297234ef9e88434cae70d05d86bbfe18d4e3
+Section: misc
+Priority: optional
+Description: Smart PAM module for fingerprint authentication
+ This PAM module is used in combination with pam_fprintd.so.
+ .
+  * It returns PAM_AUTHINFO_UNAVAIL when fprintd should be skipped (ssh sessions, login with encrypted home dirs..)
+  * It returns PAM_IGNORE when auth can be performed by fprintd.
+
+Package: neofetch
+Version: 6.0-desert
+Architecture: all
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 355
+Recommends: chafa, caca-utils, jp2a, libsixel-bin, w3m-img, pciutils
+Filename: ./neofetch_6.0-desert_all.deb
+Size: 69094
+MD5sum: d29722e514d19cb10ee4a3640036d1fd
+SHA1: acdcd8cea1e794806d7fde22df49eebbde7ba132
+SHA256: 7680d5c66c60a684b616ec1f462d239c71ac857efcdda5ff4d626971aabd80b2
+Section: utils
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://github.com/dylanaraps/neofetch
+Description: Shows Linux System Information with Distribution Logo.
+
+Package: os-prober
+Version: 1.84ubuntu1desert1
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 85
+Depends: grub-common, mount
+Recommends: util-linux (>> 2.37.2)
+Filename: ./os-prober_1.84ubuntu1desert1_amd64.deb
+Size: 12776
+MD5sum: 76876d2ddc0909c6cba270f08d884a2e
+SHA1: b014cfdcef2f3963459e9a30845d3ca22a0a2093
+SHA256: 54177654acedb347eac2c16923181aa1ec6626255c3b20203399df535baad312
+Section: utils
+Priority: optional
+Description: utility to detect other OSes on a set of drives
+ This package detects other OSes available on a system and outputs the
+ results in a generic machine-readable format.
+
+Package: python3-gbinder
+Source: gbinder-python
+Version: 1.3.1
+Architecture: amd64
+Maintainer: Eugenio Paolantonio (g7) <me@medesimo.eu>
+Installed-Size: 469
+Depends: libc6 (>= 2.14), libgbinder (>= 1.1.20), python3 (<< 3.15), python3 (>= 3.14~)
+Filename: ./python3-gbinder_1.3.1_amd64.deb
+Size: 141622
+MD5sum: 70223f05ad6993c4663e9d2d4f129937
+SHA1: fd6c1a6b9604b98657da8c416b51fcc4117a347d
+SHA256: 98c5e5003b0dbf8173dd8f63b75c340d0291c660dcc10f6f2d6e31cf67fa6c75
+Section: python
+Priority: optional
+Description: Cython extension module for C++ gbinder functions
+ This package contains a cython extension module for gbinder,
+ allowing to call gbinder from Python scripts.
+
+Package: waydroid
+Version: 6.0-desert1
+Architecture: all
+Maintainer: Erfan Abdi <erfangplus@gmail.com>
+Installed-Size: 364
+Depends: python3:any, lxc, python3-gbinder, python3-gi, gir1.2-gtk-3.0, python3-dbus, dbus, polkitd | policykit-1, pipewire-pulse | pulseaudio, iptables, weston
+Recommends: ca-certificates, cage
+Filename: ./waydroid_6.0_desert1_all.deb
+Size: 213856
+MD5sum: 288a9a42c472a4c6c82e5d5602f4618c
+SHA1: 63d289996dabb4e10db1a82dbc27089edd9d5237
+SHA256: 8b6a82c50b7614772829abb19c463f5e14a1cac3f52eec909942ab1325fc394b
+Section: misc
+Priority: optional
+Description: Android™ application support for XFCE/X11 (DESERT OS)
+ waydroid allows running a separate Android™ environment
+ confined to a LXC container, adapted for X11 via Weston
+
+Package: xdg-desktop-portal
+Version: 6.0-desert
+Architecture: amd64
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 2166
+Depends: bubblewrap, default-dbus-session-bus | dbus-session-bus, fuse3, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, init-system-helpers (>= 1.52), libc6 (>= 2.38), libfuse3-4 (>= 3.17.2), libgdk-pixbuf-2.0-0 (>= 2.30.1), libglib2.0-0t64 (>= 2.83.0), libgstreamer-plugins-base1.0-0 (>= 1.4.0), libgstreamer1.0-0 (>= 1.0.0), libgudev-1.0-0 (>= 146), libjson-glib-1.0-0 (>= 1.5.2), libpipewire-0.3-0t64 (>= 0.3.1), libsystemd0
+Recommends: librsvg2-common
+Filename: ./xdg-desktop-portal_6.0-desert_amd64.deb
+Size: 438030
+MD5sum: a5f7cd0b6d4e9b5cb11e81d19f1c4df7
+SHA1: 5ed7f0144b3b15ad08d28b4423f82bd0d50f6a47
+SHA256: 57ca2587a7bdf594f172f9d42819443af0ab077d770e3d2d11b084cffcea0929
+Section: admin
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://flatpak.github.io/xdg-desktop-portal/
+Description: Desktop integration portal for Flatpak for DESERT.
+
+Package: xfwm4
+Version: 4.20.0-desert
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 2996
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libepoxy0 (>= 1.5.2), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.5), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libstartup-notification0 (>= 0.7), libwnck-3-0 (>= 2.91.6), libx11-6 (>= 2:1.2.99.901), libxcomposite1 (>= 1:0.4.6), libxdamage1 (>= 1:1.1), libxext6 (>= 2:1.3.0), libxfce4ui-2-0 (>= 4.11.0), libxfce4util7 (>= 4.9.0), libxfconf-0-3 (>= 4.6.0), libxfixes3 (>= 1:4.0.1), libxinerama1 (>= 2:1.1.4), libxpresent1 (>= 1.0.1), libxrandr2 (>= 2:1.2.99.3), libxrender1 (>= 1:0.9.12), libxres1 (>= 2:1.2.1)
+Recommends: librsvg2-common
+Suggests: xfce4
+Provides: x-window-manager
+Filename: ./xfwm4_4.20.0-desert_amd64.deb
+Size: 1041676
+MD5sum: d11388b0305073a61ce10e2f36864621
+SHA1: 391ebdf35581434c0667f00d4d3c0567e26ac8bc
+SHA256: ba7a71ded2c74138893af8f0061748cf725ae02e5726fb01535b432ff8eb34ac
+Section: xfce
+Priority: optional
+Homepage: https://docs.xfce.org/xfce/xfwm4/start
+Description: window manager of the Xfce project
+ This package contains xfwm4 which is the window manager for Xfce4.  It is
+ designed to run with the rest of Xfce4 but makes a capable window manager
+ for GNOME or KDE.
+ .
+ Install xfwm4 if you want a small, resource saving window manager which
+ complies to the standards defined at http://www.freedesktop.org/. Without
+ xfce4 installed this only gives you a window manager not the full
+ environment.
+
