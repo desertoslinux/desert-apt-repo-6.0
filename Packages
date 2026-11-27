@@ -511,6 +511,25 @@ Description: Power profile mode indicator for DESERT OS
  Features real-time CPU energy preference management, dynamic status-colored
  tray icons (Performance, Balanced, Power Saver), and native GTK3 integration.
 
+Package: desert-release-upgrader
+Version: 6.0
+Architecture: amd64
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 91
+Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libcurl4t64 | libcurl4, libjson-glib-1.0-0, pkexec | policykit-1
+Filename: ./desert-release-upgrader_6.0_all.deb
+Size: 23240
+MD5sum: 424cab5ef87e4f02d0e1700ae3720137
+SHA1: 88f9caeff73005e620e87165bd38dc0a9800a1e4
+SHA256: 82d69af9fe5aa1edff805817fc27f0ab9dd2a4e59732bb5a72a8b5358c1f1706
+Section: admin
+Priority: optional
+Description: Graphical system release upgrader for DESERT OS Linux
+ DESERT OS System Upgrader is a native GTK3 utility that checks for new
+ major DESERT OS Linux releases, displays release notes, and safely upgrades
+ the system by switching APT repositories and running a full distribution
+ upgrade with automatic rollback on failure.
+
 Package: desert-settings
 Version: 6.0
 Architecture: all
