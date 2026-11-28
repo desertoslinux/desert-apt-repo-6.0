@@ -410,15 +410,15 @@ Package: desert-lightdm
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 12487
+Installed-Size: 27670
 Depends: liblightdm-gobject-1-0, python3, python3-gi, python3-pyqt5, pyqt5-dev, python3-pyinotify, libqt5webengine5, python3-pyqt5.qtwebengine, python3-ruamel.yaml, libxcb1, libx11-6, gir1.2-lightdm-1
 Replaces: lightdm-webkit-greeter
 Provides: lightdm-greeter
 Filename: ./desert-lightdm_6.0_amd64.deb
-Size: 2136214
-MD5sum: 6d5025403fed57d7ba077c6996c291a1
-SHA1: d1d4185e13c2566c046990a54b73680d332ac02e
-SHA256: 358935d06042f968d71e5750ca5bd3ceec981f98e20c42ce0acdff2d9623e00c
+Size: 27414210
+MD5sum: f81061698ecb9b5aa7847c7bd5261e22
+SHA1: e992c1f2d357326616ecee6754d865ee9333ff96
+SHA256: f7547f1ce41a9d00b4160b55c886dc163d573531443f74f4b00c0435b107e309
 Section: x11
 Priority: optional
 Description: Modern web-based LightDM greeter for DESERT OS
