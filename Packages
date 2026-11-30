@@ -538,10 +538,10 @@ Installed-Size: 14613
 Depends: python3, python3-gi, python3-ephem, libcairo2, libgtk-3-0, libglib2.0-0, plymouth
 Recommends: desert-release-upgrader
 Filename: ./desert-settings_6.0_all.deb
-Size: 5414780
-MD5sum: 01847dec01828db632835475a9b6aca5
-SHA1: d7b8fa7b140a71ba238d6f504633997d2245c7c1
-SHA256: 9582dafa903adb6bcd0d7fcd67c7feeafea7c1ca482a320e6b4c037ab34e09a1
+Size: 5414334
+MD5sum: 3b7c0df094c2f5943b29819b94a9578a
+SHA1: 7d43d15e45e25e5883681b14d248cecc4c4c1cf9
+SHA256: b8b44ed56f825aa91439e39585f59380e377947835bdc945d8738ef66a84d4a4
 Section: utils
 Priority: extra
 Description: System settings center for DESERT OS
