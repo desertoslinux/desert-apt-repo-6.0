@@ -615,13 +615,13 @@ Package: desert-software
 Version: 6.0
 Architecture: all
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 387
+Installed-Size: 433
 Depends: python3, python3-gi, python3-apt, gir1.2-gtk-3.0, gir1.2-appstream-1.0, gir1.2-pango-1.0, gir1.2-gdkpixbuf-2.0, flatpak
 Filename: ./desert-software_6.0_all.deb
-Size: 339564
-MD5sum: ef8e355011d25edef4d1de1a0605069a
-SHA1: 93cc8a1c41fd841a0db684325066faa43772c59e
-SHA256: cd7adff16dfed0e3f849af40aacad17bc0d4e6396d3e549d53f89e78517ad681
+Size: 385008
+MD5sum: 3638558cc9f17dd64e4d51683d22de6b
+SHA1: bd95b8a2c1a3151fee61516a6bf6c4c05d77fb12
+SHA256: 5ee0890e3970e3848a0743c35abf55b2efcd9e96c9a28ce848f5b26ddb37abc4
 Section: utils
 Priority: optional
 Description: Advanced Software Center for DESERT OS
