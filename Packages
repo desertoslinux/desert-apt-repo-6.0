@@ -756,14 +756,14 @@ Package: desert-welcome
 Version: 6.0
 Architecture: all
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 592
+Installed-Size: 229
 Depends: python3
 Breaks: desert-welcome
 Filename: ./desert-welcome_6.0_all.deb
-Size: 390548
-MD5sum: b27b4dd3c5f12876846329ef53dec3df
-SHA1: ce285bb5f2576c948e1d4ce16b3d918d4e250119
-SHA256: 1b1d437bba7b5522dbf8f93a21ff98d8b23742ba82e2c59ad12349e4cf583670
+Size: 63198
+MD5sum: c8b5c577e3ecc227c1aa2dc90f892cae
+SHA1: a7781aad5bf9a294cfc5ebfd92dbfe3e935a39da
+SHA256: b639f971ffc02f006b56a98d70cbe775519481d8ff9a15373519805b962d25c7
 Section: utils
 Priority: optional
 Description: System setup at startup.
