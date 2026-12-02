@@ -184,14 +184,14 @@ Package: desert-control-center-plugins
 Version: 6.0
 Architecture: all
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 369
+Installed-Size: 154
 Depends: redshift
 Replaces: desert-search
 Filename: ./desert-control-center-plugins_6.0_all.deb
-Size: 82806
-MD5sum: bf3ce5d99bf7d3a1f1984126a3f31b4c
-SHA1: 4ee9b8bebabac77e936359efa3ad073e9de383f6
-SHA256: 70aa65d908e5263e7fc9e8a8474e61fdbedd077b7293cdd181d935b4efcfa11e
+Size: 42840
+MD5sum: c1d69b5bd35b9f97253efdf26b8b1ec4
+SHA1: 393b84684cfaae20e7bcb5664b0a59ee1d549607
+SHA256: dff5574c9c43e1982de84cff790aa07fa8b7dd2681ab12ec6bd26593c12e2b5d
 Section: x11
 Priority: optional
 Description: Control Center panel plugin for XFCE desktop environment
