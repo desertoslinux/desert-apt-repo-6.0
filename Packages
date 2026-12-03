@@ -167,18 +167,28 @@ Description: Digital Clock Screensaver.
 
 Package: desert-cloud-master
 Version: 6.0
-Architecture: all
+Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 148
-Depends: python3, python3-gi, gnome-keyring, libsecret-1-dev, rclone, python3-keyrings.alt
+Installed-Size: 223
+Depends: libc6, libgtk-3-0 | libgtk-3-0t64, libglib2.0-0 | libglib2.0-0t64, libnotify4, rclone, fuse3 | fuse, libglib2.0-bin, procps
+Recommends: notification-daemon | xfce4-notifyd | dunst
 Filename: ./desert-cloud-master_6.0_all.deb
-Size: 18782
-MD5sum: 81c72159fcb8c81395f61e7ec150f2f6
-SHA1: 7c3d84a5e0be8095d8ef9ddc64aa68ff1e87d05b
-SHA256: 4cfa7c8c9fa7530574a7e196668abc92fd2644101c55a7f2a435b02e60981f17
-Section: x11
+Size: 28042
+MD5sum: e21b40370fa1c6badaab36904f5d60ba
+SHA1: 43def1cd8939f0ba2f2ec33504fdcf82be22a812
+SHA256: f7f968bc499167c2496129944e521ef834124c24ad8d06a6fcf0d0dbad78e863
+Section: utils
 Priority: optional
-Description: Cloud storage management.
+Description: Cloud storage manager for DESERT OS Linux
+ DESERT Cloud Master is a lightweight GTK3 graphical utility for configuring,
+ mounting, and managing cloud storage services via rclone.
+ .
+ Key features:
+  * Easy OAuth setup for Google Drive, OneDrive, Dropbox, and Yandex Disk.
+  * One-click mounting and unmounting as local folders with VFS caching.
+  * Automatic desktop autostart management for mounted cloud drives.
+  * Quick access to mounted folders and real-time connection status.
+  * Built-in localization for 14 languages with gettext (.mo) support.
 
 Package: desert-control-center-plugins
 Version: 6.0
@@ -230,10 +240,10 @@ Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 286
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, apt, dpkg, pkexec | policykit-1, procps
 Filename: ./desert-deb-installer_6.0_all.deb
-Size: 36046
-MD5sum: 074397e7d535c5b2d58b63fc714fd121
-SHA1: 1132b37d274d62854a322902580a72ed1ea1bb0b
-SHA256: ac3cfcc9d4d01b48ecbf34b01443a78fbddbed1f049848b99e355ac9d92f41b6
+Size: 35348
+MD5sum: 50638bf2b23856ef0151b73aac86c642
+SHA1: 2cb34d1a1c1c5f3dec6eb90ac223eda1016e0e10
+SHA256: 6f2a00e42ab6c1ee37ed8a5b770bc9d7a4c5ed9dbda440ce01a9c25b9ad90bc4
 Section: utils
 Priority: optional
 Description: Graphical installer for local .deb packages
@@ -250,18 +260,24 @@ Description: Graphical installer for local .deb packages
 
 Package: desert-disk-manager
 Version: 6.0
-Architecture: all
+Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 64
-Depends: python3, python3-gi, gir1.2-gtk-3.0
+Installed-Size: 115
+Depends: libc6 (>= 2.34), libgtk-3-0 (>= 3.24), libglib2.0-0 (>= 2.66), libnotify4 (>= 0.7), util-linux, xdg-utils
+Recommends: gparted
 Filename: ./desert-disk-manager_6.0_all.deb
-Size: 17726
-MD5sum: e12dfdcd8a3c80773c91a0238bf378b1
-SHA1: eee7db2ae020340b6b114d8e41612922400653a0
-SHA256: fb02e885e1949a1760cf8a7f65b66633c9f8fd06b50c647b77b778a0599f6508
+Size: 27442
+MD5sum: 9eb77cd99dea011a57ccc6e7ad9c8c11
+SHA1: 3d245b80f95837c7082d1b37aa89491d76762d49
+SHA256: 92aa924218990e07ea6d13a025bbae8d33ea4e053e4ff75461959c8746c23e57
 Section: utils
 Priority: optional
-Description: System and disk status information.
+Description: System and disk status and mount manager for DESERT OS Linux
+ Graphical utility for viewing disk usage and managing storage devices in
+ DESERT OS Linux. Displays usage indicators for user and system directories,
+ internal drives, and removable media, allows mounting and unmounting
+ volumes, configuring startup mounting in /etc/fstab, and launching GParted
+ to format disks.
 
 Package: desert-dynamic-cursor
 Version: 6.0
@@ -340,15 +356,15 @@ Description: Global menu for panel XFCE.
 
 Package: desert-image-writer
 Version: 6.0
-Architecture: all
+Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 209
-Depends: python3
+Installed-Size: 299
+Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libjson-glib-1.0-0, util-linux, udisks2, coreutils, pkexec | policykit-1
 Filename: ./desert-image-writer_6.0_all.deb
-Size: 61806
-MD5sum: 980b5aef4c373a28135b3247f21ee7b6
-SHA1: 429f1e06f2f88590267a9f23071f5b4093b8d16c
-SHA256: 324c87ab721884ee2cbdd725f7918cbed5a5b2db2eb5d748e0269b23dd8791b5
+Size: 70860
+MD5sum: ef2ff713eef561afa4501e51f00d8baa
+SHA1: 307097eefdb77fe26311fceb4e76f93ee987d30a
+SHA256: 58ec4ca240bcfb73af457b3940407809d9eb03e689dd1bd95722f5fe776bb038
 Section: utils
 Priority: optional
 Description: Graphical utility to write ISO and IMG images to USB drives
@@ -357,12 +373,12 @@ Description: Graphical utility to write ISO and IMG images to USB drives
  devices. It provides a clean, native interface for image deployment.
  .
  Features include:
-  * Automatic detection of removable USB drives using lsblk.
-  * Safe auto-unmounting of active partitions via udisksctl before writing.
-  * Reliable backend implementation utilizing the native 'dd' command.
-  * Real-time write progress bar mirroring the actual data transfer.
-  * Desktop notification integration (Notify) for process status and errors.
-  * Secured privilege elevation using pkexec only during the execution phase.
+  - Automatic detection of removable USB drives using lsblk and GIO.
+  - Safe auto-unmounting of active partitions via udisksctl before writing.
+  - Reliable backend implementation utilizing the native 'dd' command.
+  - Real-time write progress bar with speed indicator and cancel support.
+  - Drag-and-drop support for ISO and IMG files with drive size validation.
+  - Secured privilege elevation using pkexec only during the execution phase.
 
 Package: desert-installer
 Version: 6.0
