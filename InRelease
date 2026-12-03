@@ -5,32 +5,32 @@ Origin: DESERT OS Software Repository
 Label: DESERT OS Software Repository
 Suite: resolute
 Codename: resolute
-Date: Thu, 03 Dec 2026 09:18:32 UTC
+Date: Thu, 03 Dec 2026 09:27:55 UTC
 Architectures: amd64
 Components: main
 Description: Official APT repository for DESERT OS Linux applications
 MD5Sum:
- ffbb0f574cce836c852dcc14407431f6 39426 Packages
- d7d962f761019d35bfdece472df53c78 14247 Packages.gz
+ 7ee2fcbef65ce239797f9ee96522e77f 39426 Packages
+ b95fd03fb94391b5e6a379b877ae177c 14246 Packages.gz
 SHA1:
- 84793bca3a24f14a77597b1bdd3d6edb4be746a8 39426 Packages
- 00d8d6138e6fc5bc046b23dcd8c48b6c6e4c17ab 14247 Packages.gz
+ 85bfc086f799e32a1a69705057a3d94d54c2fe2b 39426 Packages
+ 0aa04b528288a30d0f01f9ed14fc0ebb39ea7133 14246 Packages.gz
 SHA256:
- 8fde66e41351f3cb328c3e825121bf816ccf7fa5ad154f662f118ebad1bdb813 39426 Packages
- a0fa8e2406a5c3881b0696902ba004eed5af48ba86768cdc7e8a3e42c66db391 14247 Packages.gz
+ 61489542dd3cd8c7b869a0af6f19961f18416f61b6effecbdde62007edffd505 39426 Packages
+ fd848ae915646cda5b6a6d918e1aabcc305fb753a9ad657624f8dfb27aca2199 14246 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE+O6Hb01WHwV4xsjtue6rFacx3RIFAmsRM+gACgkQue6rFacx
-3RJ3BRAAqplpPBWCIayOEkgzoNKtVaEeStbniKUrnWx01Vm5HoyIZ8ch+4miJ9jm
-07mCPBZiMV+P6WQO0PXf2HNXt/Ij17mddBzE46cOSmEzbxxw3PbhQZF77F6+3HO7
-i3YWEmi2Y/E/k+pXtHOdT0XeyOBouFItf0Sr3K+vo2lPVbYWwX7mVhGMmkDaWHtt
-Ag9Nc/R+5FCNVVMW8OIYUVcu2S6N6YgEf6AkUYm6RANx6HnQ9GmNoO6CWnx1AtXR
-PonFsdi7lZpHHsBFbMY/E3sK25J9jxy1BkS5Eu3JIuo8Urq1cfDVMtpNJf34acyz
-LsEZDprp2f5C6CNxNnICVCD7fdQTQ/LibvIcWjSWwNP/fv/OMxoOSdDx90teI/Si
-jyg4ts2qbFj6B5+QmHZCQXmlffcW1bo0qmMeVrydrOcPcB3G5XAmIsDqgAKxh2DY
-o8i3C87IKwF9nh61a7+ft46sPWBdvTAUKwfb/RqWOawqnIoUKH9jTrcwIpvcnEJb
-5fkrqF9bieLHH5Y598llOQMFFKr2QSZrmb49rpuLaMmTc94eJJeSapox++xoJ4qI
-DSfHmtJzopDVOyXdwu96+4W3606DgCbPgWw3Bs6Cjq8HHPnQLgW+cxBF3ZqFpgVh
-yc7gztCdAahIkpkf2lvA98Z7L5rMC3n3IbfRVACrL5IryIU1+OM=
-=kWL5
+iQIzBAEBCgAdFiEE+O6Hb01WHwV4xsjtue6rFacx3RIFAmsRNhsACgkQue6rFacx
+3RK6cg/9GWW3teXnNdHqeiGdZ4mMWzDVR8lrPCGEbFEKKB5+AyUSV6MY+QZf67kQ
+Ell/0IRCf4O/Pz9WriiseaRHbEQymC5gVa5ynabJHG0w22feX53ecwmIxpxZNR4Q
+jA3SH91jw7mbK+FpUYWrDKwdiHGT1zjvP4T0lr3kP7KrGN0RDo6Qwnjf5v9bDYto
+G+hmDRXIibpYgtpMBywPQyddncMUdN8Fzry8dBsN4GWPhI2yBef6a4GVxk/lZLuz
+C8sX0Sp5BpIOZZB3mdvfMZy7whzSFt+psBk6sREyNYYGsToEer6Cz9+Nb9FiLb7t
+OVY8ngcWuwlqJ+nxn5hA4SeEAgMs5pWqZT5dT6+mXNz3bPWRFmeBpeGb6KFEqnlU
+8qkorGH4opobl7CE8wGFQFzUYzsOCcLdw+FPehtAgPr0uhVcYQyK8wreN3C3qfqo
+T0sgrCoSjzDWVauEy3qehObZ0VETAvikjE0msXOMyFmiRDjPQs+F0f7h5CqWxshy
+Qvye0tgN13CaAex33ixJYApr0xtXhEjbupVkgZpFZ40oCZ1JuxLrHwl+pqtv4JUk
+4zYNUiuwpJLQlNre1BXog/biOxPW17FQ10ocej+VmkwEDXNMEuXw9q90WRB46NW8
+97c8lk5uHJ1PDUsQy/NJIwntkLdqicpcImK5uHVDPKk9C7EFZqQ=
+=3w3k
 -----END PGP SIGNATURE-----

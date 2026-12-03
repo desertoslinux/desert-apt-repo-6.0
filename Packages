@@ -230,10 +230,10 @@ Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 286
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, apt, dpkg, pkexec | policykit-1, procps
 Filename: ./desert-deb-installer_6.0_all.deb
-Size: 36044
-MD5sum: b1c99b56d18e928ce2531c23ba91b128
-SHA1: 3672ae97f718dcab396d2ff6597f94e4cbac87a9
-SHA256: 720c0d804e9e5fa864010749f224f22222ace750512a20c443d01675276e1822
+Size: 36046
+MD5sum: 074397e7d535c5b2d58b63fc714fd121
+SHA1: 1132b37d274d62854a322902580a72ed1ea1bb0b
+SHA256: ac3cfcc9d4d01b48ecbf34b01443a78fbddbed1f049848b99e355ac9d92f41b6
 Section: utils
 Priority: optional
 Description: Graphical installer for local .deb packages
