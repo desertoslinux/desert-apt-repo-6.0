@@ -225,27 +225,28 @@ Description: Date and time panel plugin for XFCE
 
 Package: desert-deb-installer
 Version: 6.0
-Architecture: all
+Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 156
-Depends: python3 (>= 3.5)
+Installed-Size: 286
+Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, apt, dpkg, pkexec | policykit-1, procps
 Filename: ./desert-deb-installer_6.0_all.deb
-Size: 21432
-MD5sum: fc2de39c3c73b7450618f8b6ae8270ad
-SHA1: d6470d89915d5ea08d403d0d62a4f20d3a389cb2
-SHA256: 5dc3ad6c54a0ab31e67e43e01eb0ef80c4c1941f9c12638c7f57d4f0defedda8
+Size: 36044
+MD5sum: b1c99b56d18e928ce2531c23ba91b128
+SHA1: 3672ae97f718dcab396d2ff6597f94e4cbac87a9
+SHA256: 720c0d804e9e5fa864010749f224f22222ace750512a20c443d01675276e1822
 Section: utils
 Priority: optional
-Description: Working with deb packages.
+Description: Graphical installer for local .deb packages
  DESERT Deb Installer is a graphical utility designed for DESERT OS Linux.
  It provides a user-friendly GTK interface to easily install, upgrade,
  reinstall, or safely downgrade local .deb packages.
  .
  Key features include:
-  * Automatic dependency checking and validation.
-  * User protection from system package manager locks.
-  * Safe privilege elevation via pkexec.
-  * Seamless integration with DESERT OS UI and notifications.
+  - Native launch with Drag-and-Drop support.
+  - Automatic dependency checking and validation.
+  - User protection from system package manager locks.
+  - Safe privilege elevation via pkexec and live installation log.
+  - Seamless integration with DESERT OS UI and notifications.
 
 Package: desert-disk-manager
 Version: 6.0
@@ -666,17 +667,28 @@ Description: Copies file templates into the Templates folder.
 
 Package: desert-timezone
 Version: 6.0
-Architecture: all
+Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 186
+Installed-Size: 286
+Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, systemd, locales, accountsservice, pkexec, language-selector-common, apt
 Filename: ./desert-timezone_6.0_all.deb
-Size: 24686
-MD5sum: a620ae3f7e989b82d800c4b3f0686632
-SHA1: e6120ba5527591e7b0d501a0d456bde516302f1b
-SHA256: 6b89321becc5a7a35019b675d97ebe41ba72e3ad1e67826cb3985d2fe45c4211
+Size: 35764
+MD5sum: d2a128b72642295c842e1f9aae95d15e
+SHA1: 13b882fdd8e2cf49ce6b4e4c346d4f05dac834c3
+SHA256: 085b8caa14efd9cbf0a68cef82fdb9059659d6241977acf91c9a98ead5b398b2
 Section: x11
 Priority: optional
-Description: Settings timezone/language.
+Description: Timezone, clock, and system language manager for DESERT OS
+ .
+ Key features:
+  * Live clock with date, active timezone, and UTC offset display.
+  * Fast searchable timezone selector powered by systemd-timedated.
+  * One-click automatic time synchronization (NTP) toggle.
+  * Intuitive language manager with human-readable native locale names.
+  * Seamless installation of new locales and missing translation packages,
+    as well as safe removal of unused language packs.
+  * Built-in localization across 13 languages and asynchronous pkexec
+    execution that keeps the interface responsive.
 
 Package: desert-touch
 Version: 6.0
