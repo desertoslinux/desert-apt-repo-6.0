@@ -5,32 +5,32 @@ Origin: DESERT OS Software Repository
 Label: DESERT OS Software Repository
 Suite: resolute
 Codename: resolute
-Date: Sun, 06 Dec 2026 20:49:09 UTC
+Date: Sun, 06 Dec 2026 20:49:56 UTC
 Architectures: amd64
 Components: main
 Description: Official APT repository for DESERT OS Linux applications
 MD5Sum:
  7e078b5500c5685b1bf3c43c58287bda 41462 Packages
- 457d9e49f289b1aeffed505f7cb42939 14818 Packages.gz
+ 31ce57d70a0fc145643a0f13f2b474a3 14818 Packages.gz
 SHA1:
  f08d1bbd2dad8f2fbf9459e6a9776fa252645664 41462 Packages
- dd17715e3e50c73d5a2cfb619e59dd0134aa842b 14818 Packages.gz
+ 910aa9de8dce1cdae767d6857e79973ce3526b39 14818 Packages.gz
 SHA256:
  da84e4226699119567d29bfda04a0afacae1c6579007462f04af75eb6f190a2c 41462 Packages
- 14b32257fb98dda6dcbb08b8f36c42148fcdc70622a7737f54d33d4304b763d1 14818 Packages.gz
+ a1f9daa931296af6ccae97366490c5cc7fb5573eb74c13a13c9d0a79b57526c6 14818 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE+O6Hb01WHwV4xsjtue6rFacx3RIFAmsVykUACgkQue6rFacx
-3RIqrQ/+NLQMJiYH6gZipiJG7CIjNH7Ro/QgJg3GexOS5/a5UDJ1/nnh6jPpWc/0
-dwI0D2c6Um95veOs12dWL2fLj2+mQJPUTV5UK3fu/Ft2OJ5Af1bM2HgUYg2Mv+ZQ
-1iPypoq9MxNFf0qGrPfxB294zX1L901/9sivzGjl9sScYBvmNZ0HXlVtWqm6zM7P
-gjFF+uuAi7DrF9Eea9c9+KN7WhgzIm7QAlKQzKDoNE9I7pEiqH6DdDeQhLv6AAjL
-Zb0ZnD2FUB+DqRh7vQYsmHJmaVIIlk6jEnJ8MrRDkOW+dOEYlelji8I+IJLDgVDk
-qv0hrF964jUTycPHVaNCe749D1cydGlr4VTjBjfZ/4ymXQjwPGQgfAgMt9op3J6k
-ZsanUkPi0c3/+jMBF2hhAwF5X0Qryq2YttsXaeNkbXxHX41CIo/do3DDgxXujdUI
-zhL7pi/vXBgGFyUQYa7WrXiYM0erfv5/QmaGhpk2sOxAWnHCPJVSsncuwNPVktsu
-/e/ChRcH5eSByln1ovlQBi44Zh2Qrfgx+uMCVuru8wCr4zqhxNFduLhvOrTEZkpN
-sKPC9j9IFL/Z2cUsPClxeGIehrQccWHMtNj7riK8IuDWgDsNVWbPiVpm/C76Scoa
-GVbtk7btuUB9kGMuMxFmfJ/gqmO7WlewoUj3PQ6GdFRafPob81o=
-=iAVp
+iQIzBAEBCgAdFiEE+O6Hb01WHwV4xsjtue6rFacx3RIFAmsVynQACgkQue6rFacx
+3RJ5lw/+MO0Sbb9ggNz0AoeCwmKeOCH7mB7lNVDWPj1QUnLNW/RzlldSpF47fWO8
+MtW/2d62aC2hoYRnHh48cr3FbovLpRTSI18cvm1XISCi9KS/BHbclYna5mXrni0r
+hfrgAt+ozENtjwZxPQTV0IcoGv0sGtwkeal0rOOMiVX8WFpbRlwhODlZKV5HJyRe
+BLwD6KRK6zn3LIdDE6xKDewItA4tJOPk6Ea/sMhBJyTKSft9GISwVNINpySnirGm
+N672d8RuMAJvw0xFGnK2KDM9deTRVk6MtUY9yQKTfzn1+Hf2o5pqgUzVcfm/yGsR
+MlHJp7vdLViZU0oi4YCPgOQ4U7aQTeNDcQb4k7vlruMMDbxr2bXxEh8erAni2O8i
+IyQ1hefFlqVvFktpsnyYy/B3hfgfPArN7ddGfipw11ByXiGjTMllbMIukG9E/EuM
+gVv6Ppz696sanqRo2wn/v8x5IiKP8suuBzABoUJgHQdHDw0HmR3HrQeyxMkdFZV8
+6Tl8ItKmKvHDewKmzb6wLTtLMwQldpmRkr93J3KF+N8TKQJKOkmgqAU3+mpu800u
+/MPlpKSQm4G9PoAajLHqvpd7itLvNUOYqBS1zbgK1t8Ln7/9WP9hoN/i23M8Jk4I
+46aOG3ppmYQTpMLyRgJO7bj6/rLmfjZWl9lQ/BmPaplgkSzYHFc=
+=bM6M
 -----END PGP SIGNATURE-----
