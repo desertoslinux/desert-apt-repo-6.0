@@ -473,26 +473,28 @@ Description: Custom application menu and system plugins for XFCE panel
 
 Package: desert-mirror-optimizer
 Version: 6.0
-Architecture: all
+Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 208
-Depends: python3, python3-gi, gir1.2-gtk-3.0, iputils-ping
+Installed-Size: 347
+Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, curl, pkexec | policykit-1, mawk | gawk, apt, libnotify-bin
 Filename: ./desert-mirror-optimizer_6.0_all.deb
-Size: 29580
-MD5sum: ebfb5e1adefd7a53130acbcbdc3a2f12
-SHA1: 4551a7d4de4a4eff94512bf06012f923cd3aa769
-SHA256: c2c1afb74320a264143d5da2bfd94cf409e2adafc63e1adbc98ba24a5c273b9e
-Section: x11
+Size: 45820
+MD5sum: d924958c5c2edde059a62db808cdee22
+SHA1: ccbfdb3fd5f5722b8439e6801a784a3473106326
+SHA256: 54cb86549c08852f4a5bc57c386bfb5e0c081f8e844d1debf09cedd49f51ebbd
+Section: admin
 Priority: optional
-Description: Graphical utility for selecting and testing Ubuntu mirrors
- DESERT Mirror Optimizer automatically detects, pings, and benchmarks
- available APT repository mirrors to find the fastest connection.
+Description: Native utility for benchmarking and optimizing Ubuntu APT mirrors
+ DESERT Mirror Optimizer is a lightweight C/GTK3 tool that tests available
+ Ubuntu repository mirrors over HTTP to measure real latency and download
+ speed, then safely updates system APT sources.
  .
  Features:
-  * Automatic country and region detection for Ubuntu mirrors
-  * Interactive mirror latency testing with real-time ping results
-  * One-click configuration update for /etc/apt/sources.list.d/ubuntu.sources
-  * Seamless integration with DESERT OS system monitoring services
+  - Parallel HTTP latency and download speed benchmarking
+  - Automatic country and region detection with live search and sorting
+  - Safe /etc/apt/sources.list.d/ubuntu.sources updates preserving security.ubuntu.com
+  - Automatic backup and rollback if apt-get update fails
+  - Background C monitoring service (desert-mirror-monitor) with desktop notifications
 
 Package: desert-pen
 Version: 6.0
