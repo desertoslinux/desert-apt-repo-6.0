@@ -105,35 +105,36 @@ Description: Fast and lightweight GTK3 calculator for DESERT OS
 
 Package: desert-calendar
 Version: 6.0
-Architecture: all
+Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 216
-Depends: python3
+Installed-Size: 347
+Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libjson-glib-1.0-0, libnotify4
 Filename: ./desert-calendar_6.0_all.deb
-Size: 30874
-MD5sum: 665ce0836a4963f62e2f2c0efeed6713
-SHA1: 47d5d60cddfc8f314219890431ff5914edaf4cbf
-SHA256: 79f2f3258dc928bff9123ae1818a1b2d8a8eec6f9bdbc4007b78486934e2b7df
+Size: 41562
+MD5sum: 56f7c935a30080b9618ba169a5da3a20
+SHA1: d6130908552761c931b00711acd0b1d37aacff43
+SHA256: c122beb6901b2f35f7a1f8582e0e2a82c342a82dfb38875e49a10acc5e972363
 Section: x11
 Priority: optional
 Description: Simple calendar
- DESERT Calendar is a lightweight and intuitive calendar application designed
+ DESERT Calendar is a lightweight native GTK3 calendar application designed
  specifically for DESERT OS Linux. It provides a clean user interface to
  navigate through months and years, manage personal schedules, and seamlessly
- create, view, or delete local events with reminders.
+ create, view, or delete local events with background desktop reminders.
 
 Package: desert-cleaner
 Version: 6.0
-Architecture: all
+Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 74
-Depends: python3, python3-gi, gir1.2-gtk-3.0, libgsound0t64
-Recommends: desert-sounds
+Installed-Size: 121
+Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libgsound0t64 | libgsound0, libnotify4, pkexec, apt, dpkg
+Recommends: desert-sounds, xfconf
+Suggests: flatpak
 Filename: ./desert-cleaner_6.0_all.deb
-Size: 23186
-MD5sum: 977c98e8a3aa4135e3a880f97882e192
-SHA1: 0f2dcb6ac5bef11c0d1584b0083804517f1f7032
-SHA256: e7938a3c23350c4c23361c845fd4082161701ade88a7e1ab310f8eda5a108d95
+Size: 32670
+MD5sum: b8f21c6f811563aadff622b93429058b
+SHA1: 21eabe972fef801ef8186e68173d2b77dad942fd
+SHA256: a101185aedca45f328f4c619b5c23dd92d46378b4942a010e9fd6690c67ee636
 Section: utils
 Priority: optional
 Description: Advanced system cleaning utility for DESERT OS Linux
@@ -141,11 +142,12 @@ Description: Advanced system cleaning utility for DESERT OS Linux
  specifically to free up disk space and optimize system performance.
  .
  Key features include:
-  * Clearing browser caches (Chromium, Firefox, Chrome, Brave, Opera, Yandex).
-  * Cleaning Flatpak application caches and removing unused runtimes.
-  * Clearing application caches, thumbnails, and temporary system files.
-  * Removing orphaned dependencies and leftover package configurations.
-  * Safely uninstalling old and unused Linux kernels.
+  - Clearing browser caches (Chromium, Firefox, Chrome, Brave, Vivaldi, Edge, Opera, Yandex).
+  - Cleaning Flatpak application caches and removing unused runtimes.
+  - Emptying Trash, clearing thumbnail caches, system logs, and temporary files.
+  - Removing orphaned dependencies and leftover package configurations.
+  - Safely uninstalling old and unused Linux kernels.
+  - Configurable auto-cleaning schedules and selectable cleanup modules.
  .
  Built natively for DESERT OS Linux, it provides a safe, efficient, and
  user-friendly way to keep your operating system clean and responsive.
