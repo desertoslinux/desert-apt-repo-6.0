@@ -455,14 +455,15 @@ Description: Modern web-based LightDM greeter for DESERT OS
 
 Package: desert-menu-plugins
 Version: 6.0
-Architecture: all
+Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 147
+Installed-Size: 118
+Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6, apt
 Filename: ./desert-menu-plugins_6.0_all.deb
-Size: 35948
-MD5sum: fcdffb8e411f47acd4262a8c6d65e1a1
-SHA1: 9e6e164f451c174b4d97021684c5e7e7093784e2
-SHA256: bc8731aba667dbc98229d21a32a51a21c7ae09a3dddf6311074bb1666cbcd783
+Size: 28128
+MD5sum: d1f2f1314f4b412f06ed5f9dc6f2f5f4
+SHA1: 7621f711f3a5fd0401a3673742f055516ef12cc2
+SHA256: 0efd83fb9f6b8a609b02be8c85584f4d6f9ce8820606e4753681cda5b21f165d
 Section: x11
 Priority: optional
 Description: Custom application menu and system plugins for XFCE panel
