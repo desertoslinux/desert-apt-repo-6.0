@@ -332,14 +332,16 @@ Description: Broadcom Facetime HD Camera Driver for MacBook.
 
 Package: desert-global-menu-plugins
 Version: 6.0
-Architecture: all
+Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 195
+Installed-Size: 97
+Depends: libc6, libglib2.0-0t64 | libglib2.0-0, libgtk-3-0t64 | libgtk-3-0, libwnck-3-0, libxfce4panel-2.0-4, libx11-6, libxtst6, xfce4-panel
+Recommends: appmenu-gtk2-module, appmenu-gtk3-module
 Filename: ./desert-global-menu-plugins_6.0_all.deb
-Size: 45310
-MD5sum: 4e29261cd1d9a0967ab537aab0f76048
-SHA1: cac4df7ca13518f11c6e54d4af2d7c41b38cae75
-SHA256: f7273418f94109941ff303e69024aba01e70eaf9ef650cc4d6c68c37116222ae
+Size: 27366
+MD5sum: 5f8c10fd840c06b5d42f7892c5d8e295
+SHA1: 0219c5f03a9a6211ffb12e2d42e6cd1abeec39bc
+SHA256: 0cef96c2f4ef39652d7f0563605b798d872b35a85db8bfc1c1b94dda68a4933a
 Section: x11
 Priority: optional
 Description: Global menu for panel XFCE.
@@ -349,10 +351,10 @@ Description: Global menu for panel XFCE.
  a unified desktop experience.
  .
  Key features:
-  * Seamless integration with standard DBusMenu interfaces.
-  * Real-time active window tracking using Wnck.
-  * Fallback menu generation with standard window actions.
-  * Quick access to XDG user directories (Desktop, Downloads, etc.).
+  - Seamless integration with standard DBusMenu interfaces.
+  - Real-time active window tracking using Wnck.
+  - Fallback menu generation with standard window actions.
+  - Quick access to XDG user directories (Desktop, Downloads, etc.).
  .
  Designed and optimized for the DESERT OS Linux environment.
 
