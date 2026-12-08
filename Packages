@@ -647,9 +647,9 @@ Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libg
 Recommends: pacstall
 Filename: ./desert-software_6.0_amd64.deb
 Size: 54328
-MD5sum: 98820dedce0eb712dc71200b148bafbf
-SHA1: 3281e5344c40eb82907469b6f1682ea5b2b2b89d
-SHA256: f1d59727ff921e97040d1059848c098481a593aa5ce6399a972de713d5492813
+MD5sum: fe2153466f35faf1b52e1b512dfcc049
+SHA1: 72fa792a40ce3f23138e3fd5e9e0a1ea91c695a0
+SHA256: 6db8911e4a7b88dbb5161ddf41b2397dce4b38658bf40425a025a66286f2bd19
 Section: utils
 Priority: optional
 Description: Advanced Software Center for DESERT OS
@@ -772,13 +772,13 @@ Package: desert-weather-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 357
+Installed-Size: 356
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libsoup2.4-1, libjson-glib-1.0-0, libglib2.0-0t64, libc6
 Filename: ./desert-weather-plugins_6.0_amd64.deb
-Size: 232762
-MD5sum: ebf857c5473a0df151c457adaa72b4ff
-SHA1: 7635e3173e3e9ef675920cdab21ffa27d7c6f5d0
-SHA256: 07f5955ca66c9d8c2315d718f6609af4f59eed294f2814bddf5ab62a4446d052
+Size: 233124
+MD5sum: bdf55b6cb0b2c3c18d3b2a4cadce9cd8
+SHA1: 21e3a7fbf05e505cdbe8c0e683655ad857cfeeba
+SHA256: ec8b1bb16e59345658e6f395be55003c54004c995d2e7263483975255b34de52
 Section: x11
 Priority: optional
 Description: Weather plugin for the XFCE panel
