@@ -558,34 +558,36 @@ Description: Graphical system release upgrader for DESERT OS Linux
 
 Package: desert-settings
 Version: 6.0
-Architecture: all
+Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 13701
-Depends: python3, python3-gi, python3-ephem, libcairo2, libgtk-3-0, libglib2.0-0, plymouth
-Filename: ./desert-settings_6.0_all.deb
-Size: 4639878
-MD5sum: e7b52c18f801c0cb5e2c1ebf8da9cc2e
-SHA1: 0393ed30ed4c981e2e16ff4bc474605a82a682f8
-SHA256: 7d7b2a46cca1b313c0d0814e82f788c1f6cdf23b3cd4cf070909522a80be491f
+Installed-Size: 13700
+Depends: libc6, libcairo2, libgdk-pixbuf-2.0-0, libglib2.0-0t64 | libglib2.0-0, libgtk-3-0t64 | libgtk-3-0, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-gl | gstreamer1.0-x, gstreamer1.0-libav, xfconf, xfce4-panel, x11-xserver-utils, pulseaudio-utils, libnotify-bin, polkitd | policykit-1, libglib2.0-bin, ffmpeg, mpv, alsa-utils, psmisc, plymouth
+Recommends: picom, xfdashboard, skippy-xd
+Filename: ./desert-settings_6.0_amd64.deb
+Size: 4640290
+MD5sum: 61070fb7826323c89eb9cf26f7238a8a
+SHA1: 6be12b43a5e81acc6922d727908a387127af80d0
+SHA256: 5ae1fc5056457103b04bb8db40f6f8179280d8121c30861714f911bab3f69903
 Section: utils
-Priority: extra
+Priority: optional
 Description: System settings center for DESERT OS
  desert-settings is a comprehensive, intuitive control center built
- specifically for DESERT OS Linux. Written in Python and GTK3, it provides
+ specifically for DESERT OS Linux. Written in C and GTK3, it provides
  a unified interface to easily manage core system configurations and customize
  the XFCE desktop environment.
  .
  Key features include:
-  * System Info: View hardware, OS, and kernel details.
-  * Wallpapers: Manage static backgrounds and dynamic video wallpapers (mp4)
+  - System Info: View hardware, OS, and kernel details.
+  - Wallpapers: Manage static backgrounds and dynamic video wallpapers (mp4)
     with Plymouth boot screen integration.
-  * Themes: One-click toggle between Light and Dark system modes, plus granular
-    control over GTK, Icon, Cursor, and Notification (notifyd) themes.
-  * Display & Fonts: Control brightness, UI scaling (DPI), font rendering
+  - Themes: One-click toggle between Light, Dark, and Auto system modes, plus
+    granular control over GTK, Icon, Cursor, and Notification (notifyd) themes.
+  - Display & Fonts: Control brightness, UI scaling (DPI), font rendering
     (hinting/subpixel), and element sizes (icons/cursors).
-  * Sound: Manage audio input/output devices and volume levels.
-  * Hot Corners: Configure automated actions for screen corners.
-  * Tweaks: Widgets, startup sound effects, dynamic workspaces,
+  - Sound: Manage audio input/output devices and volume levels.
+  - Hot Corners: Configure automated actions for screen corners.
+  - Panel: Configure top and bottom XFCE panels, lock/unlock panel settings.
+  - Tweaks: Widgets, startup sound effects, dynamic workspaces, apps blur,
     and switch compositors (Picom/XFWM4) on the fly.
 
 Package: desert-snap-layouts
