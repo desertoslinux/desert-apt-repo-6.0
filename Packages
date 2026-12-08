@@ -560,14 +560,14 @@ Package: desert-settings
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 13700
+Installed-Size: 13701
 Depends: libc6, libcairo2, libgdk-pixbuf-2.0-0, libglib2.0-0t64 | libglib2.0-0, libgtk-3-0t64 | libgtk-3-0, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-gl | gstreamer1.0-x, gstreamer1.0-libav, xfconf, xfce4-panel, x11-xserver-utils, pulseaudio-utils, libnotify-bin, polkitd | policykit-1, libglib2.0-bin, ffmpeg, mpv, alsa-utils, psmisc, plymouth
-Recommends: picom, xfdashboard, skippy-xd
+Recommends: xfdashboard
 Filename: ./desert-settings_6.0_amd64.deb
-Size: 4640290
-MD5sum: 61070fb7826323c89eb9cf26f7238a8a
-SHA1: 6be12b43a5e81acc6922d727908a387127af80d0
-SHA256: 5ae1fc5056457103b04bb8db40f6f8179280d8121c30861714f911bab3f69903
+Size: 4640274
+MD5sum: 1f3c83e65076a149852cc1622ec89e5f
+SHA1: 004a5ce0b34a78150214d8d69eec7f4566ece7a4
+SHA256: 9c576e8818d77b79e09c62b7db9edcfac69802c118926b25f655e80eac3116ae
 Section: utils
 Priority: optional
 Description: System settings center for DESERT OS
@@ -642,14 +642,14 @@ Package: desert-software
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 205
+Installed-Size: 208
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libgdk-pixbuf-2.0-0, libappstream5 | libappstream4, libcurl4t64 | libcurl4, libjson-glib-1.0-0, apt, dpkg, pkexec, libgtk-3-bin, flatpak
 Recommends: pacstall
 Filename: ./desert-software_6.0_amd64.deb
-Size: 53732
-MD5sum: 7fdc2abadfc956043e4a6affbfb989a6
-SHA1: f349bb546204da157ab3e3a458c1ddfee21b4552
-SHA256: c7a8eb4594244b7961bad5e7cbb10a69a2c327d88fabc19516ec3f4e499591c5
+Size: 54328
+MD5sum: 98820dedce0eb712dc71200b148bafbf
+SHA1: 3281e5344c40eb82907469b6f1682ea5b2b2b89d
+SHA256: f1d59727ff921e97040d1059848c098481a593aa5ce6399a972de713d5492813
 Section: utils
 Priority: optional
 Description: Advanced Software Center for DESERT OS
