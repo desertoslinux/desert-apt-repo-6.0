@@ -543,11 +543,11 @@ Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 92
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libcurl4t64 | libcurl4, libjson-glib-1.0-0, pkexec | policykit-1
-Filename: ./desert-release-upgrader_6.0_all.deb
+Filename: ./desert-release-upgrader_6.0_amd64.deb
 Size: 23900
-MD5sum: 40f967fdc9f81033642982a630849671
-SHA1: e19677e3263076c5daea83a9928d737f2e4a4bbc
-SHA256: 5d37c8107329e4b7bddeb377ae8f8e299b222a7259f9089e9ae76dcede8095ec
+MD5sum: e9362e3d2bae514c3e5789694485356c
+SHA1: 5b70023bcfb004ad7b86d810ca39fae319793cae
+SHA256: d59dc1a52b9d82fc438bb6eb91706c5484a953480bbb1488ba6c3d90c7a7c1c9
 Section: admin
 Priority: optional
 Description: Graphical system release upgrader for DESERT OS Linux
