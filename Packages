@@ -770,13 +770,13 @@ Package: desert-weather-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 356
+Installed-Size: 357
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libsoup2.4-1, libjson-glib-1.0-0, libglib2.0-0t64, libc6
-Filename: ./desert-weather-plugins_6.0_all.deb
-Size: 233172
-MD5sum: d109b0d9936248f6ed7586a9a174d94d
-SHA1: b8d36189910f9a2e7fc45ceca191cd3075cd1b2a
-SHA256: 5a85bd02029ffa3a08ca9ee5aaf9a2d2fc952cb0bca5ee77cf47fc6b4c24804b
+Filename: ./desert-weather-plugins_6.0_amd64.deb
+Size: 232762
+MD5sum: ebf857c5473a0df151c457adaa72b4ff
+SHA1: 7635e3173e3e9ef675920cdab21ffa27d7c6f5d0
+SHA256: 07f5955ca66c9d8c2315d718f6609af4f59eed294f2814bddf5ab62a4446d052
 Section: x11
 Priority: optional
 Description: Weather plugin for the XFCE panel
