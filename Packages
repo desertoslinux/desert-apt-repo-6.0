@@ -640,14 +640,14 @@ Package: desert-software
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 203
+Installed-Size: 205
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libgdk-pixbuf-2.0-0, libappstream5 | libappstream4, libcurl4t64 | libcurl4, libjson-glib-1.0-0, apt, dpkg, pkexec, libgtk-3-bin, flatpak
 Recommends: pacstall
 Filename: ./desert-software_6.0_amd64.deb
-Size: 53734
-MD5sum: 8fa5c63c15b396498eba7a640b0c4540
-SHA1: 045fd7c2cf00134d831a8f0b3658438b84b4aaad
-SHA256: 3369bb5c891ad2106719e86a9803a8061d8924a695db30aa2491159c3cc32412
+Size: 53732
+MD5sum: 7fdc2abadfc956043e4a6affbfb989a6
+SHA1: f349bb546204da157ab3e3a458c1ddfee21b4552
+SHA256: c7a8eb4594244b7961bad5e7cbb10a69a2c327d88fabc19516ec3f4e499591c5
 Section: utils
 Priority: optional
 Description: Advanced Software Center for DESERT OS
