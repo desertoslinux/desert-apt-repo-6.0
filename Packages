@@ -336,14 +336,14 @@ Package: desert-global-menu-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 98
+Installed-Size: 100
 Depends: libc6, libglib2.0-0t64 | libglib2.0-0, libgtk-3-0t64 | libgtk-3-0, libwnck-3-0, libxfce4panel-2.0-4, libx11-6, libxtst6, xfce4-panel
 Recommends: appmenu-gtk2-module, appmenu-gtk3-module
 Filename: ./desert-global-menu-plugins_6.0_all.deb
-Size: 27498
-MD5sum: 249cafbc496b06eec8c331592b9f15fb
-SHA1: cc0743eb96c470d0ae1c9a195bee748bc533ae2e
-SHA256: 27dcb320c857db820768f06e5c16cc971fcb825a41690bf35d412a4804831e68
+Size: 25644
+MD5sum: e14d8be47afda89a88584e54e713e835
+SHA1: a1936d983077f11024db40a75c3a8e40635a7491
+SHA256: 3731bcefab4f98ce9f44492c36d1bea75aed8035d354eea6643f28103d39454d
 Section: x11
 Priority: optional
 Description: Global menu for panel XFCE.
@@ -560,14 +560,14 @@ Package: desert-settings
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 13701
+Installed-Size: 13728
 Depends: libc6, libcairo2, libgdk-pixbuf-2.0-0, libglib2.0-0t64 | libglib2.0-0, libgtk-3-0t64 | libgtk-3-0, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-gl | gstreamer1.0-x, gstreamer1.0-libav, xfconf, xfce4-panel, x11-xserver-utils, pulseaudio-utils, libnotify-bin, polkitd | policykit-1, libglib2.0-bin, ffmpeg, mpv, alsa-utils, psmisc, plymouth
 Recommends: xfdashboard
 Filename: ./desert-settings_6.0_amd64.deb
-Size: 4640274
-MD5sum: 1f3c83e65076a149852cc1622ec89e5f
-SHA1: 004a5ce0b34a78150214d8d69eec7f4566ece7a4
-SHA256: 9c576e8818d77b79e09c62b7db9edcfac69802c118926b25f655e80eac3116ae
+Size: 4650894
+MD5sum: d7d3195c41b3382dab1c83edcb521939
+SHA1: 0fb65371963fdc5af42625339c4b56bf716f2649
+SHA256: 3cf1cff2d128048a5c5c05bfb8a88acf31d9449f214c9370cc3b70b09dcae9ab
 Section: utils
 Priority: optional
 Description: System settings center for DESERT OS
