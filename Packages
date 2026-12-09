@@ -697,13 +697,13 @@ Package: desert-timezone
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 286
+Installed-Size: 292
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, systemd, locales, accountsservice, pkexec, language-selector-common, apt
 Filename: ./desert-timezone_6.0_all.deb
-Size: 35764
-MD5sum: d2a128b72642295c842e1f9aae95d15e
-SHA1: 13b882fdd8e2cf49ce6b4e4c346d4f05dac834c3
-SHA256: 085b8caa14efd9cbf0a68cef82fdb9059659d6241977acf91c9a98ead5b398b2
+Size: 36676
+MD5sum: 52ce0c052cc6dd53f88b5812c4ed64cd
+SHA1: b248d80efb73fb571a80bf7d420b0e6f13fd16f1
+SHA256: b18420e9544ddccddbe77a77c5e1febf7924637a5a558b2552132fa5eb63c324
 Section: x11
 Priority: optional
 Description: Timezone, clock, and system language manager for DESERT OS
