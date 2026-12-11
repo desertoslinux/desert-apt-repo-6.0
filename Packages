@@ -560,13 +560,13 @@ Package: desert-settings
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 13730
+Installed-Size: 13502
 Depends: libc6, libcairo2, libgdk-pixbuf-2.0-0, libglib2.0-0t64 | libglib2.0-0, libgtk-3-0t64 | libgtk-3-0, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-gl | gstreamer1.0-x, gstreamer1.0-libav, xfconf, xfce4-panel, x11-xserver-utils, pulseaudio-utils, libnotify-bin, polkitd | policykit-1, libglib2.0-bin, ffmpeg, mpv, alsa-utils, psmisc, plymouth, desert-xfdashboard
 Filename: ./desert-settings_6.0_amd64.deb
-Size: 4650892
-MD5sum: 85b25a20228a55300107efc25a233910
-SHA1: 1512f9043df60e4cb0707693127d29f07acee477
-SHA256: 10240c035de200af05f90ff7456053f4066fdc6dd3889338ef7bbd48b5940d08
+Size: 4566688
+MD5sum: 8f3dc7c799fcf244cb80c92373645cb7
+SHA1: 8f23e76e35d063042445d5a2bbb5aa5025cd31e9
+SHA256: 4fabd966f2c7694dc4cfe4d6fc5f78f06d1b2f7bca4b8ce84c36d7a077907e0d
 Section: utils
 Priority: optional
 Description: System settings center for DESERT OS
@@ -814,16 +814,16 @@ Package: desert-xfdashboard
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 81
+Installed-Size: 82
 Depends: libgtk-3-0t64, libwnck-3-0, libglib2.0-0t64, libcairo2, libgdk-pixbuf-2.0-0, libx11-6, libxcomposite1, xfconf, libc6
 Conflicts: xfdashboard, xfdashboard-plugins
 Replaces: xfdashboard, xfdashboard-plugins
 Provides: xfdashboard
 Filename: ./desert-xfdashboard_6.0_amd.deb
-Size: 22026
-MD5sum: 306a8bd693fdebd41348e5c8bfa3d1b8
-SHA1: aedba83223ee7ac1bacf14aa90bf7d0420a4a687
-SHA256: 3b9bfc5427c27d3894c6fdb6977de3d29ac69d653104ffab50943b679b1ac0e7
+Size: 22024
+MD5sum: a40430e80af79a376a69b5c47d678033
+SHA1: 78ab51d3599014fe095c6918fe69e1ac8ced9cb6
+SHA256: 87babf1f038441ecb5265db03f3d456465739f13fbf95d075088697304849cb8
 Section: x11
 Priority: optional
 Description: Overview and workspace manager for DESERT OS
