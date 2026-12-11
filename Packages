@@ -61,15 +61,16 @@ Description: Application launcher plugin for the XFCE panel
 
 Package: desert-builder
 Version: 6.0
-Architecture: all
+Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 19146
-Depends: coreutils, dialog, mkisofs | genisoimage, findutils, bash, passwd, sed, squashfs-tools, casper, rsync, mount, eject, libdebian-installer4, os-prober, user-setup, discover1 | discover, laptop-detect, syslinux, syslinux-common, isolinux, util-linux, dpkg-dev, python3:any (>= 3.3~), python3-gi, gir1.2-gtk-3.0, gir1.2-vte-2.91, plymouth-x11
-Filename: ./desert-builder_6.0_all.deb
-Size: 4207412
-MD5sum: 19bd3319367054b2d6ffc75dd0ddc5c4
-SHA1: a8f1dde7775b159f599d080481f5f3af6d2b3755
-SHA256: ad18176fce61643dac2d1882f3e58410cc8bf1b950f76d7ec38533696faed7b9
+Installed-Size: 19161
+Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, bash, coreutils, findutils, sed, passwd, mount, util-linux, rsync, squashfs-tools, casper, xorriso, syslinux, syslinux-common, isolinux, dpkg-dev, apt-utils, initramfs-tools
+Recommends: eject, os-prober, user-setup, plymouth-x11
+Filename: ./desert-builder_6.0_amd64.deb
+Size: 4217156
+MD5sum: 66f40cc381a35b40c99303dba3256167
+SHA1: 8bc94007adf9cc50af6459bb5d73abff64706710
+SHA256: 3605d73377f89b50aea7bcb664bc56608cfbf84a6e779373fc0c028b5971f153
 Section: utils
 Priority: optional
 Description: GUI tool for creating a clean bootable system ISO image

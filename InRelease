@@ -5,32 +5,32 @@ Origin: DESERT OS Software Repository
 Label: DESERT OS Software Repository
 Suite: resolute
 Codename: resolute
-Date: Fri, 11 Dec 2026 12:07:47 UTC
+Date: Fri, 11 Dec 2026 12:56:39 UTC
 Architectures: amd64
 Components: main
 Description: Official APT repository for DESERT OS Linux applications
 MD5Sum:
- 1d4e29f7f7e9d593a515e05cc4b9826d 43718 Packages
- b123d7fd7a72b40d1ab89e2850c7c4de 15342 Packages.gz
+ a2b62963bdbee7dedff6541e4f969661 43679 Packages
+ 5f4bc3b70ef5661eeb47cf1086db664f 15251 Packages.gz
 SHA1:
- 1f96973855fb21c417ff65446fcc53dcba73e0c0 43718 Packages
- 1618ef0d7acd00a706e232026515accc91415800 15342 Packages.gz
+ 645969aed25f2c85b645292f136ee814d795d161 43679 Packages
+ 61b1d5bb8eb7693cf0721fac803630df1dd2ba63 15251 Packages.gz
 SHA256:
- f9b6616988ce0081c9725f2e052d73328dd9f9a7268f021cc28ad0adbf3eabf4 43718 Packages
- 51a9bc6160f8243f6064e13b1fd1a408fac073e5769d5d4d0c3b927fad42a380 15342 Packages.gz
+ e4dfeaa55149f8184047f93590dd69130cacaa53081738ebe3f9ad73ca1353a4 43679 Packages
+ 2e54fbd46c861f8cecd909fe2fe0750a54d84185d2a20708d89d9ac645b5f078 15251 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE+O6Hb01WHwV4xsjtue6rFacx3RIFAmsb55MACgkQue6rFacx
-3RJmmg//QIhjaoxVw1dxCWvNVEdGTQmG9zTM0RdrorEfJ0M/0STnrmTDP5+04JsC
-Cs1MOhsvyREYOm0b64yS43qxocQMxiT0rfQQBuZCsWh+q0RxhUUi2MeTENYsWxKC
-wuU2r4eNqXeDJhoPIr9ouOEsvCDkwT2seukutIuiRuH0HAYS53CdZ7ZFdxPbKx7m
-zHGegHlX8FM09/z5/3rMPNEVCVqc9SExNxFAwRtchYwxr+Td9npfbgHYsfSFW2xF
-uZOp9if8kXbg1QlOL/YHL5wWTCbuFR+21gW61Zjs6Gg5oi0j+6HTqgPqvHninYIH
-ZQPha1Ukz6wruB8f9FSPSXZdX5vY59PkcT3zb+TATnIOHUCwooN4X2dTur+Q3/9l
-QvcPrJq3xXalwMRfCZefEv4f+AVshbfitE0PDU8KGsDrFhREPPae6pW6FuSm282P
-Ki1T/zQwpUGvVsstoxxB6IZLUXnlYwDsoOETMyouRnt0Gyzgcw2M/400/nt7NOg0
-a+HoSWzbBiUwFwuGkmzAmyC7vRSn3HQ3dGogwEtECc/qvPUfERYuFt27oVZyGg0X
-xu+jcB5wFbXAx1laym6CvINtzaCue4q5mBWKMsGqWbbBiuVoV4ub6zjbT2GL39Ul
-u3DhREbfTXCU4GDI8c+SlYcNSCXv1C6SNTkoZFp2ndaBzy2zLMc=
-=Or61
+iQIzBAEBCgAdFiEE+O6Hb01WHwV4xsjtue6rFacx3RIFAmsb8wcACgkQue6rFacx
+3RK26RAAjOP2jCAq7aDpVoORWKWGYEyBbvLVM42+QiIgkMDsSDLu9OPJoZVekjMV
+rACuviugP+4wjp8cLBCWh8AJWC+BdgSHhyp9UF5AUadhXTr4JZam8cIB/Qmkgn1K
+zwQvo7BDbhVxtOZzTeyupp+StN5PMdh2k7/JCmtYD19/RrRsX9VmqeSff4PsjLLg
+q/0aNX8rnenhRdWN+ipaNfL1niEALHGhMOCwkCiI9tVHmSX4Eyz5p/jx3EqEll/h
+GVAVSBoZUpRALtnmODxlWNYsjhkXlw6/E8+4CluZCGN6ORM93N0+cqXCgJn2ix4F
+SNMttfs0AfIyAumZOlfnXivEJ8H+aedA/bumOROaO+t0HQ2dZ7yjvHMDHNgT6CTN
+8VbpuBLtVdVGPAc97AE5v7rx7w9lDwnw85LT5wy3Yjvcg4WY6NC+jm8QobNtqZvu
+3i/s/ZvxP9J6imDjACoOtZvxoOasUHq90SjPTDBZBJyNovas3KtN0MhyLFtgBWFu
+ejYff2FZyX6ZSI9a8Eed5qoFtZHwtG7ozlTShgEXtb569vFTQ8y3axUeaD4xwajg
+UGgg3TrjrwdYQXTc+kjbHWuXYU3ucxrWyyNWHaIhSbv4uL9/zhP5N9QeQ1D8rf5N
+QhkOfytuRJcISx0rNpQ8CMHYnz0gpKKl34iBQRosqdnqKp29fQA=
+=FUgs
 -----END PGP SIGNATURE-----
