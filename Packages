@@ -132,11 +132,11 @@ Installed-Size: 121
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libgsound0t64 | libgsound0, libnotify4, pkexec, apt, dpkg
 Recommends: desert-sounds, xfconf
 Suggests: flatpak
-Filename: ./desert-cleaner_6.0_all.deb
-Size: 32670
-MD5sum: b8f21c6f811563aadff622b93429058b
-SHA1: 21eabe972fef801ef8186e68173d2b77dad942fd
-SHA256: a101185aedca45f328f4c619b5c23dd92d46378b4942a010e9fd6690c67ee636
+Filename: ./desert-cleaner_6.0_amd64.deb
+Size: 32878
+MD5sum: 5baa41a67295d056af04a07b898d6f6d
+SHA1: 6cf15a4db6dfa7bcc798f2f0caa9d759a1a3519d
+SHA256: 8073f2b58737ea0a2875b86d0b5d12de13997ad6078abcdd16e8c6e96695ec1a
 Section: utils
 Priority: optional
 Description: Advanced system cleaning utility for DESERT OS Linux
@@ -244,11 +244,11 @@ Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 113
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, apt, dpkg, pkexec | policykit-1, procps
-Filename: ./desert-deb-installer_6.0_all.deb
+Filename: ./desert-deb-installer_6.0_amd64.deb
 Size: 29702
-MD5sum: 4b8fd9fd0c67d09c38287f74ebb53a6a
-SHA1: ec147758bbbdad58e4bee0cac4053efa409aa45e
-SHA256: 8cc39dc3bed28fd82d7621c3a23e2b193775b7670ba4d672b45b09bbf56fd505
+MD5sum: 5b34e51cdefd48201b9428334f0efa0e
+SHA1: dbf80a43997429092e5f4b9709133cda930bea00
+SHA256: c07d072cb0aa93f3b06816e9a80596ca2c9b2333d91b0dd23b99475aff609a13
 Section: utils
 Priority: optional
 Description: Graphical installer for local .deb packages
@@ -267,14 +267,14 @@ Package: desert-disk-manager
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 115
-Depends: libc6 (>= 2.34), libgtk-3-0 (>= 3.24), libglib2.0-0 (>= 2.66), libnotify4 (>= 0.7), util-linux, xdg-utils
+Installed-Size: 116
+Depends: libc6, libgtk-3-0, libglib2.0-0, libnotify4, util-linux, xdg-utils
 Recommends: gparted
-Filename: ./desert-disk-manager_6.0_all.deb
-Size: 27442
-MD5sum: 9eb77cd99dea011a57ccc6e7ad9c8c11
-SHA1: 3d245b80f95837c7082d1b37aa89491d76762d49
-SHA256: 92aa924218990e07ea6d13a025bbae8d33ea4e053e4ff75461959c8746c23e57
+Filename: ./desert-disk-manager_6.0_amd64.deb
+Size: 27480
+MD5sum: fccb603d4ea0ca36c2ec3b17da03c7e8
+SHA1: 237339cf408aecb6e094d77756980e342bcd2d13
+SHA256: a63bb1fc03592f6ec449094b11f2b038ab5186e8b741955728c5644a50572394
 Section: utils
 Priority: optional
 Description: System and disk status and mount manager for DESERT OS Linux
@@ -290,11 +290,11 @@ Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 21
 Depends: libx11-6, xfconf
-Filename: ./desert-dynamic-cursor_6.0_all.deb
-Size: 3700
-MD5sum: 3aefe52b409ba5f5aad85992cc9d3282
-SHA1: f3baf907db4c89194a711a07609502c78bd808f8
-SHA256: 0860839088e9bc1b8dcc8fc98fc3c7375fe28775802b012c9efb66142e1c5fe4
+Filename: ./desert-dynamic-cursor_6.0_amd64.deb
+Size: 3738
+MD5sum: c6974ccbeb107bc287bff6747eae4b3d
+SHA1: e3c6f54719a9053a09f358a964c0974671c1d12d
+SHA256: 6cf3cd52e0546ec86ca4ce677874178dd161d67cf73e8ff53acbf9523a8958c1
 Section: x11
 Priority: optional
 Description: Dynamic cursor resizing utility on mouse shake
