@@ -523,22 +523,23 @@ Package: desert-power-mode
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 34
-Depends: power-profiles-daemon, libayatana-appindicator3-1, libgtk-3-0
-Filename: ./desert-power-mode_6.0_all.deb
-Size: 8352
-MD5sum: ad916de7849b47e23627c03eeb88229b
-SHA1: a073673a4358e19d7501595f4c657f0cad6d27ef
-SHA256: 1c9e037129a1cc5710179b2fd79de3eb5dc5421e447aff781e0237e504fb5f33
-Section: x11
+Installed-Size: 43
+Depends: power-profiles-daemon, libayatana-appindicator3-1, libgtk-3-0t64 | libgtk-3-0, libcairo2
+Filename: ./desert-power-mode_6.0_amd64.deb
+Size: 10200
+MD5sum: 71f52d135864569993bb058c2639bb1d
+SHA1: a0bb8b29a5ca5e7d7dfe42f000b69d7703699759
+SHA256: 713cb36446a759793fc7dcba11b4d288d00c0aeed5af1d4ca91c63d1f039e22a
+Section: utils
 Priority: optional
 Description: Power profile mode indicator for DESERT OS
  A native power profile selector and system tray indicator designed for
  DESERT OS. Provides seamless switching between Performance, Balanced, and
- Power Saver profiles directly via power-profiles-daemon integration.
+ Power Saver profiles directly via power-profiles-daemon D-Bus integration.
  .
- Features real-time CPU energy preference management, dynamic status-colored
- tray icons (Performance, Balanced, Power Saver), and native GTK3 integration.
+ Features automatic detection of supported hardware profiles, dynamic
+ status-colored tray icons, built-in localization for 13 languages, and
+ native GTK3 integration.
 
 Package: desert-release-upgrader
 Version: 6.0
