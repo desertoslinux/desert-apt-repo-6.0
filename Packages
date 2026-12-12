@@ -44,13 +44,13 @@ Package: desert-app-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 92
+Installed-Size: 93
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6
-Filename: ./desert-app-plugins_6.0_all.deb
-Size: 23598
-MD5sum: 9b6de2ba099d85303a855079a20d159d
-SHA1: 3606b05b268d19fd350a5f45a0e551cc9439e11e
-SHA256: 8c617fddee91f1642ee7f94274433310e0f5978340ef41abd877963e2fbc0ff4
+Filename: ./desert-app-plugins_6.0_amd64.deb
+Size: 23584
+MD5sum: e05f618fd17a7d47237a61809801b350
+SHA1: 56ddefab959b1303eef4792a8e47908e1c0c7bff
+SHA256: 8d194e59f556b19954698ed790a13d2e9f29221b560c4d86a64ee53dd67f16b4
 Section: x11
 Priority: optional
 Description: Application launcher plugin for the XFCE panel
@@ -196,24 +196,26 @@ Description: Cloud storage manager for DESERT OS Linux
 
 Package: desert-control-center-plugins
 Version: 6.0
-Architecture: all
+Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 155
-Depends: redshift
+Installed-Size: 154
+Depends: libgtk-3-0, libxfce4panel-2.0-4, libglib2.0-0, redshift, procps, psmisc
+Recommends: network-manager, pulseaudio-utils, bluez, rfkill, pavucontrol
+Breaks: desert-search
 Replaces: desert-search
-Filename: ./desert-control-center-plugins_6.0_all.deb
-Size: 42828
-MD5sum: 054e23d76fb7ce9941a61410ecfd2af5
-SHA1: f66ee804564018097ccaad42fdd1cd9a5f75b613
-SHA256: ff7851e4e2425ea292e74b7fe0294f6bc8ecddad3e15e60cfb3a4ac858f1f747
-Section: x11
+Filename: ./desert-control-center-plugins_6.0_amd64.deb
+Size: 43140
+MD5sum: 35912d68d84718d8be0404410543051d
+SHA1: 8464600b73de5937242b88ecc229d5536abf17fc
+SHA256: a9778612986cc85af82c3d3db730723b2c4114d63939929dd592e72775270abb
+Section: xfce
 Priority: optional
 Description: Control Center panel plugin for XFCE desktop environment
  A native, modern control center applet designed specifically for the XFCE
  panel in DESERT OS. Provides quick access and management for network
  connections (Wi-Fi/Ethernet), Bluetooth, Airplane mode, display brightness,
- audio volume, active MPRIS media players, and system shortcuts with a
- cohesive and polished look.
+ audio volume, active MPRIS media players, built-in search, and system
+ shortcuts with a cohesive and polished look.
  .
  Features built-in Redshift integration with dedicated pop-up controls to adjust
  color temperature and gamma brightness on the fly, offering customizable
@@ -223,13 +225,13 @@ Package: desert-datetime-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 67
+Installed-Size: 68
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6
-Filename: ./desert-datetime-plugins_6.0_all.deb
-Size: 18060
-MD5sum: 818ac8b6ae1a2cecfa19e93879e10e3c
-SHA1: e0169c1d057855c9b109725b06d08c2b39754de1
-SHA256: f188a1e20f734aec1d4c759c39a1a4ddf05028e014c67acb5513480b9ba46654
+Filename: ./desert-datetime-plugins_6.0_amd64.deb
+Size: 18488
+MD5sum: 94044bf907438a53771f733d2c385eaf
+SHA1: 98a348fee8def13f7478e08901d985d1799cb683
+SHA256: 0db5ce2b01cfa8112e31a4f0f56d2e14e2ff9703f992eef0333255ef2c3f0aad
 Section: x11
 Priority: optional
 Description: Date and time panel plugin for XFCE
@@ -337,14 +339,14 @@ Package: desert-global-menu-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 100
+Installed-Size: 101
 Depends: libc6, libglib2.0-0t64 | libglib2.0-0, libgtk-3-0t64 | libgtk-3-0, libwnck-3-0, libxfce4panel-2.0-4, libx11-6, libxtst6, xfce4-panel
 Recommends: appmenu-gtk2-module, appmenu-gtk3-module
-Filename: ./desert-global-menu-plugins_6.0_all.deb
-Size: 25644
-MD5sum: e14d8be47afda89a88584e54e713e835
-SHA1: a1936d983077f11024db40a75c3a8e40635a7491
-SHA256: 3731bcefab4f98ce9f44492c36d1bea75aed8035d354eea6643f28103d39454d
+Filename: ./desert-global-menu-plugins_6.0_amd64.deb
+Size: 25646
+MD5sum: 3a681c67e85c7f04d2767700b5ad8eed
+SHA1: 8d811e415e6cb5f0588ff6750e7027c34cabec93
+SHA256: 399f20fc6ba83df1dbaefddb72a31a85d5acb72ef2207642b04100710bfca480
 Section: x11
 Priority: optional
 Description: Global menu for panel XFCE.
@@ -462,13 +464,13 @@ Package: desert-menu-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 118
+Installed-Size: 119
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6, apt
 Filename: ./desert-menu-plugins_6.0_amd64.deb
-Size: 28140
-MD5sum: 6397ad229535f0bd90385c29f40ede6f
-SHA1: fc959c5fefa434d400c3143405e18612d855aa59
-SHA256: 1f20a6345ed55bd012387d7250d626bee7e179a33c4f2358121e05a912612174
+Size: 28742
+MD5sum: c5cc6da10f976220bcdee5af1cc339ec
+SHA1: 8c990714c078004eaca5051623f7604075042e55
+SHA256: 5709c346e4ff1bbee614ffc2b62531f3981bbfef50adcca8c1d4b0097510d621
 Section: x11
 Priority: optional
 Description: Custom application menu and system plugins for XFCE panel
@@ -772,13 +774,13 @@ Package: desert-weather-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 356
+Installed-Size: 357
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libsoup2.4-1, libjson-glib-1.0-0, libglib2.0-0t64, libc6
 Filename: ./desert-weather-plugins_6.0_amd64.deb
-Size: 233124
-MD5sum: bdf55b6cb0b2c3c18d3b2a4cadce9cd8
-SHA1: 21e3a7fbf05e505cdbe8c0e683655ad857cfeeba
-SHA256: ec8b1bb16e59345658e6f395be55003c54004c995d2e7263483975255b34de52
+Size: 233644
+MD5sum: 98d03eb2fafdf693ccfc6aef169c49f6
+SHA1: 0d2cfa617800a9ac46f18f03230bdd88df616ab8
+SHA256: b95706765f5254ae22e09eb6526d34ead47501c3af50a8f0bd13222118c3f3f3
 Section: x11
 Priority: optional
 Description: Weather plugin for the XFCE panel
