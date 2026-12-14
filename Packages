@@ -339,14 +339,14 @@ Package: desert-global-menu-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 101
+Installed-Size: 292
 Depends: libc6, libglib2.0-0t64 | libglib2.0-0, libgtk-3-0t64 | libgtk-3-0, libwnck-3-0, libxfce4panel-2.0-4, libx11-6, libxtst6, xfce4-panel
 Recommends: appmenu-gtk2-module, appmenu-gtk3-module
 Filename: ./desert-global-menu-plugins_6.0_amd64.deb
-Size: 25646
-MD5sum: 3a681c67e85c7f04d2767700b5ad8eed
-SHA1: 8d811e415e6cb5f0588ff6750e7027c34cabec93
-SHA256: 399f20fc6ba83df1dbaefddb72a31a85d5acb72ef2207642b04100710bfca480
+Size: 26538
+MD5sum: 03966492b0229685f184cb04f75aa595
+SHA1: 14b5a1acb42077f1f8494d45a6c519adbbb63f5c
+SHA256: 81383da2e574b5fb15ca9168bfa751123e01be88ec0ba554c3ee55aff111ade0
 Section: x11
 Priority: optional
 Description: Global menu for panel XFCE.
@@ -621,15 +621,16 @@ Description: Smart window snapping assistant for DESERT OS
 
 Package: desert-snapshots
 Version: 6.0
-Architecture: all
+Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 96
-Depends: btrfs-progs, util-linux, gawk, libgtk-3-0, libglib2.0-0, pkexec, inotify-tools, rsync
-Filename: ./desert-snapshots_6.0_all.deb
-Size: 24678
-MD5sum: 3af887910e9049f197f57bcd3e112c44
-SHA1: aa93e1e18db6e936546d5a513eb21a2417efa3bc
-SHA256: 635a090ba09b63d69c2bb0f8788c6dd12cb34963efa8d3794930f30e04c4f7a9
+Installed-Size: 396
+Depends: btrfs-progs, util-linux, gawk, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, pkexec, inotify-tools, rsync, gettext-base
+Recommends: libnotify-bin
+Filename: ./desert-snapshots_6.0_amd64.deb
+Size: 35022
+MD5sum: 1af6f480531ea9e7741d63c3b0043bc2
+SHA1: 75fc50f68781a3ffc2594e2a2a066b4ce1067859
+SHA256: 92e66752405e10c628ad7bf52126b2da871dcdd907448c6faf2ad4238d76d778
 Section: utils
 Priority: optional
 Description: Native system snapshot manager for DESERT OS
@@ -638,8 +639,8 @@ Description: Native system snapshot manager for DESERT OS
  supports both BTRFS (via subvolumes) and ext4 (via rsync and hard links).
  .
  Key features include visual indication of the currently active system snapshot,
- a safe restore architecture, and automatic integration with the GRUB
- bootloader to ensure seamless system recovery for both file systems.
+ a safe restore architecture, automatic rotation of APT snapshots, and
+ integration with the GRUB bootloader for seamless system recovery.
 
 Package: desert-software
 Version: 6.0
