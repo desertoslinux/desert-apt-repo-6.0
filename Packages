@@ -343,10 +343,10 @@ Installed-Size: 292
 Depends: libc6, libglib2.0-0t64 | libglib2.0-0, libgtk-3-0t64 | libgtk-3-0, libwnck-3-0, libxfce4panel-2.0-4, libx11-6, libxtst6, xfce4-panel
 Recommends: appmenu-gtk2-module, appmenu-gtk3-module
 Filename: ./desert-global-menu-plugins_6.0_amd64.deb
-Size: 26538
-MD5sum: 03966492b0229685f184cb04f75aa595
-SHA1: 14b5a1acb42077f1f8494d45a6c519adbbb63f5c
-SHA256: 81383da2e574b5fb15ca9168bfa751123e01be88ec0ba554c3ee55aff111ade0
+Size: 26590
+MD5sum: 23cd7379892d0314b38c153b9f3e0b9c
+SHA1: 51eb0b18a4714b8d2641e9417ab9b724fc0dba8a
+SHA256: fd8b446eac5f8449f7872fe1961854dae95e2add49c3d202890c1b225ee9c663
 Section: x11
 Priority: optional
 Description: Global menu for panel XFCE.
