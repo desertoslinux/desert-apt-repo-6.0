@@ -63,14 +63,14 @@ Package: desert-builder
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 19161
+Installed-Size: 19508
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, bash, coreutils, findutils, sed, passwd, mount, util-linux, rsync, squashfs-tools, casper, xorriso, syslinux, syslinux-common, isolinux, dpkg-dev, apt-utils, initramfs-tools
 Recommends: eject, os-prober, user-setup, plymouth-x11
 Filename: ./desert-builder_6.0_amd64.deb
-Size: 4217156
-MD5sum: 66f40cc381a35b40c99303dba3256167
-SHA1: 8bc94007adf9cc50af6459bb5d73abff64706710
-SHA256: 3605d73377f89b50aea7bcb664bc56608cfbf84a6e779373fc0c028b5971f153
+Size: 4217470
+MD5sum: acd381f89c0f4989816ec58c8baa83db
+SHA1: 71ce268717ec8eaba2250fc703bb5047eeb8b831
+SHA256: a2b459ae49b84fb39508f8dd5c5490b75e215466113bf949100b1b553fe20063
 Section: utils
 Priority: optional
 Description: GUI tool for creating a clean bootable system ISO image
@@ -393,13 +393,13 @@ Package: desert-installer
 Version: 6.0
 Architecture: all
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 7397
+Installed-Size: 8300
 Depends: live-boot, live-tools, locales, python3-parted, gparted, python3-gi, gir1.2-gtk-3.0, python3-cairo, python3-defusedxml, python3-yaml, gettext-base, isoquery, librsvg2-common, parted, dosfstools, console-setup, btrfs-progs
 Filename: ./desert-installer_6.0_all.deb
-Size: 6388160
-MD5sum: 57008703da0210c7de326ee84beb6936
-SHA1: 3b364443cc67eca4135321eb89341f74b1b891bc
-SHA256: 159214d0d0aa5f9dae13d97e02974fd2fd3eef2518c72d47b0f93648e81364b5
+Size: 6388260
+MD5sum: e086208494e8cadca9c6fe150b997124
+SHA1: 934ad89e03e373a3936b3f669e4bc473c358260b
+SHA256: c86fb2e2beaf0f418f450661d29cdefee0d1e09f07a6dfce5990e9349aa7e46d
 Section: utils
 Priority: extra
 Description: Graphical system installer for DESERT OS
@@ -564,13 +564,13 @@ Package: desert-settings
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 13328
+Installed-Size: 13440
 Depends: libc6, libcairo2, libgdk-pixbuf-2.0-0, libglib2.0-0t64 | libglib2.0-0, libgtk-3-0t64 | libgtk-3-0, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-gl | gstreamer1.0-x, gstreamer1.0-libav, xfconf, xfce4-panel, x11-xserver-utils, pulseaudio-utils, libnotify-bin, polkitd | policykit-1, libglib2.0-bin, ffmpeg, mpv, alsa-utils, psmisc, plymouth, desert-xfdashboard, xfce4-clipman, xfce4-clipman-plugin
 Filename: ./desert-settings_6.0_amd64.deb
-Size: 4565634
-MD5sum: 81fdc6a239f1bc45b2a7202695bb65cd
-SHA1: 688c3dd47cd5b3e845d60a1dffc7afa2a664755f
-SHA256: e5de723278536ff4507a5ae42e0c014a92366250f645d9dff797ce77b8eafde0
+Size: 4561652
+MD5sum: 5d822ac8f435b154772cba07bc33d517
+SHA1: 96e493ce0649aeeea261da4a1243035a7e8946cf
+SHA256: 271224db5e2f085003042f98761be4ba2b774ba21b3b931302b847d99ffcafff
 Section: utils
 Priority: optional
 Description: System settings center for DESERT OS
