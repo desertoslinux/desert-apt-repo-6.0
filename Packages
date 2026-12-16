@@ -759,18 +759,17 @@ Description: Gesture control.
 
 Package: desert-update-notifier
 Version: 6.0
-Architecture: all
+Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 3
-Depends: aptitude, libnotify-bin, alsa-utils, gettext
-Filename: ./desert-update-notifier_6.0_all.deb
-Size: 3656
-MD5sum: b9f33b44e945070d52c6871940c520da
-SHA1: 60d4cf194bb21a8389360a1766638e1531f131d5
-SHA256: 32c6bc09819f4a42d5ce128fce7d70972ea0bcf674973a15bcdd8a25ff9a5496
+Depends: libc6, libglib2.0-0, xfconf, alsa-utils, aptitude | apt
+Filename: ./desert-update-notifier_6.0_amd64.deb
+Size: 7310
+MD5sum: 79141d106426ff9d78540deb6bfa3ed4
+SHA1: c3ff71620ba5887a410b06e15246450cccb11330
+SHA256: e41edf29947685285d84d0bf6f607512da1657054049505d1ee3d6ed402cdcf4
 Section: x11
 Priority: optional
-Description: Update notification service.
+Description: Lightweight background update notification daemon for DESERT OS.
 
 Package: desert-user-admin
 Version: 6.0
