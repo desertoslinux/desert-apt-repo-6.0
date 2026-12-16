@@ -339,14 +339,14 @@ Package: desert-global-menu-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 292
+Installed-Size: 304
 Depends: libc6, libglib2.0-0t64 | libglib2.0-0, libgtk-3-0t64 | libgtk-3-0, libwnck-3-0, libxfce4panel-2.0-4, libx11-6, libxtst6, xfce4-panel
 Recommends: appmenu-gtk2-module, appmenu-gtk3-module
 Filename: ./desert-global-menu-plugins_6.0_amd64.deb
-Size: 26590
-MD5sum: 23cd7379892d0314b38c153b9f3e0b9c
-SHA1: 51eb0b18a4714b8d2641e9417ab9b724fc0dba8a
-SHA256: fd8b446eac5f8449f7872fe1961854dae95e2add49c3d202890c1b225ee9c663
+Size: 29156
+MD5sum: 846f6d6130a20960ca0f69039b0c4321
+SHA1: e922a904fbe4af1ed51f7915293707017a32fdee
+SHA256: f205147d54a79d9df05a96cc2eababefe6430d14c052abb87e59f33ea910e87b
 Section: x11
 Priority: optional
 Description: Global menu for panel XFCE.
@@ -682,6 +682,26 @@ SHA256: 0212f5a9929ac1dc6c78766fc4c156a82a8a4b150d3b9e2b9219e2d149f91a22
 Section: x11
 Priority: optional
 Description: DESERT sounds themes.
+
+Package: desert-system-monitor
+Version: 6.0
+Architecture: amd64
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 132
+Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libcairo2, procps, pkexec | policykit-1
+Filename: ./desert-system-monitor_6.0_amd64.deb
+Size: 30120
+MD5sum: 732a269f8625c7cf551fbcdb08bc53a8
+SHA1: c6d35d0f682ca210b7598852b86825f68ffaa388
+SHA256: 2d6b3959d9a583d6f1e43020b0710e64014a0b14cf4e7cb5190d9bf43b8a9130
+Section: utils
+Priority: optional
+Description: System resource and process monitor for DESERT OS
+ Lightweight native C/GTK3 application for real-time monitoring of CPU,
+ memory, swap, storage, temperature, network traffic, and disk I/O with
+ circular Cairo gauges and 60-second history graphs. Includes a process
+ manager with search, filtering, priority control, and signal actions,
+ automatically adapting its window style to Picom or xfwm4.
 
 Package: desert-templates
 Version: 6.0
