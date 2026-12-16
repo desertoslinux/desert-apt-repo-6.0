@@ -133,10 +133,10 @@ Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libg
 Recommends: desert-sounds, xfconf
 Suggests: flatpak
 Filename: ./desert-cleaner_6.0_amd64.deb
-Size: 35318
-MD5sum: 4a21fe1919f6270e5197610fc162f1fb
-SHA1: dfaa0210d74b621094770ed47504f23a0184e704
-SHA256: 93fa01a0fa2544f23746131d1325b8d608aca8da93c7b4757dd9214b175757a2
+Size: 35390
+MD5sum: 0c6aafe38499cf4e9526495d6ef2c8d9
+SHA1: 4461d58f7e7c4b09a0f499ad353d6d5b38c1976b
+SHA256: 1dd99efa02ae91700d51cbf13bf3ae498251698073fbc5e7e4a2eda6d5f03f91
 Section: utils
 Priority: optional
 Description: Advanced system cleaning utility for DESERT OS Linux
