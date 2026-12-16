@@ -128,15 +128,15 @@ Package: desert-cleaner
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 121
+Installed-Size: 304
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libgsound0t64 | libgsound0, libnotify4, pkexec, apt, dpkg
 Recommends: desert-sounds, xfconf
 Suggests: flatpak
 Filename: ./desert-cleaner_6.0_amd64.deb
-Size: 32878
-MD5sum: 5baa41a67295d056af04a07b898d6f6d
-SHA1: 6cf15a4db6dfa7bcc798f2f0caa9d759a1a3519d
-SHA256: 8073f2b58737ea0a2875b86d0b5d12de13997ad6078abcdd16e8c6e96695ec1a
+Size: 35318
+MD5sum: 4a21fe1919f6270e5197610fc162f1fb
+SHA1: dfaa0210d74b621094770ed47504f23a0184e704
+SHA256: 93fa01a0fa2544f23746131d1325b8d608aca8da93c7b4757dd9214b175757a2
 Section: utils
 Priority: optional
 Description: Advanced system cleaning utility for DESERT OS Linux
