@@ -564,13 +564,13 @@ Package: desert-settings
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 13440
+Installed-Size: 13520
 Depends: libc6, libcairo2, libgdk-pixbuf-2.0-0, libglib2.0-0t64 | libglib2.0-0, libgtk-3-0t64 | libgtk-3-0, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-gl | gstreamer1.0-x, gstreamer1.0-libav, xfconf, xfce4-panel, x11-xserver-utils, pulseaudio-utils, libnotify-bin, polkitd | policykit-1, libglib2.0-bin, ffmpeg, mpv, alsa-utils, psmisc, plymouth, desert-xfdashboard, xfce4-clipman, xfce4-clipman-plugin
 Filename: ./desert-settings_6.0_amd64.deb
-Size: 4561652
-MD5sum: 5d822ac8f435b154772cba07bc33d517
-SHA1: 96e493ce0649aeeea261da4a1243035a7e8946cf
-SHA256: 271224db5e2f085003042f98761be4ba2b774ba21b3b931302b847d99ffcafff
+Size: 4579650
+MD5sum: 5ea3e5fbcee9609eda33f1dfbd4c80b8
+SHA1: 8ad853748c9266d2e1de5992b8c07f92d0125609
+SHA256: 4da14e081e242ff57eb73d6d24178ec07ae9498c8c2cb2dcb924f73c61ba5e2f
 Section: utils
 Priority: optional
 Description: System settings center for DESERT OS
