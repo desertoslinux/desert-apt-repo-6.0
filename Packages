@@ -687,13 +687,13 @@ Package: desert-system-monitor
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 132
+Installed-Size: 128
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libcairo2, procps, pkexec | policykit-1
 Filename: ./desert-system-monitor_6.0_amd64.deb
-Size: 30120
-MD5sum: 732a269f8625c7cf551fbcdb08bc53a8
-SHA1: c6d35d0f682ca210b7598852b86825f68ffaa388
-SHA256: 2d6b3959d9a583d6f1e43020b0710e64014a0b14cf4e7cb5190d9bf43b8a9130
+Size: 30064
+MD5sum: c5be5571802a0c972fccfbabbaad839d
+SHA1: bf01780930be55eb11696f560c3f221c22b5dd90
+SHA256: dc272df954068c5cd16ff97614d3d6221a0e07b72d95735e63fc6294431852d8
 Section: utils
 Priority: optional
 Description: System resource and process monitor for DESERT OS
