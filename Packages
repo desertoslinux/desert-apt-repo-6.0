@@ -44,13 +44,13 @@ Package: desert-app-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 93
+Installed-Size: 160
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6
 Filename: ./desert-app-plugins_6.0_amd64.deb
-Size: 23584
-MD5sum: e05f618fd17a7d47237a61809801b350
-SHA1: 56ddefab959b1303eef4792a8e47908e1c0c7bff
-SHA256: 8d194e59f556b19954698ed790a13d2e9f29221b560c4d86a64ee53dd67f16b4
+Size: 29190
+MD5sum: 3f6d9a5d9a9b36948d25ce13ed38e5da
+SHA1: 2b79203ec2e822970665c89a5c5ac4fff792b827
+SHA256: 967809bb30bf4c3f2e7b62be6732edea548fd134cf87a6f20ad8de1c35c3ec09
 Section: x11
 Priority: optional
 Description: Application launcher plugin for the XFCE panel
