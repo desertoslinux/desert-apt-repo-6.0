@@ -44,13 +44,13 @@ Package: desert-app-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 116
+Installed-Size: 184
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6
 Filename: ./desert-app-plugins_6.0_amd64.deb
-Size: 30050
-MD5sum: 703013a53b24b816842aab85f1715496
-SHA1: ad21975c6bbc37f06cc667cf25bfa7f444513aaa
-SHA256: 3a71dbf804f96258e8b2fda710687e12d7ab74893ab4a3887235d98d1f945235
+Size: 36946
+MD5sum: 85b1cddd8fa8b8bd3a4b2406b80c17f8
+SHA1: 77f08adab701f0d5165a0272acc13045480ce450
+SHA256: 563fb03ecc87dfaba06515ae121721d3b7621ddab3c128935b20752d7a8aca9e
 Section: x11
 Priority: optional
 Description: Application launcher plugin for the XFCE panel
@@ -198,16 +198,16 @@ Package: desert-control-center-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 380
+Installed-Size: 392
 Depends: libgtk-3-0, libxfce4panel-2.0-4, libglib2.0-0, redshift, procps, psmisc
 Recommends: network-manager, pulseaudio-utils, bluez, rfkill, pavucontrol
 Breaks: desert-search
 Replaces: desert-search
 Filename: ./desert-control-center-plugins_6.0_amd64.deb
-Size: 43732
-MD5sum: c469f58652228ea1383a1d91c616b247
-SHA1: f35ebbe6834dc69448215a0b36d4da26498fff80
-SHA256: 8b5db9ac7aa0f093d4780ef391fc0bdc2e668ce5471d476eb03c59ec6d2601d8
+Size: 47520
+MD5sum: 0cc8d47b865621b554c2ac7363288ab9
+SHA1: ad960511118cf490b6caa6bd30aabe9e35fd5db8
+SHA256: 2f955e3fb8747d4758130d6a83a42549eb9e48c43c018122da48445c98acc852
 Section: xfce
 Priority: optional
 Description: Control Center panel plugin for XFCE desktop environment
@@ -464,13 +464,13 @@ Package: desert-menu-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 160
+Installed-Size: 324
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6, apt
 Filename: ./desert-menu-plugins_6.0_amd64.deb
-Size: 32670
-MD5sum: e30d86642ea71a7a5f9a5399d9db7a4f
-SHA1: 9a422ac506d1bc46446c21475a5c23aa457561b2
-SHA256: 076e5700d31b6c771fedccec9a1a6299a2c80ba70292bb75ce8f99570dfe4420
+Size: 34158
+MD5sum: b9444fe987c903d65198f1366c3a1395
+SHA1: 1193012dec7a9bd8a9e90c511e99d43187bb28e7
+SHA256: de2ea16415c0f526ed27547f58c10bedb8119f515501c38efd8adbe7e7b794ad
 Section: x11
 Priority: optional
 Description: Custom application menu and system plugins for XFCE panel
@@ -837,16 +837,16 @@ Package: desert-xfdashboard
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 87
+Installed-Size: 160
 Depends: libgtk-3-0t64, libwnck-3-0, libglib2.0-0t64, libcairo2, libgdk-pixbuf-2.0-0, libx11-6, libxcomposite1, xfconf, libc6
 Conflicts: xfdashboard, xfdashboard-plugins
 Replaces: xfdashboard, xfdashboard-plugins
 Provides: xfdashboard
 Filename: ./desert-xfdashboard_6.0_amd.deb
-Size: 23188
-MD5sum: 017fb92eed8dc32d437629a74d5a3a2c
-SHA1: c3f6c0f55810497a4383e6ebb2080e366e691f5b
-SHA256: 218f2885109a60590b534bbb04dd078768360dbfe9a10b1a04890ec055854810
+Size: 27828
+MD5sum: 3b165b5c97b521a1c2165871e4678d41
+SHA1: 9bbb67cba5c3036b183b19f9f76f3579e653cef3
+SHA256: 06e8b40fbac81fca43e330dda20e8231a9ee429c66825bf82dccdba8085bbaa2
 Section: x11
 Priority: optional
 Description: Overview and workspace manager for DESERT OS
