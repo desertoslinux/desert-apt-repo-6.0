@@ -44,13 +44,13 @@ Package: desert-app-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 160
+Installed-Size: 116
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6
 Filename: ./desert-app-plugins_6.0_amd64.deb
-Size: 29190
-MD5sum: 3f6d9a5d9a9b36948d25ce13ed38e5da
-SHA1: 2b79203ec2e822970665c89a5c5ac4fff792b827
-SHA256: 967809bb30bf4c3f2e7b62be6732edea548fd134cf87a6f20ad8de1c35c3ec09
+Size: 30050
+MD5sum: 703013a53b24b816842aab85f1715496
+SHA1: ad21975c6bbc37f06cc667cf25bfa7f444513aaa
+SHA256: 3a71dbf804f96258e8b2fda710687e12d7ab74893ab4a3887235d98d1f945235
 Section: x11
 Priority: optional
 Description: Application launcher plugin for the XFCE panel
@@ -112,10 +112,10 @@ Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 340
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libjson-glib-1.0-0, libnotify4, alsa-utils
 Filename: ./desert-calendar_6.0_amd64.deb
-Size: 31134
-MD5sum: 13ccee91c194500f56d6b1cd9efad6ea
-SHA1: cfa7a448c3005ec715b603bbe5a91d0eea78e630
-SHA256: 25dd622ddf26111fad38b99fb3616b62fe262685c57ba7f12b778bc7b1391baf
+Size: 31266
+MD5sum: 8600b756ba5a57a675fcb5c2f21f0936
+SHA1: 00829ef8094bc051ab5a626ee761a96099beefe4
+SHA256: 77ed42da613ec0498b8bd2417412e24f57cbd38524da888e36af9ee5ed0e0c9a
 Section: x11
 Priority: optional
 Description: Simple calendar
@@ -198,16 +198,16 @@ Package: desert-control-center-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 154
+Installed-Size: 228
 Depends: libgtk-3-0, libxfce4panel-2.0-4, libglib2.0-0, redshift, procps, psmisc
 Recommends: network-manager, pulseaudio-utils, bluez, rfkill, pavucontrol
 Breaks: desert-search
 Replaces: desert-search
 Filename: ./desert-control-center-plugins_6.0_amd64.deb
-Size: 43140
-MD5sum: 35912d68d84718d8be0404410543051d
-SHA1: 8464600b73de5937242b88ecc229d5536abf17fc
-SHA256: a9778612986cc85af82c3d3db730723b2c4114d63939929dd592e72775270abb
+Size: 43516
+MD5sum: b004ede6e5f30babadad81e8c669e181
+SHA1: 3662aa9abc22f645afd80fae738df758d4b83a82
+SHA256: e9732493da2b165371763a4d805302057e67fe3656e7d28eff7286bc6b5fe5fb
 Section: xfce
 Priority: optional
 Description: Control Center panel plugin for XFCE desktop environment
@@ -225,13 +225,13 @@ Package: desert-datetime-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 69
+Installed-Size: 272
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6
 Filename: ./desert-datetime-plugins_6.0_amd64.deb
-Size: 18446
-MD5sum: 37091ab120dfc6ae7127406938038ae6
-SHA1: 36f41c33d884be7d0bddf7a55c05f7308c1b5061
-SHA256: 0063ad722133d10c58f73210113d6e133703c92ba077592f03fd55c432175267
+Size: 18964
+MD5sum: 6633eeecbd6e492e2fec76843cf47342
+SHA1: 54fec101121d15aa5fa2d7c6607073ce4354e6b2
+SHA256: d010be6f13e4b6d526bd4528889140f4b12ab3ff61000fc0ef165065aaef78f4
 Section: x11
 Priority: optional
 Description: Date and time panel plugin for XFCE
@@ -464,13 +464,13 @@ Package: desert-menu-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 119
+Installed-Size: 160
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6, apt
 Filename: ./desert-menu-plugins_6.0_amd64.deb
-Size: 28742
-MD5sum: c5cc6da10f976220bcdee5af1cc339ec
-SHA1: 8c990714c078004eaca5051623f7604075042e55
-SHA256: 5709c346e4ff1bbee614ffc2b62531f3981bbfef50adcca8c1d4b0097510d621
+Size: 32670
+MD5sum: e30d86642ea71a7a5f9a5399d9db7a4f
+SHA1: 9a422ac506d1bc46446c21475a5c23aa457561b2
+SHA256: 076e5700d31b6c771fedccec9a1a6299a2c80ba70292bb75ce8f99570dfe4420
 Section: x11
 Priority: optional
 Description: Custom application menu and system plugins for XFCE panel
@@ -564,13 +564,13 @@ Package: desert-settings
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 13520
+Installed-Size: 13360
 Depends: libc6, libcairo2, libgdk-pixbuf-2.0-0, libglib2.0-0t64 | libglib2.0-0, libgtk-3-0t64 | libgtk-3-0, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-gl | gstreamer1.0-x, gstreamer1.0-libav, xfconf, xfce4-panel, x11-xserver-utils, pulseaudio-utils, libnotify-bin, polkitd | policykit-1, libglib2.0-bin, ffmpeg, mpv, alsa-utils, psmisc, plymouth, desert-xfdashboard, xfce4-clipman, xfce4-clipman-plugin
 Filename: ./desert-settings_6.0_amd64.deb
-Size: 4579650
-MD5sum: 5ea3e5fbcee9609eda33f1dfbd4c80b8
-SHA1: 8ad853748c9266d2e1de5992b8c07f92d0125609
-SHA256: 4da14e081e242ff57eb73d6d24178ec07ae9498c8c2cb2dcb924f73c61ba5e2f
+Size: 4579976
+MD5sum: 3778ec5b4898b92be7e7ba3878b08db8
+SHA1: dd23133bd2e4da111dddbb3e333a9e19ced099ef
+SHA256: e8b3259b96439ba83c141e1af08bf31f5fea58ab3a6d6f08ee19bc016c07b216
 Section: utils
 Priority: optional
 Description: System settings center for DESERT OS
@@ -795,13 +795,13 @@ Package: desert-weather-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 357
+Installed-Size: 657
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libsoup2.4-1, libjson-glib-1.0-0, libglib2.0-0t64, libc6
 Filename: ./desert-weather-plugins_6.0_amd64.deb
-Size: 233644
-MD5sum: 98d03eb2fafdf693ccfc6aef169c49f6
-SHA1: 0d2cfa617800a9ac46f18f03230bdd88df616ab8
-SHA256: b95706765f5254ae22e09eb6526d34ead47501c3af50a8f0bd13222118c3f3f3
+Size: 234206
+MD5sum: c796890425e9858ad192cd4756fa210a
+SHA1: 4d7011b5f9ec8d4572f7452bf63a0622f64b64b8
+SHA256: 02e303c58a94b6fb41d7c606b4e04f2fa289c7559a8254ef97d108165f5e77ad
 Section: x11
 Priority: optional
 Description: Weather plugin for the XFCE panel
