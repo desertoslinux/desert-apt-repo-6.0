@@ -198,16 +198,16 @@ Package: desert-control-center-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 228
+Installed-Size: 380
 Depends: libgtk-3-0, libxfce4panel-2.0-4, libglib2.0-0, redshift, procps, psmisc
 Recommends: network-manager, pulseaudio-utils, bluez, rfkill, pavucontrol
 Breaks: desert-search
 Replaces: desert-search
 Filename: ./desert-control-center-plugins_6.0_amd64.deb
-Size: 43516
-MD5sum: b004ede6e5f30babadad81e8c669e181
-SHA1: 3662aa9abc22f645afd80fae738df758d4b83a82
-SHA256: e9732493da2b165371763a4d805302057e67fe3656e7d28eff7286bc6b5fe5fb
+Size: 43732
+MD5sum: c469f58652228ea1383a1d91c616b247
+SHA1: f35ebbe6834dc69448215a0b36d4da26498fff80
+SHA256: 8b5db9ac7aa0f093d4780ef391fc0bdc2e668ce5471d476eb03c59ec6d2601d8
 Section: xfce
 Priority: optional
 Description: Control Center panel plugin for XFCE desktop environment
