@@ -564,13 +564,13 @@ Package: desert-settings
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 13360
+Installed-Size: 14868
 Depends: libc6, libcairo2, libgdk-pixbuf-2.0-0, libglib2.0-0t64 | libglib2.0-0, libgtk-3-0t64 | libgtk-3-0, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-gl | gstreamer1.0-x, gstreamer1.0-libav, xfconf, xfce4-panel, x11-xserver-utils, pulseaudio-utils, libnotify-bin, polkitd | policykit-1, libglib2.0-bin, ffmpeg, mpv, alsa-utils, psmisc, plymouth, desert-xfdashboard, xfce4-clipman, xfce4-clipman-plugin
 Filename: ./desert-settings_6.0_amd64.deb
-Size: 4579976
-MD5sum: 3778ec5b4898b92be7e7ba3878b08db8
-SHA1: dd23133bd2e4da111dddbb3e333a9e19ced099ef
-SHA256: e8b3259b96439ba83c141e1af08bf31f5fea58ab3a6d6f08ee19bc016c07b216
+Size: 4886766
+MD5sum: 2b8f69160911076812f62893c9edad41
+SHA1: a80023bc592a71dc18aaca37adb1db7ba5d5ec97
+SHA256: 1fb08e9a4397e537e1c27272cc8c149db40aaa885825679f5a38578cd7e335bd
 Section: utils
 Priority: optional
 Description: System settings center for DESERT OS
@@ -1012,6 +1012,26 @@ Priority: optional
 Multi-Arch: foreign
 Homepage: https://flatpak.github.io/xdg-desktop-portal/
 Description: Desktop integration portal for Flatpak for DESERT.
+
+Package: xfce4-docklike-plugin
+Version: 6.0
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 5475
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgcc-s1 (>= 3.3.1), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.56.0), libgtk-3-0t64 (>= 3.21.5), libgtk-layer-shell0 (>= 0.5.1), libstdc++6 (>= 13.1), libx11-6 (>= 2:1.2.99.901), libxfce4panel-2.0-4 (>= 4.11.0), libxfce4ui-2-0 (>= 4.11.0), libxfce4util7 (>= 4.9.0), libxfce4windowing-0-0 (>= 4.19.4), libxi6 (>= 2:1.2.99.4)
+Filename: ./xfce4-docklike-plugin_6.0_amd64.deb
+Size: 1553988
+MD5sum: 90265b6aa61cdf0a5a38021a69d9f67d
+SHA1: 091ebdcf1353886ff8a46adb00bc5748ba3f3ace
+SHA256: 177278f8b832c27c33cba7b7a31a6f373b31bd6b1153574ed340d4b69ad6c9d9
+Section: xfce
+Priority: optional
+Homepage: https://docs.xfce.org/panel-plugins/xfce4-docklike-plugin/start
+Description: Modern, minimalist taskbar for Xfce
+ Docklike Taskbar behaves similarly to many other desktop environments and
+ operating systems. Wherein all application windows are grouped together as an
+ icon and can be pinned to act as a launcher when the application is not
+ running. Commonly referred to as a dock.
 
 Package: xfdesktop4
 Version: 6.0-1
