@@ -2,16 +2,16 @@ Origin: DESERT OS Software Repository
 Label: DESERT OS Software Repository
 Suite: resolute
 Codename: resolute
-Date: Sat, 19 Dec 2026 21:54:04 UTC
+Date: Sat, 19 Dec 2026 22:46:14 UTC
 Architectures: amd64
 Components: main
 Description: Official APT repository for DESERT OS Linux applications
 MD5Sum:
- cf021e39a75338b47471c4e5f82cff61 48673 Packages
- 52c860c8c3232655d1d4555b94351496 16588 Packages.gz
+ fbf2531b1b4c69d475e12a39ef99423b 48673 Packages
+ 310eddb0c7f7f1158380201c9c79eacb 16595 Packages.gz
 SHA1:
- 48d0ace3e5d5eeaefa36e8e6c44f970cd2ed1f31 48673 Packages
- a90fc4561234a1e450b885b1f875934c995b68e2 16588 Packages.gz
+ 27f70ee11fe5e964ff247409f9cc0ff3a29af8f2 48673 Packages
+ 18258f50b1b4cff09e9e116d7ea10544399ba7c2 16595 Packages.gz
 SHA256:
- 3cf36cef3d99887a8194e719994803ec6794469bdae516ca38ddb3d39a4db8c0 48673 Packages
- d8c9005d9db52ed2343f755706ba17b0d53119e884468a3391e001c81c1c47ef 16588 Packages.gz
+ bfd73435f165face5a899bc2f7cd862db01a9136937d0dbf2b5a36d551f7bef2 48673 Packages
+ 53fb0268fbde71d755c14a07ef1d2360226671a5a7407b46a340ea40420b55b3 16595 Packages.gz
