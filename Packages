@@ -90,13 +90,13 @@ Package: desert-calculator
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 70
+Installed-Size: 124
 Depends: libc6, libgtk-3-0, libglib2.0-0
 Filename: ./desert-calculator_6.0_amd64.deb
-Size: 21096
-MD5sum: ab2917a8f3a5f7b1d61ba9451285312f
-SHA1: ad2134a2374f6a7eb38b8a120e341591b1cc94cd
-SHA256: c23f62eacdfbab17e445a08177f795779d85a23e130d29958cc0b4b42cbb60d4
+Size: 20836
+MD5sum: bbf08410a702673cf5f7abf91d64c7f0
+SHA1: 80d7cc3e9cc8759bcd2d37061f106430bc32b08e
+SHA256: f9c295c35c491bead4a93ad9bc6984f20482474e2cf09e3e44f5dfbddd785626
 Section: x11
 Priority: optional
 Description: Fast and lightweight GTK3 calculator for DESERT OS
@@ -567,10 +567,10 @@ Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 14800
 Depends: libc6, libcairo2, libgdk-pixbuf-2.0-0, libglib2.0-0t64 | libglib2.0-0, libgtk-3-0t64 | libgtk-3-0, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-gl | gstreamer1.0-x, gstreamer1.0-libav, xfconf, xfce4-panel, x11-xserver-utils, pulseaudio-utils, libnotify-bin, polkitd | policykit-1, libglib2.0-bin, ffmpeg, mpv, alsa-utils, psmisc, plymouth, desert-xfdashboard, xfce4-clipman, xfce4-clipman-plugin
 Filename: ./desert-settings_6.0_amd64.deb
-Size: 4781452
-MD5sum: f2de60518034d2bae89e369668398015
-SHA1: acc875ddb45b132d2c2466f6dd108b9e23b63a45
-SHA256: 48c00bdea8619d32f43efd41cb683d6e48db646af66dd07459590c71de74647d
+Size: 4784170
+MD5sum: 561aa96ebe1e527cca6ec2fea80269d2
+SHA1: 5727665e6a0bd120639f4c29044494993bc0e4f1
+SHA256: adccbd7d0fef21080cb3e75a332293846adad3fe65921b2829cd8fdd7fbdc677
 Section: utils
 Priority: optional
 Description: System settings center for DESERT OS
