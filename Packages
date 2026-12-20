@@ -109,13 +109,13 @@ Package: desert-calendar
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 340
+Installed-Size: 196
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libjson-glib-1.0-0, libnotify4, alsa-utils
 Filename: ./desert-calendar_6.0_amd64.deb
-Size: 31424
-MD5sum: 36f40d214ec47fadca6ca26cb981738f
-SHA1: 64aa9f74a9aa48de6c26670a3188d0b1ccb26d36
-SHA256: ef6bd99aa79727981e9dda12153776ecef8c8b05fe7a34519cd662e0739071da
+Size: 31378
+MD5sum: 6a1484c3c574ad317da713dce2b08ff1
+SHA1: 332fe36d32ce9f137031dea03acfd9e2ff672206
+SHA256: 37a036e498e197e9646e55b3b2328cce68661dd2785c2c741441c52d0d3c51c3
 Section: x11
 Priority: optional
 Description: Simple calendar
@@ -128,15 +128,15 @@ Package: desert-cleaner
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 304
+Installed-Size: 168
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libgsound0t64 | libgsound0, libnotify4, pkexec, apt, dpkg
 Recommends: desert-sounds, xfconf
 Suggests: flatpak
 Filename: ./desert-cleaner_6.0_amd64.deb
-Size: 35414
-MD5sum: e1953bda5784d1fc5f0b6e93017b664c
-SHA1: 3c8d07d468ed42c37057f7c9885f9dccc1253f6d
-SHA256: 4a958e5eac065848f852df08a6fd50c2c250a13980918ef7fd4cf59f05c672f8
+Size: 35506
+MD5sum: 7882ac883a8364712bc06481e4be1ff8
+SHA1: 4dfc3b0091be3c6aed8294f1a78a4f2a9fd860dc
+SHA256: 24046450f7f911342943b7b927ea2d8bec2f88983b2390e386b7f3ad006b62aa
 Section: utils
 Priority: optional
 Description: Advanced system cleaning utility for DESERT OS Linux
@@ -687,13 +687,13 @@ Package: desert-system-monitor
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 128
+Installed-Size: 132
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libcairo2, procps, pkexec | policykit-1
 Filename: ./desert-system-monitor_6.0_amd64.deb
-Size: 30064
-MD5sum: c5be5571802a0c972fccfbabbaad839d
-SHA1: bf01780930be55eb11696f560c3f221c22b5dd90
-SHA256: dc272df954068c5cd16ff97614d3d6221a0e07b72d95735e63fc6294431852d8
+Size: 30366
+MD5sum: 1840cded5be18e248af093fd7a0e31f3
+SHA1: a14d8cf58983363669cdbef751f4804aea0409d9
+SHA256: 688d0df197d5a5771784650daea3638da5f74b37101e5cbdc96305c31b4d147b
 Section: utils
 Priority: optional
 Description: System resource and process monitor for DESERT OS
