@@ -112,10 +112,10 @@ Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 340
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libjson-glib-1.0-0, libnotify4, alsa-utils
 Filename: ./desert-calendar_6.0_amd64.deb
-Size: 31266
-MD5sum: 8600b756ba5a57a675fcb5c2f21f0936
-SHA1: 00829ef8094bc051ab5a626ee761a96099beefe4
-SHA256: 77ed42da613ec0498b8bd2417412e24f57cbd38524da888e36af9ee5ed0e0c9a
+Size: 31424
+MD5sum: 36f40d214ec47fadca6ca26cb981738f
+SHA1: 64aa9f74a9aa48de6c26670a3188d0b1ccb26d36
+SHA256: ef6bd99aa79727981e9dda12153776ecef8c8b05fe7a34519cd662e0739071da
 Section: x11
 Priority: optional
 Description: Simple calendar
@@ -133,10 +133,10 @@ Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libg
 Recommends: desert-sounds, xfconf
 Suggests: flatpak
 Filename: ./desert-cleaner_6.0_amd64.deb
-Size: 35388
-MD5sum: b5d879d4b6d9ae8083fe1b2263ceb17d
-SHA1: 77697f9bac9a40a8f142c2049735120c5650c053
-SHA256: 357069c5d25c03fd578920ab344719b80cb1e6b1dc5858dcd420b91e53043191
+Size: 35414
+MD5sum: e1953bda5784d1fc5f0b6e93017b664c
+SHA1: 3c8d07d468ed42c37057f7c9885f9dccc1253f6d
+SHA256: 4a958e5eac065848f852df08a6fd50c2c250a13980918ef7fd4cf59f05c672f8
 Section: utils
 Priority: optional
 Description: Advanced system cleaning utility for DESERT OS Linux
@@ -173,14 +173,14 @@ Package: desert-cloud-master
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 94
+Installed-Size: 136
 Depends: libc6, libgtk-3-0 | libgtk-3-0t64, libglib2.0-0 | libglib2.0-0t64, libnotify4, rclone, fuse3 | fuse, libglib2.0-bin, procps
 Recommends: notification-daemon | xfce4-notifyd | dunst
 Filename: ./desert-cloud-master_6.0_amd64.deb
-Size: 24240
-MD5sum: 0148d0746ea12537fdd4c855cf0d9e6a
-SHA1: 66b406ac12ff4d4a52b03de4493bc97807f8025c
-SHA256: 50c75e5b8bc0b31160aee1f84657c4bc7745768bee05eb6487606429277da148
+Size: 23610
+MD5sum: a30d9cfc7e07d9716e195440e9b14cfa
+SHA1: 730eb41ff85609eee41dc16fc82bee4346f04cea
+SHA256: bd686afa14ed1651dc9bebe7e3300c720311a814cad88b349e2d04c95e484015
 Section: utils
 Priority: optional
 Description: Cloud storage manager for DESERT OS Linux
@@ -244,13 +244,13 @@ Package: desert-deb-installer
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 113
+Installed-Size: 148
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, apt, dpkg, pkexec | policykit-1, procps
 Filename: ./desert-deb-installer_6.0_amd64.deb
-Size: 29702
-MD5sum: 5b34e51cdefd48201b9428334f0efa0e
-SHA1: dbf80a43997429092e5f4b9709133cda930bea00
-SHA256: c07d072cb0aa93f3b06816e9a80596ca2c9b2333d91b0dd23b99475aff609a13
+Size: 29546
+MD5sum: 8b69013d7f28fff144361b8080db954d
+SHA1: 86ba8888b52288ae72e7b18778e84c248354678e
+SHA256: b3db38ad59487d308db5380d12faaa9a743a22b7c54e7fed191d50b9cc9d5d49
 Section: utils
 Priority: optional
 Description: Graphical installer for local .deb packages
@@ -367,13 +367,13 @@ Package: desert-image-writer
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 143
+Installed-Size: 180
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libjson-glib-1.0-0, util-linux, udisks2, coreutils, pkexec | policykit-1
 Filename: ./desert-image-writer_6.0_amd64.deb
-Size: 65390
-MD5sum: f493f1354e4fa624d15f07a955feeaea
-SHA1: e5595316a11638291ad736f451daebc388869836
-SHA256: 7f51c0d3d6b8518af69b90942b1a483e9dcec68ebc0188928980b6c21e18d3ed
+Size: 65160
+MD5sum: ca32ba38531db91de97dc846e9f194d2
+SHA1: 631a39308529302aa116cea79365011d17201cc9
+SHA256: 7895a634672f3017acaf91815f4dd9ff02cd468b898f09fb99e47ddc3cc6e3bb
 Section: utils
 Priority: optional
 Description: Graphical utility to write ISO and IMG images to USB drives
@@ -483,13 +483,13 @@ Package: desert-mirror-optimizer
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 190
+Installed-Size: 252
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, curl, pkexec | policykit-1, mawk | gawk, apt, libnotify-bin
 Filename: ./desert-mirror-optimizer_6.0_amd64.deb
-Size: 40542
-MD5sum: 2cef47fbc4039db36fb11e3c9b14d95a
-SHA1: 0820df8fd0e8bcc134a2feea32b6e97a3df08c09
-SHA256: e327cc8fe5262be4decf544634494dec5b6a1f8a8293fb49663cd32f560aeaa4
+Size: 40654
+MD5sum: 7484f864092a400747c1f0c086a8e53f
+SHA1: b12a6f23bb884203b80bf4640545ae913cbaf54d
+SHA256: 5423cd1aab832b12916e2d8d392b56566bc50f6119b956638a524999ddd5c66d
 Section: admin
 Priority: optional
 Description: Native utility for benchmarking and optimizing Ubuntu APT mirrors
@@ -721,13 +721,13 @@ Package: desert-timezone
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 114
+Installed-Size: 148
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, systemd, locales, accountsservice, pkexec, language-selector-common, apt
 Filename: ./desert-timezone_6.0_amd64.deb
-Size: 29434
-MD5sum: e8995f5804a6b1b1e4a07f3f3605aa18
-SHA1: 484871d73668985f1b592c7270f7cdc359a6013e
-SHA256: 966586e1e9b37fc1e214558e59767cd48d25125954806ca79b8da024231c43d7
+Size: 30164
+MD5sum: 5a72fc6e932c8539912bd33edc315d69
+SHA1: e8ba140496f4f23cc4fc8dbc21af6316124268de
+SHA256: e03d2d6b408fbeed439396e07956d0a7a15f83d998b1b03d1c96e116bab3d32a
 Section: x11
 Priority: optional
 Description: Timezone, clock, and system language manager for DESERT OS
@@ -775,14 +775,14 @@ Package: desert-user-admin
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 129
+Installed-Size: 160
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libgdk-pixbuf-2.0-0, libcairo2, pkexec | policykit-1, passwd, accountsservice
 Recommends: lightdm
 Filename: ./desert-user-admin_6.0_amd64.deb
-Size: 33418
-MD5sum: 94c521aa59ad0dbeb44fd6e263ee9e42
-SHA1: e487adf73c8060a2c7efc9fcd02c28f99c03dce6
-SHA256: 4867cd01e5f692987aa179b00da52297c5197573f344b1c76df415143144287d
+Size: 33280
+MD5sum: f9f2caaff8dbbe3a7a0f9388949f86b9
+SHA1: f20cd8b215e5763c3a6a1f6861fa15752a2a5e97
+SHA256: 8002d25a6d11ed2e8d04435f488afe0e479bbb40055a7b6bcc4553aaa74f3ff1
 Section: admin
 Priority: optional
 Description: User account and group management utility for DESERT OS
@@ -822,13 +822,13 @@ Package: desert-welcome
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 116
+Installed-Size: 156
 Depends: libc6, libgtk-3-0, libxfconf-0-3, libglib2.0-0
 Filename: ./desert-welcome_6.0_amd64.deb
-Size: 58128
-MD5sum: a54cbd64dff2fd4e2f6e4db6ae4d078b
-SHA1: 0846723ad13ade7a3ccd85cc5bb4606fc78e36d0
-SHA256: 94d862cca83f6430e0e12dfdb28a15031d13f0dee513ce2f3be85d75d69a7cea
+Size: 58172
+MD5sum: e07284c9dc02fdcb7a26003c852de1bc
+SHA1: ca08debf415b4bbd303c1b19d40cedd294c6e36a
+SHA256: 9f2b9b8d105528450e93b93ee86d6bd2cfcadd4ba9ff4050f50299cfe9033a2a
 Section: utils
 Priority: optional
 Description: System setup at startup.
