@@ -646,14 +646,14 @@ Package: desert-software
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 208
+Installed-Size: 376
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libgdk-pixbuf-2.0-0, libappstream5 | libappstream4, libcurl4t64 | libcurl4, libjson-glib-1.0-0, apt, dpkg, pkexec, libgtk-3-bin, flatpak
 Recommends: pacstall
 Filename: ./desert-software_6.0_amd64.deb
-Size: 54328
-MD5sum: fe2153466f35faf1b52e1b512dfcc049
-SHA1: 72fa792a40ce3f23138e3fd5e9e0a1ea91c695a0
-SHA256: 6db8911e4a7b88dbb5161ddf41b2397dce4b38658bf40425a025a66286f2bd19
+Size: 56210
+MD5sum: 0c1f25fa7f8256cb64cbaf0d9f2eb4af
+SHA1: 03abe1e5a34b56933ab20151c0d605473a5f4981
+SHA256: 7c489204a6ef3bb6ff864a1e5d1b5a569e2c27dd92ce844f15039005fb729fc3
 Section: utils
 Priority: optional
 Description: Advanced Software Center for DESERT OS
@@ -666,7 +666,6 @@ Description: Advanced Software Center for DESERT OS
   - Native C/GTK3 performance with low memory usage.
   - Full integration with APT, AppStream, Flatpak, AppImage, and Pacstall.
   - Real-time installation and update progress tracking.
-  - Built-in 13-language localization with gettext support.
   - Integrated headerbar search and category-based browsing.
 
 Package: desert-sounds
