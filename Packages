@@ -837,16 +837,16 @@ Package: desert-xfdashboard
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 160
+Installed-Size: 88
 Depends: libgtk-3-0t64, libwnck-3-0, libglib2.0-0t64, libcairo2, libgdk-pixbuf-2.0-0, libx11-6, libxcomposite1, xfconf, libc6
 Conflicts: xfdashboard, xfdashboard-plugins
 Replaces: xfdashboard, xfdashboard-plugins
 Provides: xfdashboard
 Filename: ./desert-xfdashboard_6.0_amd.deb
-Size: 28108
-MD5sum: 1c9534900f2dc2a1ee44d2f71b265986
-SHA1: c8aa6f47a6348ffbe5aa936a6ec25e9f2fc26bd2
-SHA256: 187fa74128dbace9fea79766fd9d2038c9dfb7cefbace292d5949fb97c96682a
+Size: 26188
+MD5sum: 295aa86daf54a2d6fdda7883af6e338a
+SHA1: e22c64865093f61035e199fed981d741dd175862
+SHA256: 66e3f9a3f85548565d768ec5c3a56519ca71cb3dd3109af7b68860997dea53b8
 Section: x11
 Priority: optional
 Description: Overview and workspace manager for DESERT OS
