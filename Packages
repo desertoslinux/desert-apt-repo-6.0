@@ -367,13 +367,13 @@ Package: desert-image-writer
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 180
+Installed-Size: 280
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libjson-glib-1.0-0, util-linux, udisks2, coreutils, pkexec | policykit-1
 Filename: ./desert-image-writer_6.0_amd64.deb
-Size: 65160
-MD5sum: ca32ba38531db91de97dc846e9f194d2
-SHA1: 631a39308529302aa116cea79365011d17201cc9
-SHA256: 7895a634672f3017acaf91815f4dd9ff02cd468b898f09fb99e47ddc3cc6e3bb
+Size: 31594
+MD5sum: 3c8c0cfa383cdf0336d767d41665ded7
+SHA1: 6b71251fb23ee698fbd92010d9c3473d05f56f80
+SHA256: d87e2d864471fc7e76b3f2f98292e9b4f191fb7dec8a4a010fdde9e34c191601
 Section: utils
 Priority: optional
 Description: Graphical utility to write ISO and IMG images to USB drives
@@ -464,13 +464,13 @@ Package: desert-menu-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 324
+Installed-Size: 328
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6, apt
 Filename: ./desert-menu-plugins_6.0_amd64.deb
-Size: 34158
-MD5sum: b9444fe987c903d65198f1366c3a1395
-SHA1: 1193012dec7a9bd8a9e90c511e99d43187bb28e7
-SHA256: de2ea16415c0f526ed27547f58c10bedb8119f515501c38efd8adbe7e7b794ad
+Size: 37518
+MD5sum: 87ea14cca441008c4b25fbe962f7bda0
+SHA1: b1213dbc1603236e5483d7efdc03b9d0d24d03c1
+SHA256: e73e429cb7c01ca3e86829fc1a77adef8426791ff6c136fe8cc165a458e8c7eb
 Section: x11
 Priority: optional
 Description: Custom application menu and system plugins for XFCE panel
@@ -564,13 +564,13 @@ Package: desert-settings
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 14800
+Installed-Size: 12808
 Depends: libc6, libcairo2, libgdk-pixbuf-2.0-0, libglib2.0-0t64 | libglib2.0-0, libgtk-3-0t64 | libgtk-3-0, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-gl | gstreamer1.0-x, gstreamer1.0-libav, xfconf, xfce4-panel, x11-xserver-utils, pulseaudio-utils, libnotify-bin, polkitd | policykit-1, libglib2.0-bin, ffmpeg, mpv, alsa-utils, psmisc, plymouth, desert-xfdashboard, xfce4-clipman, xfce4-clipman-plugin
 Filename: ./desert-settings_6.0_amd64.deb
-Size: 4784170
-MD5sum: 561aa96ebe1e527cca6ec2fea80269d2
-SHA1: 5727665e6a0bd120639f4c29044494993bc0e4f1
-SHA256: adccbd7d0fef21080cb3e75a332293846adad3fe65921b2829cd8fdd7fbdc677
+Size: 4049976
+MD5sum: a126a7c4e32cd2e8b7e7662b6ff9d950
+SHA1: db47a6e785fb99b16ead28d5c231bd6b69367224
+SHA256: aa1267df8e82021fe70a64707c953cc5e759ecd5b532d02e2825d809cf0e6ed2
 Section: utils
 Priority: optional
 Description: System settings center for DESERT OS
@@ -822,13 +822,13 @@ Package: desert-welcome
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 288
+Installed-Size: 256
 Depends: libc6, libgtk-3-0, libxfconf-0-3, libglib2.0-0
 Filename: ./desert-welcome_6.0_amd64.deb
-Size: 58182
-MD5sum: 7e68d4eaa653d3b2e3a3a643d26d579d
-SHA1: 9e3e48b8f8f677323d65a5d8f5f28599da6863d5
-SHA256: 3b6879e2dbc416f1ef28ca44d8fd17b5af9942310695cde97b2f4f368b49209b
+Size: 23896
+MD5sum: 52ac358e7602dec2345e9c2da7794324
+SHA1: 0c445bac7f9fa1f7ab6ff9dff06ea2fd01579a6d
+SHA256: c945c9cc46013fd8329a743c24b02e1cbbe74296d5fb884373d47ecac169df37
 Section: utils
 Priority: optional
 Description: System setup at startup.
