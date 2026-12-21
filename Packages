@@ -822,13 +822,13 @@ Package: desert-welcome
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 156
+Installed-Size: 288
 Depends: libc6, libgtk-3-0, libxfconf-0-3, libglib2.0-0
 Filename: ./desert-welcome_6.0_amd64.deb
-Size: 58172
-MD5sum: e07284c9dc02fdcb7a26003c852de1bc
-SHA1: ca08debf415b4bbd303c1b19d40cedd294c6e36a
-SHA256: 9f2b9b8d105528450e93b93ee86d6bd2cfcadd4ba9ff4050f50299cfe9033a2a
+Size: 58182
+MD5sum: 7e68d4eaa653d3b2e3a3a643d26d579d
+SHA1: 9e3e48b8f8f677323d65a5d8f5f28599da6863d5
+SHA256: 3b6879e2dbc416f1ef28ca44d8fd17b5af9942310695cde97b2f4f368b49209b
 Section: utils
 Priority: optional
 Description: System setup at startup.
