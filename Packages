@@ -393,13 +393,13 @@ Package: desert-installer
 Version: 6.0
 Architecture: all
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 8300
+Installed-Size: 7129
 Depends: live-boot, live-tools, locales, python3-parted, gparted, python3-gi, gir1.2-gtk-3.0, python3-cairo, python3-defusedxml, python3-yaml, gettext-base, isoquery, librsvg2-common, parted, dosfstools, console-setup, btrfs-progs
 Filename: ./desert-installer_6.0_all.deb
-Size: 6388260
-MD5sum: e086208494e8cadca9c6fe150b997124
-SHA1: 934ad89e03e373a3936b3f669e4bc473c358260b
-SHA256: c86fb2e2beaf0f418f450661d29cdefee0d1e09f07a6dfce5990e9349aa7e46d
+Size: 6176662
+MD5sum: edb44b8a98b299a4276b9df34ca75b9e
+SHA1: b5be989cf9e8a19198e0e10c52c29c4a1331cc79
+SHA256: ba1e4ea0ab2a42a31e3fb2d7f4380eaa6cb110ff7261c33f73197a81ccaecadd
 Section: utils
 Priority: extra
 Description: Graphical system installer for DESERT OS
