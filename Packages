@@ -226,10 +226,10 @@ Recommends: network-manager, pulseaudio-utils, bluez, rfkill, pavucontrol, deser
 Breaks: desert-search
 Replaces: desert-search
 Filename: ./desert-control-center-plugins_6.0_amd64.deb
-Size: 48526
-MD5sum: f1da637963d5d786672e326d80c078fc
-SHA1: 77d2d578df8b0a04479dd06945a9c908872e70b3
-SHA256: 85d1893b0105c7ccbe89ee8792d2a311a85dc9bb972f83f3577c0a6bc25aa451
+Size: 48512
+MD5sum: 6778433b436df4f08f2e1d4646da1bae
+SHA1: 4b3fbfab601cb73b14c65c0c6a0706fcd5cbd2e3
+SHA256: 066a4f58ed127bd72eb626d15b933f2a5caa898f814b0b5161190998e027a60b
 Section: xfce
 Priority: optional
 Description: Control Center panel plugin for XFCE desktop environment
