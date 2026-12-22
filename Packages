@@ -586,24 +586,24 @@ Package: desert-screenshot
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 160
+Installed-Size: 176
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libwnck-3-0, libx11-6, libxfixes3, libcairo2, libgdk-pixbuf-2.0-0
-Recommends: ffmpeg, xclip, libnotify-bin
+Recommends: ffmpeg, xclip, libnotify-bin, pulseaudio-utils, alsa-utils
 Filename: ./desert-screenshot_6.0_amd64.deb
-Size: 42418
-MD5sum: d017d8a4d7a861745515433dabb71689
-SHA1: d7ff8f316dab4e8819f977902746ef3c7629dc93
-SHA256: 36f87a3238929c19bd7d8d559f4681dc3b3b6d4090ce78d2a12181887853fcc1
+Size: 46510
+MD5sum: 90d18f4f8ac28fb49926f89c226ca2e4
+SHA1: ea722322eaa58aa2d4eef04b7606b445c150cc51
+SHA256: 685a159c402f77bc79f10c52701b11ff9cb5511112f5616f138d8378a52eea27
 Section: utils
 Priority: optional
 Description: Native screenshot and screen recording utility for DESERT OS
  Lightweight GTK3 tool with a floating toolbar for capturing the entire
  screen, a selected window, or a custom region, as well as recording
- screen video via ffmpeg.
+ screen video with microphone and system audio via ffmpeg.
  .
- Features built-in localization, system theme integration (Picom and XFWM4),
- delayed capture timer, clipboard support, and interactive post-capture
- thumbnails with drag-and-drop.
+ Features built-in localization, system theme integration (Picom and
+ XFWM4), delayed capture timer, clipboard support, shutter sound, and
+ interactive post-capture thumbnails with drag-and-drop.
 
 Package: desert-settings
 Version: 6.0
