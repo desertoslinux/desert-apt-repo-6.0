@@ -609,10 +609,10 @@ Installed-Size: 176
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libwnck-3-0, libx11-6, libxfixes3, libcairo2, libgdk-pixbuf-2.0-0
 Recommends: ffmpeg, xclip, libnotify-bin, pulseaudio-utils, alsa-utils
 Filename: ./desert-screenshot_6.0_amd64.deb
-Size: 46510
-MD5sum: 90d18f4f8ac28fb49926f89c226ca2e4
-SHA1: ea722322eaa58aa2d4eef04b7606b445c150cc51
-SHA256: 685a159c402f77bc79f10c52701b11ff9cb5511112f5616f138d8378a52eea27
+Size: 46482
+MD5sum: 70ba093267e33b4455bf22a6b9ed6e6a
+SHA1: ca3c8a2cce6f0e553f02def008d38b3ab5b25623
+SHA256: 143755da8354e7d83cc6d83ba39eaa7860835608d5267d653ae98ca2d978b007
 Section: utils
 Priority: optional
 Description: Native screenshot and screen recording utility for DESERT OS

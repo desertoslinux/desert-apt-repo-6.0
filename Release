@@ -2,16 +2,16 @@ Origin: DESERT OS Software Repository
 Label: DESERT OS Software Repository
 Suite: resolute
 Codename: resolute
-Date: Tue, 22 Dec 2026 11:51:40 UTC
+Date: Tue, 22 Dec 2026 14:06:35 UTC
 Architectures: amd64
 Components: main
 Description: Official APT repository for DESERT OS Linux applications
 MD5Sum:
- 75d222f43f5a7556d6984b7b8a6046c2 51504 Packages
- bb268e27603e2e1d52e9e16d3f0f2a78 17441 Packages.gz
+ a4a9c687743866b3f11dbb5a4ead475d 51504 Packages
+ 44368c255edc21aafb3582d8d7a7658f 17441 Packages.gz
 SHA1:
- 2a8e3c30c0c1ec8e7b0578fa42e71d58628f737f 51504 Packages
- dd19970b672f4b2fa8614c742fa6435d6de9df99 17441 Packages.gz
+ cd89397496e48f33b476621a1189282e612d1f5b 51504 Packages
+ d3c67859018856aa50b2bdd58abe5906574fe589 17441 Packages.gz
 SHA256:
- 5a1c8ce5d11e408adf958812a889f37d88c27bf4436da004b27fea353a126cfa 51504 Packages
- ba3edbc3627fc89723d63dffe24e4944ed9769ae023ce8a69a7eb4310eb5e300 17441 Packages.gz
+ 542e509dddd246460327fcf3251f62b4410432767861eac421676c55a27751b3 51504 Packages
+ 1782314fe7e19c2f8eac1f7b8325cff4b1faef3e0ebf0a3f94c89fabe7182597 17441 Packages.gz
