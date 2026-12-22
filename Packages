@@ -124,6 +124,28 @@ Description: Simple calendar
  navigate through months and years, manage personal schedules, and seamlessly
  create, view, or delete local events with background desktop reminders.
 
+Package: desert-camera
+Version: 6.0
+Architecture: amd64
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 140
+Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libgstreamer1.0-0, libjson-glib-1.0-0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good
+Recommends: gstreamer1.0-plugins-ugly, gstreamer1.0-libav
+Filename: ./desert-camera_6.0_amd64.deb
+Size: 35254
+MD5sum: dbc0e189d955473d2e78cf58efba1cf0
+SHA1: 99e2ce5d7caefa7d84c688464351153e2678a4d8
+SHA256: 3238c50f302c785eb55cb278e63370467eb47ecfcff4c084755fb6b9c0faaea3
+Section: utils
+Priority: optional
+Description: Simple webcam photo and video capture utility for DESERT OS
+ DESERT Camera is a lightweight native GTK3 and GStreamer application
+ for taking photos and recording videos using V4L2 webcams.
+ .
+ Features include live preview with horizontal mirroring, 3-second
+ self-timer, automatic device hot-plug detection, hardware capability
+ probing, and built-in multi-language support.
+
 Package: desert-cleaner
 Version: 6.0
 Architecture: amd64
@@ -200,14 +222,14 @@ Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 392
 Depends: libgtk-3-0, libxfce4panel-2.0-4, libglib2.0-0, redshift, procps, psmisc
-Recommends: network-manager, pulseaudio-utils, bluez, rfkill, pavucontrol
+Recommends: network-manager, pulseaudio-utils, bluez, rfkill, pavucontrol, desert-screenshot
 Breaks: desert-search
 Replaces: desert-search
 Filename: ./desert-control-center-plugins_6.0_amd64.deb
-Size: 48480
-MD5sum: c35b75dfad75b96e61fcedd37d72e702
-SHA1: d80c2512a6aeb43472e6226e02c1afcca13c07fd
-SHA256: 5e8ec9bfa7fa81064c2e0410e6971bd38cdc4860739605d165b4808ddf23d60f
+Size: 48526
+MD5sum: f1da637963d5d786672e326d80c078fc
+SHA1: 77d2d578df8b0a04479dd06945a9c908872e70b3
+SHA256: 85d1893b0105c7ccbe89ee8792d2a311a85dc9bb972f83f3577c0a6bc25aa451
 Section: xfce
 Priority: optional
 Description: Control Center panel plugin for XFCE desktop environment
@@ -560,6 +582,29 @@ Description: Graphical system release upgrader for DESERT OS Linux
  the system by switching APT repositories and running a full distribution
  upgrade with automatic rollback on failure.
 
+Package: desert-screenshot
+Version: 6.0
+Architecture: amd64
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 160
+Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libwnck-3-0, libx11-6, libxfixes3, libcairo2, libgdk-pixbuf-2.0-0
+Recommends: ffmpeg, xclip, libnotify-bin
+Filename: ./desert-screenshot_6.0_amd64.deb
+Size: 42514
+MD5sum: 615e8e8743710a036741327c1742ca88
+SHA1: 48e397e6df23728201e7da0115318abe78e62141
+SHA256: 30b75cebc1707257ffbce3d8c8b3c2ffa53de800b48d61d1c145b0a2d24a253d
+Section: utils
+Priority: optional
+Description: Native screenshot and screen recording utility for DESERT OS
+ Lightweight GTK3 tool with a floating toolbar for capturing the entire
+ screen, a selected window, or a custom region, as well as recording
+ screen video via ffmpeg.
+ .
+ Features built-in localization, system theme integration (Picom and XFWM4),
+ delayed capture timer, clipboard support, and interactive post-capture
+ thumbnails with drag-and-drop.
+
 Package: desert-settings
 Version: 6.0
 Architecture: amd64
@@ -646,14 +691,14 @@ Package: desert-software
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 376
+Installed-Size: 444
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libgdk-pixbuf-2.0-0, libappstream5 | libappstream4, libcurl4t64 | libcurl4, libjson-glib-1.0-0, apt, dpkg, pkexec, libgtk-3-bin, flatpak
 Recommends: pacstall
 Filename: ./desert-software_6.0_amd64.deb
-Size: 56210
-MD5sum: 0c1f25fa7f8256cb64cbaf0d9f2eb4af
-SHA1: 03abe1e5a34b56933ab20151c0d605473a5f4981
-SHA256: 7c489204a6ef3bb6ff864a1e5d1b5a569e2c27dd92ce844f15039005fb729fc3
+Size: 66938
+MD5sum: 168170be02ac87400f0214ad56005b2d
+SHA1: f0cb30fddd568fb1d95a952a0e32565bbc6702fd
+SHA256: 8454afb745e8e983cb3babc3120ec0b15f1e49334b47d45ef320b9258906c323
 Section: utils
 Priority: optional
 Description: Advanced Software Center for DESERT OS
