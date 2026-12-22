@@ -563,6 +563,25 @@ Description: Power profile mode indicator for DESERT OS
  status-colored tray icons, built-in localization for 13 languages, and
  native GTK3 integration.
 
+Package: desert-printers
+Version: 6.0
+Architecture: amd64
+Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
+Installed-Size: 240
+Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libcairo2, libcups2t64 | libcups2, libgdk-pixbuf-2.0-0, libpango-1.0-0, libpangocairo-1.0-0, cups-client, sane-utils, pkexec | policykit-1
+Recommends: cups, sane-airscan, system-config-printer, xdg-utils
+Filename: ./desert-printers_6.0_amd64.deb
+Size: 62704
+MD5sum: 5b9f71a539b1790999eb13829520fb7e
+SHA1: ba3f5c79bcffc00c8ff6fb504d60107b226ac0a2
+SHA256: e08e59c64f5b7be00f262b9bb30b8a0f805ae5bdbdd749279b57d0da6cf522c3
+Section: utils
+Priority: optional
+Description: Printers and Scanners utility for DESERT OS
+ Native GTK3 application for managing CUPS printers, print queues,
+ and scanning documents or photos via SANE (flatbed and ADF) with
+ export to PDF, JPEG, and PNG.
+
 Package: desert-release-upgrader
 Version: 6.0
 Architecture: amd64
