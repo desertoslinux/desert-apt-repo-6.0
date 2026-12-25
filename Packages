@@ -1238,7 +1238,7 @@ Description: Xfce desktop background, icons and root menu (common files)
 Original-Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
 
 Package: xfwm4
-Version: 6.0-1
+Version: 6.0
 Architecture: amd64
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
 Installed-Size: 3047
@@ -1246,11 +1246,11 @@ Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libepoxy0 (>= 1.5.2), libgdk-pix
 Recommends: librsvg2-common
 Suggests: xfce4
 Provides: x-window-manager
-Filename: ./xfwm4_6.0-1_amd64.deb
-Size: 542022
-MD5sum: 2fe86cd90a44e5d0dfc7b0fb4a937fdc
-SHA1: 531c0cb27edcc24431807ac98dc3349fab63966f
-SHA256: 5775eb3d27bb78a454538de428512889d4f245ab57492b23dd1cc62889e6b958
+Filename: ./xfwm4_6.0_amd64.deb
+Size: 541970
+MD5sum: 1ab4245dd5e9e210865c68a0e69436f4
+SHA1: 41873478dfd1e351acf60c7f6051054c9263a217
+SHA256: cdba050a38612e0b480860cbe65b7431e0c6ee84b480b58f43c11759fda7b606
 Section: xfce
 Priority: optional
 Homepage: https://docs.xfce.org/xfce/xfwm4/start
