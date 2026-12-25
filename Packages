@@ -1247,10 +1247,10 @@ Recommends: librsvg2-common
 Suggests: xfce4
 Provides: x-window-manager
 Filename: ./xfwm4_6.0_amd64.deb
-Size: 541970
-MD5sum: 1ab4245dd5e9e210865c68a0e69436f4
-SHA1: 41873478dfd1e351acf60c7f6051054c9263a217
-SHA256: cdba050a38612e0b480860cbe65b7431e0c6ee84b480b58f43c11759fda7b606
+Size: 541924
+MD5sum: d22af7292ff99d6677e3cbd50f1491ae
+SHA1: 88678c72017a2815859954dc4158433aa277819f
+SHA256: 2641bc3d127c23b97726ccd626c210497aa2c2672be0a5302f7737f444410a6a
 Section: xfce
 Priority: optional
 Homepage: https://docs.xfce.org/xfce/xfwm4/start
