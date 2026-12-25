@@ -1190,17 +1190,17 @@ Description: panel for Xfce4 desktop environment
  might be worth a try.
 
 Package: xfdesktop4
-Version: 6.0-1
+Version: 6.0
 Architecture: amd64
 Maintainer: Xubuntu Developers <xubuntu-devel@lists.ubuntu.com>
 Installed-Size: 847
-Depends: exo-utils, xfdesktop4-data (= 6.0-1), libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libexo-2-0 (>= 0.11.0), libgarcon-1-0 (>= 0.3.0), libgarcon-gtk3-1-0 (>= 0.6.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.83.0), libgtk-3-0t64 (>= 3.21.4), libgtk-layer-shell0 (>= 0.6.0), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.44.6), libthunarx-3-0 (>= 4.17.10~), libx11-6, libxfce4ui-2-0 (>= 4.15.6), libxfce4util7 (>= 4.9.0), libxfce4windowing-0-0 (>= 4.19.9), libxfconf-0-3 (>= 4.19.3), libyaml-0-2
+Depends: exo-utils, xfdesktop4-data (= 6.0), libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libexo-2-0 (>= 0.11.0), libgarcon-1-0 (>= 0.3.0), libgarcon-gtk3-1-0 (>= 0.6.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.83.0), libgtk-3-0t64 (>= 3.21.4), libgtk-layer-shell0 (>= 0.6.0), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.44.6), libthunarx-3-0 (>= 4.17.10~), libx11-6, libxfce4ui-2-0 (>= 4.15.6), libxfce4util7 (>= 4.9.0), libxfce4windowing-0-0 (>= 4.19.9), libxfconf-0-3 (>= 4.19.3), libyaml-0-2
 Recommends: default-dbus-session-bus | dbus-session-bus, librsvg2-common, tumbler, xdg-user-dirs
-Filename: ./xfdesktop4_6.0-1_amd64.deb
-Size: 225292
-MD5sum: 45ad16ed5a9828de0a1fc1bafb93bd61
-SHA1: 59a2fa3ab349ac9597a1a61c3e0f1383d0876c99
-SHA256: bd9c88b1d5ae38c6b7d872e4d61e67b1b666f90f157494881ef6f205b62db6b6
+Filename: ./xfdesktop4_6.0_amd64.deb
+Size: 225274
+MD5sum: dc323033ccc9fcfaeff4dffb87f6cca8
+SHA1: 1111ac12322787b6dac832d11a326eb0f4a26cf6
+SHA256: 28b13c639fc3aa911a019c70de08dd8389af87ca6ef07c7f321972976cede6f2
 Section: xfce
 Priority: optional
 Homepage: https://docs.xfce.org/xfce/xfdesktop/start
@@ -1214,15 +1214,15 @@ Original-Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
 
 Package: xfdesktop4-data
 Source: xfdesktop4
-Version: 6.0-1
+Version: 6.0
 Architecture: all
 Maintainer: Xubuntu Developers <xubuntu-devel@lists.ubuntu.com>
 Installed-Size: 1648
-Filename: ./xfdesktop4-data_6.0-1_all.deb
-Size: 323308
-MD5sum: 3d4e53616a3833026714ef0523d4d794
-SHA1: 4bc487a8d64b56c50faeea85cd135d152ff34114
-SHA256: f13d3f8e0da1ee24570b58451121a6387419a9b7feef2195ce1c6ac2ca6383e4
+Filename: ./xfdesktop4-data_6.0_all.deb
+Size: 323190
+MD5sum: b397f4a0ba2b59f4e6ecc0f9b0af821f
+SHA1: 3674ca99ff56edfd32439e78878cb754e96b37aa
+SHA256: 3b1227039f13fe1472912801d51d36ae9588de05fd81fb51d7ca6a0ddf6d6ad4
 Section: xfce
 Priority: optional
 Multi-Arch: foreign
