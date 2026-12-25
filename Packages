@@ -955,16 +955,16 @@ Description: Fingerprint Configuration Tool
 
 Package: gir1.2-libxfce4panel-2.0
 Source: xfce4-panel
-Version: 6.0-1
+Version: 6.0
 Architecture: amd64
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
 Installed-Size: 64
 Depends: gir1.2-gio-2.0, gir1.2-glib-2.0, gir1.2-gobject-2.0, gir1.2-gtk-3.0, gir1.2-libxfce4util-1.0 (>= 4.17.2), libxfce4panel-2.0-4 (>= 4.19.1)
-Filename: ./gir1.2-libxfce4panel-2.0_6.0-1_amd64.deb
-Size: 43068
-MD5sum: 2160a0f86e8a5f7ad0d5ed1e59abd4e3
-SHA1: 76f4df7e631bf3bf48e4882c9351db5e7a1b8324
-SHA256: 64d1ace15bd0515d32aff132acecfe5d5aea272cc51dd2a2b0a1e4cc0d663310
+Filename: ./gir1.2-libxfce4panel-2.0_6.0_amd64.deb
+Size: 43066
+MD5sum: a3dde3b664e2f5b40725bb9b9aa361e7
+SHA1: 96584d256ec3ffe38002d2e778887608bd7ebd04
+SHA256: 4eab947300dfd0fec706052ce66afefe4c55474e314c101bb0deeb2d58522aa0
 Section: introspection
 Priority: optional
 Homepage: https://docs.xfce.org/xfce/xfce4-panel/start
@@ -1024,16 +1024,16 @@ Description: Smart PAM module for fingerprint authentication
 
 Package: libxfce4panel-2.0-4
 Source: xfce4-panel
-Version: 6.0-1
+Version: 6.0
 Architecture: amd64
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
 Installed-Size: 242
 Depends: libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.56.0), libgtk-3-0t64 (>= 3.21.5), libgtk-layer-shell0 (>= 0.6.0), libwayland-client0 (>= 1.20.0), libxfce4ui-2-0 (>= 4.17.2), libxfce4util7 (>= 4.17.2), libxfce4windowing-0-0 (>= 4.20.1)
-Filename: ./libxfce4panel-2.0-4_6.0-1_amd64.deb
+Filename: ./libxfce4panel-2.0-4_6.0_amd64.deb
 Size: 87128
-MD5sum: b5d0397742fcf1309b7bf4e0772922ab
-SHA1: a38c3da1f15692c2da039a976c56a48fe613974a
-SHA256: 275caef7f71ecda32a889d656b598109f604ffaf9b4f47681ccf9b867faf324e
+MD5sum: d9991c0741a41ef96ae9937ef6f4ff5b
+SHA1: 7c857cd0c42eb1f3559e302519a5f237e7dbe8e4
+SHA256: f9497175145d8f020888c2230a96536d5a2fac9f6c8d4332f113ff2e387fe16d
 Section: libs
 Priority: optional
 Homepage: https://docs.xfce.org/xfce/xfce4-panel/start
@@ -1043,17 +1043,17 @@ Description: Xfce4 panel library (GTK3 variant)
 
 Package: libxfce4panel-2.0-dev
 Source: xfce4-panel
-Version: 6.0-1
+Version: 6.0
 Architecture: amd64
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
 Installed-Size: 676
-Depends: gir1.2-libxfce4panel-2.0 (= 6.0-1), libglib2.0-dev, libgtk-3-dev, libgtk-layer-shell-dev, libxfce4panel-2.0-4 (= 6.0-1), libxfce4util-dev, gir1.2-gio-2.0-dev, gir1.2-glib-2.0-dev, gir1.2-gobject-2.0-dev, gir1.2-gtk-3.0-dev, gir1.2-libxfce4util-1.0-dev
-Provides: gir1.2-libxfce4panel-2.0-dev (= 6.0-1)
-Filename: ./libxfce4panel-2.0-dev_6.0-1_amd64.deb
-Size: 86584
-MD5sum: c7c107b9c85efe2e93e270cfc2bfe24f
-SHA1: b73ec66464386d32f356bb162516592b984d77de
-SHA256: 764b60107fc6d6a2d18a54819f510bca3df50388cdb10279b7fe72b1eb5caadf
+Depends: gir1.2-libxfce4panel-2.0 (= 6.0), libglib2.0-dev, libgtk-3-dev, libgtk-layer-shell-dev, libxfce4panel-2.0-4 (= 6.0), libxfce4util-dev, gir1.2-gio-2.0-dev, gir1.2-glib-2.0-dev, gir1.2-gobject-2.0-dev, gir1.2-gtk-3.0-dev, gir1.2-libxfce4util-1.0-dev
+Provides: gir1.2-libxfce4panel-2.0-dev (= 6.0)
+Filename: ./libxfce4panel-2.0-dev_6.0_amd64.deb
+Size: 86594
+MD5sum: 95e0fe791f649ec0790cc9f275926f16
+SHA1: 9edab52cc7ee21617cf2e30dcfa9b4cd7de9af8d
+SHA256: f0d1565a1a7676224370a3535ac1cb6fe5476d123d7203f25fa66d3a1472136b
 Section: libdevel
 Priority: optional
 Homepage: https://docs.xfce.org/xfce/xfce4-panel/start
@@ -1171,16 +1171,16 @@ Description: Modern, minimalist taskbar for Xfce
  running. Commonly referred to as a dock.
 
 Package: xfce4-panel
-Version: 6.0-1
+Version: 6.0
 Architecture: amd64
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
 Installed-Size: 6597
 Depends: exo-utils, libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.34), libcairo2 (>= 1.10.0), libdbusmenu-gtk3-4 (>= 0.4.2), libexo-2-0 (>= 0.11.0), libgarcon-1-0 (>= 4.17.0), libgarcon-gtk3-1-0 (>= 4.17.0), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0t64 (>= 2.70.0), libgtk-3-0t64 (>= 3.22.29), libgtk-layer-shell0 (>= 0.6.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libwayland-client0 (>= 1.20.0), libwnck-3-0 (>= 43.0), libx11-6, libxext6, libxfce4panel-2.0-4 (>= 4.20.3), libxfce4ui-2-0 (>= 4.17.2), libxfce4util7 (>= 4.17.2), libxfce4windowing-0-0 (>= 4.20.1), libxfconf-0-3 (>= 4.12.1)
-Filename: ./xfce4-panel_6.0-1_amd64.deb
-Size: 914696
-MD5sum: 48a93d5c1270bc27b4d469706a78c9f5
-SHA1: a2937ff9a286cf88eb6ddabf99f9bf939e7a2c6b
-SHA256: 546e0995edcc61a1546ec8eedd45f9adf48d2cd16bc25602ec092acc06048a34
+Filename: ./xfce4-panel_6.0_amd64.deb
+Size: 913358
+MD5sum: af503404244d8a2be4dc63d818b788ce
+SHA1: 794e451a7375f98636e71e586f14ed22cd5babe8
+SHA256: 00a84fa491da9aac41d0a5818936bc4758ed83570c2df2bf81fe89f9d72d4635
 Section: xfce
 Priority: optional
 Homepage: https://docs.xfce.org/xfce/xfce4-panel/start
