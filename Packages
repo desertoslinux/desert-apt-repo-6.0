@@ -247,13 +247,13 @@ Package: desert-datetime-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 272
+Installed-Size: 276
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6
 Filename: ./desert-datetime-plugins_6.0_amd64.deb
-Size: 18964
-MD5sum: 6633eeecbd6e492e2fec76843cf47342
-SHA1: 54fec101121d15aa5fa2d7c6607073ce4354e6b2
-SHA256: d010be6f13e4b6d526bd4528889140f4b12ab3ff61000fc0ef165065aaef78f4
+Size: 19096
+MD5sum: f93e639bf01fde26ed9448e9b1034119
+SHA1: ac0a5d1efd2b9c2717aeace0e2c93c0cb82a4b75
+SHA256: 9ebe448f6a238e7ffe965bd3b3030311a8c5ca91b50d5b16b97270cbabaf7836
 Section: x11
 Priority: optional
 Description: Date and time panel plugin for XFCE
