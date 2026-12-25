@@ -1241,16 +1241,16 @@ Package: xfwm4
 Version: 6.0
 Architecture: amd64
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 3047
+Installed-Size: 6988
 Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libepoxy0 (>= 1.5.2), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.5), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libstartup-notification0 (>= 0.7), libwnck-3-0 (>= 2.91.6), libx11-6 (>= 2:1.2.99.901), libxcomposite1 (>= 1:0.4.6), libxdamage1 (>= 1:1.1), libxext6 (>= 2:1.3.0), libxfce4ui-2-0 (>= 4.11.0), libxfce4util7 (>= 4.9.0), libxfconf-0-3 (>= 4.6.0), libxfixes3 (>= 1:4.0.1), libxinerama1 (>= 2:1.1.4), libxpresent1 (>= 1.0.1), libxrandr2 (>= 2:1.2.99.3), libxrender1 (>= 1:0.9.12), libxres1 (>= 2:1.2.1)
 Recommends: librsvg2-common
 Suggests: xfce4
 Provides: x-window-manager
 Filename: ./xfwm4_6.0_amd64.deb
-Size: 541924
-MD5sum: d22af7292ff99d6677e3cbd50f1491ae
-SHA1: 88678c72017a2815859954dc4158433aa277819f
-SHA256: 2641bc3d127c23b97726ccd626c210497aa2c2672be0a5302f7737f444410a6a
+Size: 1731376
+MD5sum: 75d74b9ee2e13026e01f069642719f36
+SHA1: 710a42013ae34de5dba417bcbf813b7b17eaa7d1
+SHA256: 01f496ebcb87fcb5e0d8f9f3a3397c3dec1b25b0990a6cb4243007b809d573f4
 Section: xfce
 Priority: optional
 Homepage: https://docs.xfce.org/xfce/xfwm4/start
