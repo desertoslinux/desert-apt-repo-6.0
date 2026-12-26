@@ -47,10 +47,10 @@ Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 184
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6
 Filename: ./desert-app-plugins_6.0_amd64.deb
-Size: 36706
-MD5sum: 0e89b52511251ed621c2de0e29110e25
-SHA1: 0a3aeb0282d7b56d6698b5d7949f252efee369b2
-SHA256: 867f7cc90ad206f485088f3a856ba6f657b0b33121817c852c536d5624e1313f
+Size: 37148
+MD5sum: 67514dd4450a4ea1101a22aae61fe54a
+SHA1: 5399fd4922a1b9eb91bcc955d54a518150205671
+SHA256: 7e2590b165dc52dc833bddfee7cb3e17de3bb0d17976bb15afa09ba14a7eca11
 Section: x11
 Priority: optional
 Description: Application launcher plugin for the XFCE panel
@@ -90,13 +90,13 @@ Package: desert-calculator
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 124
+Installed-Size: 252
 Depends: libc6, libgtk-3-0, libglib2.0-0
 Filename: ./desert-calculator_6.0_amd64.deb
-Size: 20836
-MD5sum: bbf08410a702673cf5f7abf91d64c7f0
-SHA1: 80d7cc3e9cc8759bcd2d37061f106430bc32b08e
-SHA256: f9c295c35c491bead4a93ad9bc6984f20482474e2cf09e3e44f5dfbddd785626
+Size: 21036
+MD5sum: 7c33f12c5164e2c5d00eab04fd24e884
+SHA1: 902bec995cd773014da4f067ca9252e3b1dc0be7
+SHA256: 480b049906c8d5e370b46c3a66e8d68609c5e89704639cfad78ad655f87dda29
 Section: x11
 Priority: optional
 Description: Fast and lightweight GTK3 calculator for DESERT OS
@@ -109,13 +109,13 @@ Package: desert-calendar
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 196
+Installed-Size: 340
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libjson-glib-1.0-0, libnotify4, alsa-utils
 Filename: ./desert-calendar_6.0_amd64.deb
-Size: 31378
-MD5sum: 6a1484c3c574ad317da713dce2b08ff1
-SHA1: 332fe36d32ce9f137031dea03acfd9e2ff672206
-SHA256: 37a036e498e197e9646e55b3b2328cce68661dd2785c2c741441c52d0d3c51c3
+Size: 31648
+MD5sum: 914dc89e6366082da222b87e9bf881a5
+SHA1: ea846b6d962070e2b4b1f7fbf861b4165e562a6d
+SHA256: 96c9d6283d6bc663a59f6ef4199bf1bbfd72c1021e2c7ac448c7804f69e7554a
 Section: x11
 Priority: optional
 Description: Simple calendar
@@ -150,15 +150,15 @@ Package: desert-cleaner
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 168
+Installed-Size: 308
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libgsound0t64 | libgsound0, libnotify4, pkexec, apt, dpkg
 Recommends: desert-sounds, xfconf
 Suggests: flatpak
 Filename: ./desert-cleaner_6.0_amd64.deb
-Size: 35506
-MD5sum: 7882ac883a8364712bc06481e4be1ff8
-SHA1: 4dfc3b0091be3c6aed8294f1a78a4f2a9fd860dc
-SHA256: 24046450f7f911342943b7b927ea2d8bec2f88983b2390e386b7f3ad006b62aa
+Size: 35690
+MD5sum: 2432325caf77d8a3e279e510fa9456b0
+SHA1: d39af24dbe035d494368a29b0c621fb18f2e86d4
+SHA256: d6f2e373a796614302de666699f8b2783b04c02b62730c9e38c9f502c4f250d5
 Section: utils
 Priority: optional
 Description: Advanced system cleaning utility for DESERT OS Linux
@@ -195,14 +195,14 @@ Package: desert-cloud-master
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 136
+Installed-Size: 264
 Depends: libc6, libgtk-3-0 | libgtk-3-0t64, libglib2.0-0 | libglib2.0-0t64, libnotify4, rclone, fuse3 | fuse, libglib2.0-bin, procps
 Recommends: notification-daemon | xfce4-notifyd | dunst
 Filename: ./desert-cloud-master_6.0_amd64.deb
-Size: 23610
-MD5sum: a30d9cfc7e07d9716e195440e9b14cfa
-SHA1: 730eb41ff85609eee41dc16fc82bee4346f04cea
-SHA256: bd686afa14ed1651dc9bebe7e3300c720311a814cad88b349e2d04c95e484015
+Size: 23774
+MD5sum: ecd588535d00052471358adc1ccf0d06
+SHA1: 56492f80c60849f27425f7b63e3a1eed049af980
+SHA256: c31e9e1a2cb2d74074c3d3c256e585e3975917bd52afb45a34a8f996fa3c7a44
 Section: utils
 Priority: optional
 Description: Cloud storage manager for DESERT OS Linux
@@ -222,14 +222,14 @@ Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 392
 Depends: libgtk-3-0, libxfce4panel-2.0-4, libglib2.0-0, redshift, procps, psmisc
-Recommends: network-manager, pulseaudio-utils, bluez, rfkill, pavucontrol, desert-screenshot
+Recommends: network-manager, pulseaudio-utils, bluez, rfkill, pavucontrol
 Breaks: desert-search
 Replaces: desert-search
 Filename: ./desert-control-center-plugins_6.0_amd64.deb
-Size: 48498
-MD5sum: e9147529905e083122238e3cecb1ea7c
-SHA1: 6029d7e5cd3adc26769e287ec0889e4f23465b50
-SHA256: c5403d7608f22e1d475da972ec659374aadfc7566f435bf23413674b6dcebc1f
+Size: 48354
+MD5sum: 5a922a6012761602a35101d887368632
+SHA1: 34b5f455f83fa16800ca0c183978b609891b63ef
+SHA256: b5846320b2e103a2e4ab405641e3ebcd7effba03943be594c801055d778d7309
 Section: xfce
 Priority: optional
 Description: Control Center panel plugin for XFCE desktop environment
@@ -250,10 +250,10 @@ Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 276
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6
 Filename: ./desert-datetime-plugins_6.0_amd64.deb
-Size: 19096
-MD5sum: f93e639bf01fde26ed9448e9b1034119
-SHA1: ac0a5d1efd2b9c2717aeace0e2c93c0cb82a4b75
-SHA256: 9ebe448f6a238e7ffe965bd3b3030311a8c5ca91b50d5b16b97270cbabaf7836
+Size: 19266
+MD5sum: 8898b9f9315b8a3af678b88a63d9e0a3
+SHA1: e45816b033cd33a7d6f97c52cd4fa6815886eb8f
+SHA256: ad3496008891151da8177a3ff3d6a88b2d0668faaa24f3991c8cfe371668edb6
 Section: x11
 Priority: optional
 Description: Date and time panel plugin for XFCE
@@ -266,13 +266,13 @@ Package: desert-deb-installer
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 148
+Installed-Size: 280
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, apt, dpkg, pkexec | policykit-1, procps
 Filename: ./desert-deb-installer_6.0_amd64.deb
-Size: 29546
-MD5sum: 8b69013d7f28fff144361b8080db954d
-SHA1: 86ba8888b52288ae72e7b18778e84c248354678e
-SHA256: b3db38ad59487d308db5380d12faaa9a743a22b7c54e7fed191d50b9cc9d5d49
+Size: 29790
+MD5sum: 3a9685ccbbe2701ca1388988eddafb0f
+SHA1: 085c88f7e81afb516feca33df6b36dbec6f682f8
+SHA256: bdb3416aaac79c7c0a692f99543c332adf4e20dd568f171bc7b3a0fd9cfd1726
 Section: utils
 Priority: optional
 Description: Graphical installer for local .deb packages
@@ -392,10 +392,10 @@ Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 280
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libjson-glib-1.0-0, util-linux, udisks2, coreutils, pkexec | policykit-1
 Filename: ./desert-image-writer_6.0_amd64.deb
-Size: 31692
-MD5sum: 23b878a4024d54f0b6ef210961c910ac
-SHA1: 83a1c750f8b4c1a90928a8d5cd27df44c1344130
-SHA256: 1c92b63ff2781423bfecc9fd06a976f0e94e473ed11d9a849c0f1da0eb56e914
+Size: 31500
+MD5sum: 4fa09521b2d9c8599f16594c690264aa
+SHA1: e7ab42c5aa5ca4434158a86d6170b7bef29ead46
+SHA256: 4ab0d9adde9e997439953111acb09f1e8772cac95f951a9a96972e9b613945e0
 Section: utils
 Priority: optional
 Description: Graphical utility to write ISO and IMG images to USB drives
@@ -486,13 +486,13 @@ Package: desert-menu-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 332
+Installed-Size: 328
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6, apt
 Filename: ./desert-menu-plugins_6.0_amd64.deb
-Size: 38532
-MD5sum: 9e4249257fd0c3c7b50626863fad8338
-SHA1: 0b4a5969949e2cc50e2b0f660faa71113ac99875
-SHA256: 0eaf023050043b796ea207b10c4818b4a4a87ab624981579f91f01a0cf6e3eb4
+Size: 37772
+MD5sum: cc11d3533a5ce531502c4776c7438060
+SHA1: 88222b651a96122d9d3db2e36833e0a163de9b6c
+SHA256: 349ec2b6d9117ae6b2ac96087adfdbb80c70f89404cddc8c419f46b40378308b
 Section: x11
 Priority: optional
 Description: Custom application menu and system plugins for XFCE panel
@@ -505,13 +505,13 @@ Package: desert-mirror-optimizer
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 252
+Installed-Size: 396
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, curl, pkexec | policykit-1, mawk | gawk, apt, libnotify-bin
 Filename: ./desert-mirror-optimizer_6.0_amd64.deb
-Size: 40654
-MD5sum: 7484f864092a400747c1f0c086a8e53f
-SHA1: b12a6f23bb884203b80bf4640545ae913cbaf54d
-SHA256: 5423cd1aab832b12916e2d8d392b56566bc50f6119b956638a524999ddd5c66d
+Size: 40676
+MD5sum: a7822a065598a4dcacd41a555a776c1e
+SHA1: 8e7b25fe406386359ea58b9eb01803e70a9327be
+SHA256: 9fe94730644edba34da76cfb227b08bdffaee29e9ff7146e9d88ac1ccb752524
 Section: admin
 Priority: optional
 Description: Native utility for benchmarking and optimizing Ubuntu APT mirrors
@@ -647,10 +647,10 @@ Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 11408
 Depends: libc6, libcairo2, libgdk-pixbuf-2.0-0, libglib2.0-0t64 | libglib2.0-0, libgtk-3-0t64 | libgtk-3-0, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-gl | gstreamer1.0-x, gstreamer1.0-libav, xfconf, xfce4-panel, x11-xserver-utils, pulseaudio-utils, libnotify-bin, polkitd | policykit-1, libglib2.0-bin, ffmpeg, mpv, alsa-utils, psmisc, plymouth, desert-xfdashboard, xfce4-clipman, xfce4-clipman-plugin
 Filename: ./desert-settings_6.0_amd64.deb
-Size: 3715620
-MD5sum: 5acd8c65b4c9a3b51efdded8315c5314
-SHA1: 3878ec30478f71c0a155b9a8f2d62b557f8a89ce
-SHA256: 8d08ed60493d678bbf87b520c670b5e66b28aaf579660de8b48582111e98b153
+Size: 3716620
+MD5sum: 32713d10c95d0d11f5cb26e9c7d5de95
+SHA1: f43ef6223d4bd4b74425576dc6d429ed3ac8c500
+SHA256: 230aa3bfae5b944e1f3f465b404c25711b59bb4381ca8acad589b79f83be7564
 Section: utils
 Priority: optional
 Description: System settings center for DESERT OS
@@ -769,10 +769,10 @@ Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 132
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libcairo2, procps, pkexec | policykit-1
 Filename: ./desert-system-monitor_6.0_amd64.deb
-Size: 30366
-MD5sum: 1840cded5be18e248af093fd7a0e31f3
-SHA1: a14d8cf58983363669cdbef751f4804aea0409d9
-SHA256: 688d0df197d5a5771784650daea3638da5f74b37101e5cbdc96305c31b4d147b
+Size: 30698
+MD5sum: 705745a39a819932cd70fe86f615a68b
+SHA1: fa6fab83ce95971d7178ce84f217b44328e42afb
+SHA256: 6857c4b5ebc0296fc32083996c4a662ffbe222c408a1fafae5dd79eba38cd5c3
 Section: utils
 Priority: optional
 Description: System resource and process monitor for DESERT OS
@@ -800,13 +800,13 @@ Package: desert-timezone
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 148
+Installed-Size: 276
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, systemd, locales, accountsservice, pkexec, language-selector-common, apt
 Filename: ./desert-timezone_6.0_amd64.deb
-Size: 30164
-MD5sum: 5a72fc6e932c8539912bd33edc315d69
-SHA1: e8ba140496f4f23cc4fc8dbc21af6316124268de
-SHA256: e03d2d6b408fbeed439396e07956d0a7a15f83d998b1b03d1c96e116bab3d32a
+Size: 29700
+MD5sum: 853ef67c362a31826eab8e02d511eebd
+SHA1: 42dc0779f833509b5db7f2f709b4e5e9315abcc0
+SHA256: 9b624e71ff8e6165ad61fa871b6bda7bee9fe7835768f36b7f73e1907d773d44
 Section: x11
 Priority: optional
 Description: Timezone, clock, and system language manager for DESERT OS
@@ -854,14 +854,14 @@ Package: desert-user-admin
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 160
+Installed-Size: 288
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libgdk-pixbuf-2.0-0, libcairo2, pkexec | policykit-1, passwd, accountsservice
 Recommends: lightdm
 Filename: ./desert-user-admin_6.0_amd64.deb
-Size: 33280
-MD5sum: f9f2caaff8dbbe3a7a0f9388949f86b9
-SHA1: f20cd8b215e5763c3a6a1f6861fa15752a2a5e97
-SHA256: 8002d25a6d11ed2e8d04435f488afe0e479bbb40055a7b6bcc4553aaa74f3ff1
+Size: 33636
+MD5sum: d568ae7da8a76755d797013648f80fc5
+SHA1: 07a891a84fc392f848fc220b4d62acf5787d245c
+SHA256: e903291d993e387acb39314ca3515a92f40a3ef4225e56bc028cd99759dc3feb
 Section: admin
 Priority: optional
 Description: User account and group management utility for DESERT OS
@@ -874,13 +874,13 @@ Package: desert-weather-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 657
+Installed-Size: 848
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libsoup2.4-1, libjson-glib-1.0-0, libglib2.0-0t64, libc6
 Filename: ./desert-weather-plugins_6.0_amd64.deb
-Size: 234206
-MD5sum: c796890425e9858ad192cd4756fa210a
-SHA1: 4d7011b5f9ec8d4572f7452bf63a0622f64b64b8
-SHA256: 02e303c58a94b6fb41d7c606b4e04f2fa289c7559a8254ef97d108165f5e77ad
+Size: 234686
+MD5sum: ff19db48890983e67110fe39464369ed
+SHA1: 79845d28af5002990c0c8d4f3a55fa507241f5ae
+SHA256: 1c29534f5b0a2e6c8d60f659dab7844385a1a3954e2d07bd394c937007a80ed8
 Section: x11
 Priority: optional
 Description: Weather plugin for the XFCE panel
@@ -904,10 +904,10 @@ Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 260
 Depends: libc6, libgtk-3-0, libxfconf-0-3, libglib2.0-0
 Filename: ./desert-welcome_6.0_amd64.deb
-Size: 24330
-MD5sum: 7196e20185edcc23b9f822b4624669ae
-SHA1: 5c5c033c0c8ad7b90044043ec6f49d23c3c632fb
-SHA256: 470b920b8a53b943b8468fe05f26eaab56cabd167fc201c9efc6331f628b50cd
+Size: 24478
+MD5sum: d720f9dad907c68f94d42b80ace0898a
+SHA1: 4bb9964adb5259adfdbf6280b69755157774accd
+SHA256: 5ca31436dc1bf4d12b5d46293c26109e44fd12ea54ad69890b004388d00afa97
 Section: utils
 Priority: optional
 Description: System setup at startup.
@@ -1241,16 +1241,16 @@ Package: xfwm4
 Version: 6.0
 Architecture: amd64
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 6988
+Installed-Size: 6996
 Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libepoxy0 (>= 1.5.2), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.5), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libstartup-notification0 (>= 0.7), libwnck-3-0 (>= 2.91.6), libx11-6 (>= 2:1.2.99.901), libxcomposite1 (>= 1:0.4.6), libxdamage1 (>= 1:1.1), libxext6 (>= 2:1.3.0), libxfce4ui-2-0 (>= 4.11.0), libxfce4util7 (>= 4.9.0), libxfconf-0-3 (>= 4.6.0), libxfixes3 (>= 1:4.0.1), libxinerama1 (>= 2:1.1.4), libxpresent1 (>= 1.0.1), libxrandr2 (>= 2:1.2.99.3), libxrender1 (>= 1:0.9.12), libxres1 (>= 2:1.2.1)
 Recommends: librsvg2-common
 Suggests: xfce4
 Provides: x-window-manager
 Filename: ./xfwm4_6.0_amd64.deb
-Size: 1731376
-MD5sum: 75d74b9ee2e13026e01f069642719f36
-SHA1: 710a42013ae34de5dba417bcbf813b7b17eaa7d1
-SHA256: 01f496ebcb87fcb5e0d8f9f3a3397c3dec1b25b0990a6cb4243007b809d573f4
+Size: 1735432
+MD5sum: a69db5e1cbc4f8da0fa5b7badf6356d6
+SHA1: 4e65cb2c1c012d663e7dc6d658dc99663c4167fc
+SHA256: a6ed3b7f6a06e4c696861e2cf4d0bb59669a93dd843952c2adb32d8f2801895a
 Section: xfce
 Priority: optional
 Homepage: https://docs.xfce.org/xfce/xfwm4/start
