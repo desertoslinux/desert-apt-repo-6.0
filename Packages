@@ -1153,22 +1153,19 @@ Description: Desktop integration portal for Flatpak for DESERT.
 Package: xfce4-docklike-plugin
 Version: 6.0
 Architecture: amd64
-Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
-Installed-Size: 5475
-Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgcc-s1 (>= 3.3.1), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.56.0), libgtk-3-0t64 (>= 3.21.5), libgtk-layer-shell0 (>= 0.5.1), libstdc++6 (>= 13.1), libx11-6 (>= 2:1.2.99.901), libxfce4panel-2.0-4 (>= 4.11.0), libxfce4ui-2-0 (>= 4.11.0), libxfce4util7 (>= 4.9.0), libxfce4windowing-0-0 (>= 4.19.4), libxi6 (>= 2:1.2.99.4)
+Maintainer: Yaroslav Kernitskiy <yaroslavsadova1@gmail.com>
+Installed-Size: 6296
+Depends: xfce4-panel, libxfce4panel-2.0-4, libxfce4windowing-0-0, libxfce4ui-2-0, libcairo2
 Filename: ./xfce4-docklike-plugin_6.0_amd64.deb
-Size: 1553988
-MD5sum: 90265b6aa61cdf0a5a38021a69d9f67d
-SHA1: 091ebdcf1353886ff8a46adb00bc5748ba3f3ace
-SHA256: 177278f8b832c27c33cba7b7a31a6f373b31bd6b1153574ed340d4b69ad6c9d9
+Size: 1662252
+MD5sum: 15c5c0f3e484885bacd59ff87ee505bf
+SHA1: 3c20341b6ed61eb3c8eef6c894b3527a5c6c6d36
+SHA256: 4cd5d4bf7bd70c14b96107ac2b41f188ac58d148bd92f2fe63449da0fcd01eac
 Section: xfce
 Priority: optional
-Homepage: https://docs.xfce.org/panel-plugins/xfce4-docklike-plugin/start
-Description: Modern, minimalist taskbar for Xfce
- Docklike Taskbar behaves similarly to many other desktop environments and
- operating systems. Wherein all application windows are grouped together as an
- icon and can be pinned to act as a launcher when the application is not
- running. Commonly referred to as a dock.
+Description: Modern macOS-style docklike taskbar plugin for Xfce panel
+ Custom patched xfce4-docklike-plugin with minimized window previews,
+ magic-lamp geometry lock, compact indicators, and dynamic separator.
 
 Package: xfce4-panel
 Version: 6.0
