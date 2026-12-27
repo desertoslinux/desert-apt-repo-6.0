@@ -47,10 +47,10 @@ Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 184
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6
 Filename: ./desert-app-plugins_6.0_amd64.deb
-Size: 37148
-MD5sum: 67514dd4450a4ea1101a22aae61fe54a
-SHA1: 5399fd4922a1b9eb91bcc955d54a518150205671
-SHA256: 7e2590b165dc52dc833bddfee7cb3e17de3bb0d17976bb15afa09ba14a7eca11
+Size: 36996
+MD5sum: 5f0692eae904a087bacab9f86c110cea
+SHA1: 5c10c42fd1dcef763d72fc133530968d4397c71d
+SHA256: 4027f5bfcf739944b5bdf784074498ec978fbf5b3f777bc7d581249647e95d0a
 Section: x11
 Priority: optional
 Description: Application launcher plugin for the XFCE panel
@@ -226,10 +226,10 @@ Recommends: network-manager, pulseaudio-utils, bluez, rfkill, pavucontrol
 Breaks: desert-search
 Replaces: desert-search
 Filename: ./desert-control-center-plugins_6.0_amd64.deb
-Size: 48354
-MD5sum: 5a922a6012761602a35101d887368632
-SHA1: 34b5f455f83fa16800ca0c183978b609891b63ef
-SHA256: b5846320b2e103a2e4ab405641e3ebcd7effba03943be594c801055d778d7309
+Size: 48280
+MD5sum: 1426634d666e23abe148c6f170578c02
+SHA1: f2bc7ff2ad5f89c1e2ebcc286a101ef9f0b3900a
+SHA256: c4238797ebf38caa33dc4c8ebe1b6c46e5060b5c70e2d5a2ee169e1eb330487d
 Section: xfce
 Priority: optional
 Description: Control Center panel plugin for XFCE desktop environment
@@ -250,10 +250,10 @@ Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 276
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6
 Filename: ./desert-datetime-plugins_6.0_amd64.deb
-Size: 19266
-MD5sum: 8898b9f9315b8a3af678b88a63d9e0a3
-SHA1: e45816b033cd33a7d6f97c52cd4fa6815886eb8f
-SHA256: ad3496008891151da8177a3ff3d6a88b2d0668faaa24f3991c8cfe371668edb6
+Size: 19076
+MD5sum: d4da13a778bd95b2c91b5357cf4f150a
+SHA1: 31c58b378de4068d29cabbde6b3e5456b44a6322
+SHA256: 2514507b647dd12064e52cc893832d55ca079c490bc2d731265f733307835a79
 Section: x11
 Priority: optional
 Description: Date and time panel plugin for XFCE
@@ -489,10 +489,10 @@ Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 328
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6, apt
 Filename: ./desert-menu-plugins_6.0_amd64.deb
-Size: 37772
-MD5sum: cc11d3533a5ce531502c4776c7438060
-SHA1: 88222b651a96122d9d3db2e36833e0a163de9b6c
-SHA256: 349ec2b6d9117ae6b2ac96087adfdbb80c70f89404cddc8c419f46b40378308b
+Size: 37638
+MD5sum: 515d570da6bcfb2011c625a5072335ed
+SHA1: b1354f25b305241a95e00ce725c9c36f47b07312
+SHA256: 36826264ee8e23325552c2738c109b6d081d0ab62e0e64b5903a7fe3e2e3b014
 Section: x11
 Priority: optional
 Description: Custom application menu and system plugins for XFCE panel
@@ -647,10 +647,10 @@ Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 11420
 Depends: libc6, libcairo2, libgdk-pixbuf-2.0-0, libglib2.0-0t64 | libglib2.0-0, libgtk-3-0t64 | libgtk-3-0, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-gl | gstreamer1.0-x, gstreamer1.0-libav, xfconf, xfce4-panel, x11-xserver-utils, pulseaudio-utils, libnotify-bin, polkitd | policykit-1, libglib2.0-bin, ffmpeg, mpv, alsa-utils, psmisc, plymouth, desert-xfdashboard, xfce4-clipman, xfce4-clipman-plugin
 Filename: ./desert-settings_6.0_amd64.deb
-Size: 3720358
-MD5sum: 1264927c5869bcaba73c77a83bf51e5f
-SHA1: fe41d2b92c6dfd0820d4ae67814e5db1030d8ee1
-SHA256: 30f243c49a42e26803d5226c6cbc5ad9243fd49965af90de4af681f26c3a257b
+Size: 3719996
+MD5sum: cc056cb33db5ee4c3c9d8c3a63e3e087
+SHA1: dffc1ce00ca55e1416af8dc9c9d7b25fd51194bf
+SHA256: 6f69e3fdcd242ed99fa40c96de8db2e66acb3ae335f9bd2801e981779eb23c67
 Section: utils
 Priority: optional
 Description: System settings center for DESERT OS
@@ -874,13 +874,13 @@ Package: desert-weather-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 848
+Installed-Size: 840
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libsoup2.4-1, libjson-glib-1.0-0, libglib2.0-0t64, libc6
 Filename: ./desert-weather-plugins_6.0_amd64.deb
-Size: 234686
-MD5sum: ff19db48890983e67110fe39464369ed
-SHA1: 79845d28af5002990c0c8d4f3a55fa507241f5ae
-SHA256: 1c29534f5b0a2e6c8d60f659dab7844385a1a3954e2d07bd394c937007a80ed8
+Size: 234338
+MD5sum: f75d477893077f2cb71ba4e1434bb5a0
+SHA1: 97075c5d7a8b5aeddc0f8c9cb9bc343c2d9e4503
+SHA256: 90e7bc165260f573e823d794185cbca6f5497947086d75b18507cf1f4335c9f6
 Section: x11
 Priority: optional
 Description: Weather plugin for the XFCE panel
@@ -1346,16 +1346,16 @@ Package: xfwm4
 Version: 6.0
 Architecture: amd64
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 6996
+Installed-Size: 6994
 Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libepoxy0 (>= 1.5.2), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.5), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libstartup-notification0 (>= 0.7), libwnck-3-0 (>= 2.91.6), libx11-6 (>= 2:1.2.99.901), libxcomposite1 (>= 1:0.4.6), libxdamage1 (>= 1:1.1), libxext6 (>= 2:1.3.0), libxfce4ui-2-0 (>= 4.11.0), libxfce4util7 (>= 4.9.0), libxfconf-0-3 (>= 4.6.0), libxfixes3 (>= 1:4.0.1), libxinerama1 (>= 2:1.1.4), libxpresent1 (>= 1.0.1), libxrandr2 (>= 2:1.2.99.3), libxrender1 (>= 1:0.9.12), libxres1 (>= 2:1.2.1)
 Recommends: librsvg2-common
 Suggests: xfce4
 Provides: x-window-manager
 Filename: ./xfwm4_6.0_amd64.deb
-Size: 1735432
-MD5sum: a69db5e1cbc4f8da0fa5b7badf6356d6
-SHA1: 4e65cb2c1c012d663e7dc6d658dc99663c4167fc
-SHA256: a6ed3b7f6a06e4c696861e2cf4d0bb59669a93dd843952c2adb32d8f2801895a
+Size: 1737060
+MD5sum: 2239945e1b3635df1a08588f87a7d4a1
+SHA1: 5e4d146fc5d04f65bc6e6fb587865ea478034e0d
+SHA256: aaf857644c15224b782538d4d9b60152ba2c3414bf11b6d21e863fa9469535f7
 Section: xfce
 Priority: optional
 Homepage: https://docs.xfce.org/xfce/xfwm4/start
