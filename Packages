@@ -1189,10 +1189,10 @@ Suggests: thunar-archive-plugin, thunar-media-tags-plugin, gvfs-backends
 Breaks: thunar-data (<< 1.2.3-3)
 Replaces: thunar-data (<< 1.2.3-3)
 Filename: ./thunar_6.0_amd64.deb
-Size: 436716
-MD5sum: 572ab3ba67d6d50c257322f9bca41d6b
-SHA1: c26188257c9f5505223a01ceac046f977426f121
-SHA256: f6e0665a2eb816ca42cb76b23fef40e0dde940dcfe5d960d6d027fe2c7cad6ab
+Size: 437290
+MD5sum: 0f954959a9a6c620e3458fb517abd1df
+SHA1: 22554806a103eaa15dd179be23ac85704b3142b7
+SHA256: 16123159fca9ec5feb01ef54e643f8ad5ca9065ef84213b34be4ab09f78928ee
 Section: xfce
 Priority: optional
 Homepage: https://docs.xfce.org/xfce/thunar/start
