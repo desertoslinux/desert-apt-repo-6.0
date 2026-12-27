@@ -1157,15 +1157,16 @@ Maintainer: Yaroslav Kernitskiy <yaroslavsadova1@gmail.com>
 Installed-Size: 6296
 Depends: xfce4-panel, libxfce4panel-2.0-4, libxfce4windowing-0-0, libxfce4ui-2-0, libcairo2
 Filename: ./xfce4-docklike-plugin_6.0_amd64.deb
-Size: 1662252
-MD5sum: 15c5c0f3e484885bacd59ff87ee505bf
-SHA1: 3c20341b6ed61eb3c8eef6c894b3527a5c6c6d36
-SHA256: 4cd5d4bf7bd70c14b96107ac2b41f188ac58d148bd92f2fe63449da0fcd01eac
+Size: 1662958
+MD5sum: 51bf26ad61a02cfee3bdb97e8746ed6e
+SHA1: 13af6f9cf8d04998ec9a5cacf5cd030bdfc3f3d1
+SHA256: 7abdd0fd40fafa87dc1a6f23679f69b1a5cf485e2508c0a8b3c05423e9ae2984
 Section: xfce
 Priority: optional
 Description: Modern macOS-style docklike taskbar plugin for Xfce panel
  Custom patched xfce4-docklike-plugin with minimized window previews,
- magic-lamp geometry lock, compact indicators, and dynamic separator.
+ magic-lamp geometry lock, compact indicators, dynamic separator,
+ and built-in styling.
 
 Package: xfce4-panel
 Version: 6.0
@@ -1190,14 +1191,14 @@ Package: xfdesktop4
 Version: 6.0
 Architecture: amd64
 Maintainer: Xubuntu Developers <xubuntu-devel@lists.ubuntu.com>
-Installed-Size: 847
-Depends: exo-utils, xfdesktop4-data (= 6.0), libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libexo-2-0 (>= 0.11.0), libgarcon-1-0 (>= 0.3.0), libgarcon-gtk3-1-0 (>= 0.6.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.83.0), libgtk-3-0t64 (>= 3.21.4), libgtk-layer-shell0 (>= 0.6.0), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.44.6), libthunarx-3-0 (>= 4.17.10~), libx11-6, libxfce4ui-2-0 (>= 4.15.6), libxfce4util7 (>= 4.9.0), libxfce4windowing-0-0 (>= 4.19.9), libxfconf-0-3 (>= 4.19.3), libyaml-0-2
+Installed-Size: 765
+Depends: exo-utils, gstreamer1.0-gtk3, xfdesktop4-data (= 6.0), libc6 (>= 2.34), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libexo-2-0 (>= 0.11.0), libgarcon-1-0 (>= 0.3.0), libgarcon-gtk3-1-0 (>= 0.6.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.68.0), libgstreamer1.0-0 (>= 1.0.0), libgtk-3-0t64 (>= 3.21.4), libgtk-layer-shell0 (>= 0.6.0), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.44.6), libthunarx-3-0 (>= 4.17.10~), libx11-6, libxfce4ui-2-0 (>= 4.15.6), libxfce4util7 (>= 4.9.0), libxfce4windowing-0-0 (>= 4.19.9), libxfconf-0-3 (>= 4.19.3), libyaml-0-2
 Recommends: default-dbus-session-bus | dbus-session-bus, librsvg2-common, tumbler, xdg-user-dirs
 Filename: ./xfdesktop4_6.0_amd64.deb
-Size: 225274
-MD5sum: dc323033ccc9fcfaeff4dffb87f6cca8
-SHA1: 1111ac12322787b6dac832d11a326eb0f4a26cf6
-SHA256: 28b13c639fc3aa911a019c70de08dd8389af87ca6ef07c7f321972976cede6f2
+Size: 207284
+MD5sum: b8f849ce9c63c77895f487b1e5ab42dc
+SHA1: bf5d75e185f92500193825ec1cbadd6ae9c7db63
+SHA256: f62897475ea52fc8ef0ad240252c2a97a45c993fefca3a5949cf1192b21913b2
 Section: xfce
 Priority: optional
 Homepage: https://docs.xfce.org/xfce/xfdesktop/start
@@ -1214,12 +1215,12 @@ Source: xfdesktop4
 Version: 6.0
 Architecture: all
 Maintainer: Xubuntu Developers <xubuntu-devel@lists.ubuntu.com>
-Installed-Size: 1648
+Installed-Size: 1907
 Filename: ./xfdesktop4-data_6.0_all.deb
-Size: 323190
-MD5sum: b397f4a0ba2b59f4e6ecc0f9b0af821f
-SHA1: 3674ca99ff56edfd32439e78878cb754e96b37aa
-SHA256: 3b1227039f13fe1472912801d51d36ae9588de05fd81fb51d7ca6a0ddf6d6ad4
+Size: 360796
+MD5sum: 277211f9b5270399741b270d6101ce24
+SHA1: 5f9ba3cdea99489a190927d198b491ed5182a841
+SHA256: 85392d9f467cc27d15c3e0d0d3dff60298acf8e5909ad922051c60ee568e64be
 Section: xfce
 Priority: optional
 Multi-Arch: foreign
