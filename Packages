@@ -1157,16 +1157,16 @@ Maintainer: Yaroslav Kernitskiy <yaroslavsadova1@gmail.com>
 Installed-Size: 6296
 Depends: xfce4-panel, libxfce4panel-2.0-4, libxfce4windowing-0-0, libxfce4ui-2-0, libcairo2
 Filename: ./xfce4-docklike-plugin_6.0_amd64.deb
-Size: 1662958
-MD5sum: 51bf26ad61a02cfee3bdb97e8746ed6e
-SHA1: 13af6f9cf8d04998ec9a5cacf5cd030bdfc3f3d1
-SHA256: 7abdd0fd40fafa87dc1a6f23679f69b1a5cf485e2508c0a8b3c05423e9ae2984
+Size: 1663966
+MD5sum: 4313916c00d57264ff793d9fb99eda57
+SHA1: 88d5ea6eae74cf908efbc5a3245d8f9269c67363
+SHA256: adb85a0a4326fd1587f66445a135dd9b5f1f6156cc9d35843b67beb71de3c05f
 Section: xfce
 Priority: optional
 Description: Modern macOS-style docklike taskbar plugin for Xfce panel
  Custom patched xfce4-docklike-plugin with minimized window previews,
  magic-lamp geometry lock, compact indicators, dynamic separator,
- and built-in styling.
+ built-in styling, and translations.
 
 Package: xfce4-panel
 Version: 6.0
