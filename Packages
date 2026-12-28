@@ -1298,14 +1298,14 @@ Package: xfdesktop4
 Version: 6.0
 Architecture: amd64
 Maintainer: Xubuntu Developers <xubuntu-devel@lists.ubuntu.com>
-Installed-Size: 855
-Depends: exo-utils, xfdesktop4-data (= 6.0), libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libexo-2-0 (>= 0.11.0), libgarcon-1-0 (>= 0.3.0), libgarcon-gtk3-1-0 (>= 0.6.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.83.0), libgtk-3-0t64 (>= 3.21.4), libgtk-layer-shell0 (>= 0.6.0), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.44.6), libthunarx-3-0 (>= 4.17.10~), libx11-6, libxfce4ui-2-0 (>= 4.15.6), libxfce4util7 (>= 4.9.0), libxfce4windowing-0-0 (>= 4.19.9), libxfconf-0-3 (>= 4.19.3), libyaml-0-2
+Installed-Size: 763
+Depends: exo-utils, gstreamer1.0-gtk3, xfdesktop4-data (= 6.0), libc6 (>= 2.34), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libexo-2-0 (>= 0.11.0), libgarcon-1-0 (>= 0.3.0), libgarcon-gtk3-1-0 (>= 0.6.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.68.0), libgstreamer1.0-0 (>= 1.0.0), libgtk-3-0t64 (>= 3.21.4), libgtk-layer-shell0 (>= 0.6.0), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.44.6), libthunarx-3-0 (>= 4.17.10~), libx11-6, libxfce4ui-2-0 (>= 4.15.6), libxfce4util7 (>= 4.9.0), libxfce4windowing-0-0 (>= 4.19.9), libxfconf-0-3 (>= 4.19.3), libyaml-0-2
 Recommends: default-dbus-session-bus | dbus-session-bus, librsvg2-common, tumbler, xdg-user-dirs
 Filename: ./xfdesktop4_6.0_amd64.deb
-Size: 225588
-MD5sum: dd9d54473962909a830b83c9f0d79080
-SHA1: efbd12990d2ee05e459abc9827fa1e5c434d46ea
-SHA256: 31023cf0adb95d22face766a20e0732fb4c1ad3dad33fdf45135c04e5142b169
+Size: 205918
+MD5sum: 557743637308b75fd2d0ce344c6160c9
+SHA1: 1c9b9c2d5ee6ac6f31a5e03be14e2d75cf3d68c3
+SHA256: 29eb07406759ed9a2ec6238d6769af44d7f490f9f1c62cddf244066dce867ac9
 Section: xfce
 Priority: optional
 Homepage: https://docs.xfce.org/xfce/xfdesktop/start
@@ -1324,10 +1324,10 @@ Architecture: all
 Maintainer: Xubuntu Developers <xubuntu-devel@lists.ubuntu.com>
 Installed-Size: 1648
 Filename: ./xfdesktop4-data_6.0_all.deb
-Size: 323190
-MD5sum: b397f4a0ba2b59f4e6ecc0f9b0af821f
-SHA1: 3674ca99ff56edfd32439e78878cb754e96b37aa
-SHA256: 3b1227039f13fe1472912801d51d36ae9588de05fd81fb51d7ca6a0ddf6d6ad4
+Size: 323396
+MD5sum: 97d75c92bf5a6ba1af36929ff8d3c0df
+SHA1: 276140fc02e23e7a0a0fef3fda808f8e647a3665
+SHA256: 524481d524f0e9d884b6755263d026f77e834d46569c863faaa5c79c0d24e196
 Section: xfce
 Priority: optional
 Multi-Arch: foreign

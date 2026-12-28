@@ -5,32 +5,32 @@ Origin: DESERT OS Software Repository
 Label: DESERT OS Software Repository
 Suite: resolute
 Codename: resolute
-Date: Mon, 28 Dec 2026 13:28:44 UTC
+Date: Mon, 28 Dec 2026 13:51:23 UTC
 Architectures: amd64
 Components: main
 Description: Official APT repository for DESERT OS Linux applications
 MD5Sum:
- f8734ffe31e4ed9c1441556c190b6ce2 60557 Packages
- 0d766d6d13457a0766b7c6e2fd19ac08 19658 Packages.gz
+ 4110dd064b7142acc0f72cd3fc653a26 60606 Packages
+ c6fc0ba98a51e0a971cd535bf48ef2f1 19666 Packages.gz
 SHA1:
- ac2ac9adc319a48d6832d294f74063aa852bfa54 60557 Packages
- 6c20f6f147f60fbd5c4facec4e1ece1bbb187cb1 19658 Packages.gz
+ b1118d780a1d68fd97dbbd6dddb63ae756a278da 60606 Packages
+ 3d618559ec654ae671631e50957e3e9fb0d27bc5 19666 Packages.gz
 SHA256:
- 8a39c63a62643a0d97321fcfb9eb794e5939112bce556fadffa42af12a2c9de0 60557 Packages
- 24d11c59cfcb367d607cd19f400e595cbac3e713823309c59fa340a237cd6e27 19658 Packages.gz
+ ab8ae020c02f6f90e733243b8d4d117506d9ac98b3579067702c338cfc8aaa71 60606 Packages
+ e2025e8604dd6fecca5148d8ab55b71efd60ff4e2a01bb511c3bc8df40ae5f8a 19666 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE+O6Hb01WHwV4xsjtue6rFacx3RIFAmsyZAwACgkQue6rFacx
-3RJ8iQ//fZJ2vsUIbtZrypSftODoEBm9Z7ITp/tBY9nzacPkV0Ydhkok5Hg/neaj
-cSokPdg3buRHEFlp4cA3AG85cYmfu85A3rekPyA/trvsHiIYqylQ+kbSOlKcDM86
-k3JqZUgey7nlRmF1bur2STFOt2ZZjZrq7vyI3RzmL48uSOJ6lbMeRkO0Z1AM5rdG
-r1sUxM77nmxzggdZIRcCyTiNsbWdPqJZWre5HJxyUg59g9DvpCsDjF9Zh+Q969rk
-XchniTTiV0+2uzvmGmtUHY0WNkAflnUqzvQtx5qafmRvaxGJlFcOXT9gXfKht5zA
-Zi9FQBQCzbQrNDlBYZ3yQKueKMd9kvAHML8hYny+5aKN+z/wK1XZnr/KkLCv7nIC
-BcGt8ugWohE4Tg80POWgc9JhW1u5NEy/z2iJK0nqSNmqoaOgMvp59/4QRh1Yu2Ig
-+g13HKkFmJvHP06d8r1IHEmX8GMNxKuJaAmFhdg+dBox80eCj++kIRyU7s0Oo6Bw
-Jp2b1T0V9AngyFC+J9IwJ4KnvmBvD7XLsoNxRlLLuRTfwLQh/o/V/puhKbgu+NLg
-Zmi5Buzeqx3b9W6SZHPmNANQ3kpr/t+LMM5iYA4ERm5FmWQ8UXXB131GtcAe4LZM
-bG48MVFDgu3oycBZCfJAoVnpG/CHQerQsdtUiBkyjFnjqIufESk=
-=qKjs
+iQIzBAEBCgAdFiEE+O6Hb01WHwV4xsjtue6rFacx3RIFAmsyaVsACgkQue6rFacx
+3RLccg/+MBlK53Rq5y8RvzEcdo7DMa9zaMHHK3sORy42WUErW9bQpgwmCuesM57D
+Yvbo/gNliLKmj1FkOrZ1YDKif5lcVuW6QK/wNlWWk/CkbOw0RI1n2DzT1HgcJhgl
+5tJiTIx22P+0d4BkYL7ENx/GwFD4X8v1t9IQD3Vz2UCTjbPvZRpH+qV+tRN1SkDb
+juCy9OnJYQvPfviLdhJ2tJ5jGYgyLzwMJf3dBVFTAm/LBbXOJGsRXO/e2T58O0GX
+lrmsCBQ91lk49XCQgrIpGTb4pwLxKLkbfw7EecIMuvxZ3q/ub20Ettc6KJK1AzD6
+L1U0y5SnsUDUQqcS7FeUs9L+MN4i6vSNV9VcaZ54PO6U86IrNX2beMOgFy5ACb1I
+hF9fP5TzQFM2yiNfwrRhin9nledBa3WUQEZ7II0IorjT+bRI00AZKugrOVZgaWL4
+2eagixl3aXqzMfRCy5xtYws/sq1TcAARUntQhKtsUmv9pBLtK5OYmGlSIe0thXWk
+RJB/j5ehPn/Rr9o5OisDUukb1gQtVrMp+NZeZ4p1ZcBMoED/xiVTfwGUYvqH7q0b
+3vBjzNlosKUzZ8oCdnvQRX4mdFoJ+oJU0+QLMapVYXiIVLClZ+nGUvUM2On0JhGl
+ff/D/h+BsnCVgkoQKVplWmUMurTEPp4ehs1SVSYYhLcA4s+JHcc=
+=USLZ
 -----END PGP SIGNATURE-----
