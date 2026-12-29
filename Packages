@@ -922,10 +922,10 @@ Conflicts: xfdashboard, xfdashboard-plugins
 Replaces: xfdashboard, xfdashboard-plugins
 Provides: xfdashboard
 Filename: ./desert-xfdashboard_6.0_amd.deb
-Size: 35506
-MD5sum: 56229b02cd4fd968cb15bffadc3368c9
-SHA1: 991dcc91da61922ec763586c3566868653d38adc
-SHA256: 7f326a2651ab39f44aa5fcb065862ca764b297424c2deb8816839e1061af5ed6
+Size: 36120
+MD5sum: 4d9d3b3854f7d0e112306674d0831dfb
+SHA1: e1426ea8821c1446d20c540bb80e33260cad17cf
+SHA256: 24a554866cd856d2e09e13c550ae0ed939766648406543124fcc50779aba8b80
 Section: x11
 Priority: optional
 Description: Overview and workspace manager for DESERT OS
