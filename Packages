@@ -489,10 +489,10 @@ Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 328
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6, apt
 Filename: ./desert-menu-plugins_6.0_amd64.deb
-Size: 37628
-MD5sum: c28a6bfb706e88a233123fc3bee5f1f3
-SHA1: f4589c700123649285405a12e38ff715c2ef9918
-SHA256: ef9674f78035a8def4e4f984d1ddb5d7525753a32e165ff6bc08b5368c3ec4b5
+Size: 37704
+MD5sum: b8b91ff61f4ab4371b3687becb2f8d72
+SHA1: 5cda7fbf4f1ebef5a22c685caffe90efb4e36712
+SHA256: 751f0faaf5bc6286dc4b0eebb5819a7db49849faeb7b0cbd3357d52471ab3f84
 Section: x11
 Priority: optional
 Description: Custom application menu and system plugins for XFCE panel
