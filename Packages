@@ -155,10 +155,10 @@ Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libg
 Recommends: desert-sounds, xfconf
 Suggests: flatpak
 Filename: ./desert-cleaner_6.0_amd64.deb
-Size: 35686
-MD5sum: 56cf7d3c008af6ba5c98a0fb3a84f6cd
-SHA1: d4a317cc2e96d520417ac188052038d6121b687d
-SHA256: 83bf9c8da89e2c7e669c4b1202086346fc06de4b99475fe473cae7ff69d2f7a7
+Size: 35648
+MD5sum: 0c21172c081225ceab9861eb70804eb6
+SHA1: 0de12e1133c0dcc22dfaa669a6839abb07965687
+SHA256: fabd71db70926161efddc03c25bdedc09f0b8c3cf9f19ac77fd6c68a475292df
 Section: utils
 Priority: optional
 Description: Advanced system cleaning utility for DESERT OS Linux
@@ -647,10 +647,10 @@ Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 11420
 Depends: libc6, libcairo2, libgdk-pixbuf-2.0-0, libglib2.0-0t64 | libglib2.0-0, libgtk-3-0t64 | libgtk-3-0, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-gl | gstreamer1.0-x, gstreamer1.0-libav, xfconf, xfce4-panel, x11-xserver-utils, pulseaudio-utils, libnotify-bin, polkitd | policykit-1, libglib2.0-bin, ffmpeg, mpv, alsa-utils, psmisc, plymouth, desert-xfdashboard, xfce4-clipman, xfce4-clipman-plugin
 Filename: ./desert-settings_6.0_amd64.deb
-Size: 3720680
-MD5sum: feef53dc05957f7c540ec8224413b713
-SHA1: 8f083c31b0d5375e7da1bd07db9824b37ab71434
-SHA256: 4de4ec0432f047c2d5badd127b72919e41c461cb4af6f2516ba54b77d7bcc000
+Size: 3720778
+MD5sum: e0209a554201ed9de1c486cca8e09e94
+SHA1: ddc5d888ebf77b2cdf7ac6db01f44511fafa6a6e
+SHA256: 4447068dfaf65ea8cc72c7a49ddf6e8ca0d4213ecc591eca250c32a73c86a66d
 Section: utils
 Priority: optional
 Description: System settings center for DESERT OS
