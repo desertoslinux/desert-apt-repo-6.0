@@ -673,32 +673,6 @@ Description: System settings center for DESERT OS
   - Tweaks: Widgets, startup sound effects, dynamic workspaces, apps blur,
     and switch compositors (Picom/XFWM4) on the fly.
 
-Package: desert-snap-layouts
-Version: 6.0
-Architecture: amd64
-Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 37
-Depends: libc6, libgtk-3-0, libwnck-3-0, libgdk-pixbuf-2.0-0, libglib2.0-0, libx11-6, wmctrl, x11-utils
-Filename: ./desert-snap-layouts_6.0_amd64.deb
-Size: 9766
-MD5sum: 000bb4e1912ce41bb7faa3fa03159a6b
-SHA1: 8c2522ce3be090e4aaa7803e80baa57f6f19878e
-SHA256: 717e191f57a06068dddf7e04fd4fab16379ed02ae6b27a83b64b1efa96b0860d
-Section: x11
-Priority: optional
-Description: Smart window snapping assistant for DESERT OS
- DESERT Snap Layouts is an intelligent window tiling and positioning
- assistant designed specifically for XFCE desktop environment in DESERT OS.
- .
- Key features:
-  * Interactive snap layout selector popup triggered by hovering near window controls.
-  * Live visual preview of window placement on screen.
-  * Full awareness of dynamic workarea boundaries and XFCE panels.
-  * Accurate 10px margin calculations with native support for both CSD (GTK/GNOME)
-    and SSD (Xfwm4) window decorations.
-  * Automatic detection and ignoring of borderless custom application frames.
-  * High-performance lightweight core written natively in C.
-
 Package: desert-snapshots
 Version: 6.0
 Architecture: amd64
