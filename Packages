@@ -44,13 +44,13 @@ Package: desert-app-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 184
+Installed-Size: 136
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6
 Filename: ./desert-app-plugins_6.0_amd64.deb
-Size: 36996
-MD5sum: 5f0692eae904a087bacab9f86c110cea
-SHA1: 5c10c42fd1dcef763d72fc133530968d4397c71d
-SHA256: 4027f5bfcf739944b5bdf784074498ec978fbf5b3f777bc7d581249647e95d0a
+Size: 36960
+MD5sum: f04624d23f6e3c7f0bd782487aab1f75
+SHA1: 549ef7edda3731a58f0cc9c94019f1f34511602d
+SHA256: 42cb54ac139b3a45944fc07e72ac11d4300aef5f6a0ba566a51b1007662b76a2
 Section: x11
 Priority: optional
 Description: Application launcher plugin for the XFCE panel
@@ -486,13 +486,13 @@ Package: desert-menu-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 328
+Installed-Size: 172
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6, apt
 Filename: ./desert-menu-plugins_6.0_amd64.deb
-Size: 37704
-MD5sum: b8b91ff61f4ab4371b3687becb2f8d72
-SHA1: 5cda7fbf4f1ebef5a22c685caffe90efb4e36712
-SHA256: 751f0faaf5bc6286dc4b0eebb5819a7db49849faeb7b0cbd3357d52471ab3f84
+Size: 37418
+MD5sum: b8ee9d29cb30e55267c8ad8356702e3e
+SHA1: 5a20112a658f8903b83f2ba8666ee4cec4a64026
+SHA256: 05a740c32ea92c61e4ddfa4254f7d47ce8d7213cd69d9957d80f39ebf38e255f
 Section: x11
 Priority: optional
 Description: Custom application menu and system plugins for XFCE panel
@@ -621,14 +621,14 @@ Package: desert-screenshot
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 176
+Installed-Size: 152
 Depends: libc6, libgtk-3-0t64 | libgtk-3-0, libwnck-3-0, libx11-6, libxfixes3, libcairo2, libgdk-pixbuf-2.0-0
 Recommends: ffmpeg, xclip, libnotify-bin, pulseaudio-utils, alsa-utils
 Filename: ./desert-screenshot_6.0_amd64.deb
-Size: 47272
-MD5sum: f7d3ceedafaa0c0ff424ff2bcec3ba6d
-SHA1: e8e795f777b46b928513f74a3f613713e005d14d
-SHA256: 0beac4f973f99c0d77401c15201f8e102e152c2f18ce9966b11a4ade72cabf0f
+Size: 47286
+MD5sum: 106e8067e5183c9dcdd028b0f468f8cb
+SHA1: 51e3e5c9a7fc51022de00cb3c704fcd1bf5dbeef
+SHA256: ab5b7da7d0027e93655df689aec7016d5b918a5d9faf738789c1663ef53fa86f
 Section: utils
 Priority: optional
 Description: Native screenshot and screen recording utility for DESERT OS
@@ -1328,10 +1328,10 @@ Conflicts: desert-tile-tray
 Replaces: desert-tile-tray
 Provides: x-window-manager
 Filename: ./xfwm4_6.0_amd64.deb
-Size: 1743356
-MD5sum: 01d133eb040469d4025a9b8d08130c50
-SHA1: 3c3ec3204bab467a24452d188eeff58532c9ccfd
-SHA256: 8a0cf021acea2088d5f619f3a69af1f75178e9f0f9fd36d79bf78021a6613aca
+Size: 1743728
+MD5sum: 97b9fe6019e455101f637b2e936340f2
+SHA1: 2ef0f3ffb476be2bb2ac26ab903847f5bbe489f1
+SHA256: b71dadcdd031b3d0da3d60bffa796ee5549a706e6a21a2e958ed03c01ba7a1c9
 Section: xfce
 Priority: optional
 Homepage: https://docs.xfce.org/xfce/xfwm4/start
