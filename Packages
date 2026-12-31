@@ -1084,14 +1084,14 @@ Source: xfce4-panel
 Version: 6.0
 Architecture: amd64
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 676
+Installed-Size: 675
 Depends: gir1.2-libxfce4panel-2.0 (= 6.0), libglib2.0-dev, libgtk-3-dev, libgtk-layer-shell-dev, libxfce4panel-2.0-4 (= 6.0), libxfce4util-dev, gir1.2-gio-2.0-dev, gir1.2-glib-2.0-dev, gir1.2-gobject-2.0-dev, gir1.2-gtk-3.0-dev, gir1.2-libxfce4util-1.0-dev
 Provides: gir1.2-libxfce4panel-2.0-dev (= 6.0)
 Filename: ./libxfce4panel-2.0-dev_6.0_amd64.deb
-Size: 86594
-MD5sum: 95e0fe791f649ec0790cc9f275926f16
-SHA1: 9edab52cc7ee21617cf2e30dcfa9b4cd7de9af8d
-SHA256: f0d1565a1a7676224370a3535ac1cb6fe5476d123d7203f25fa66d3a1472136b
+Size: 86702
+MD5sum: 4208540866490c1520547d423d6c13e4
+SHA1: 553e7803a440b4561d38e315d08b488153700361
+SHA256: 2768cd96385d5068f2643db919fe36c4687735e1f8f6543cdc3df2d8d2e1a843
 Section: libdevel
 Priority: optional
 Homepage: https://docs.xfce.org/xfce/xfce4-panel/start
@@ -1256,10 +1256,10 @@ Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
 Installed-Size: 6597
 Depends: exo-utils, libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.34), libcairo2 (>= 1.10.0), libdbusmenu-gtk3-4 (>= 0.4.2), libexo-2-0 (>= 0.11.0), libgarcon-1-0 (>= 4.17.0), libgarcon-gtk3-1-0 (>= 4.17.0), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0t64 (>= 2.70.0), libgtk-3-0t64 (>= 3.22.29), libgtk-layer-shell0 (>= 0.6.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libwayland-client0 (>= 1.20.0), libwnck-3-0 (>= 43.0), libx11-6, libxext6, libxfce4panel-2.0-4 (>= 4.20.3), libxfce4ui-2-0 (>= 4.17.2), libxfce4util7 (>= 4.17.2), libxfce4windowing-0-0 (>= 4.20.1), libxfconf-0-3 (>= 4.12.1)
 Filename: ./xfce4-panel_6.0_amd64.deb
-Size: 913358
-MD5sum: af503404244d8a2be4dc63d818b788ce
-SHA1: 794e451a7375f98636e71e586f14ed22cd5babe8
-SHA256: 00a84fa491da9aac41d0a5818936bc4758ed83570c2df2bf81fe89f9d72d4635
+Size: 915020
+MD5sum: b819053b00c766c54535e71555161a9a
+SHA1: 0f3fd04aa09afda04f5dc0fe5a06e1db61932ecf
+SHA256: a7a96155e66f948c1818e35c67a092a6d494b9609047e956a6147f77b3659fc7
 Section: xfce
 Priority: optional
 Homepage: https://docs.xfce.org/xfce/xfce4-panel/start
