@@ -1256,10 +1256,10 @@ Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
 Installed-Size: 6597
 Depends: exo-utils, libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.34), libcairo2 (>= 1.10.0), libdbusmenu-gtk3-4 (>= 0.4.2), libexo-2-0 (>= 0.11.0), libgarcon-1-0 (>= 4.17.0), libgarcon-gtk3-1-0 (>= 4.17.0), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0t64 (>= 2.70.0), libgtk-3-0t64 (>= 3.22.29), libgtk-layer-shell0 (>= 0.6.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libwayland-client0 (>= 1.20.0), libwnck-3-0 (>= 43.0), libx11-6, libxext6, libxfce4panel-2.0-4 (>= 4.20.3), libxfce4ui-2-0 (>= 4.17.2), libxfce4util7 (>= 4.17.2), libxfce4windowing-0-0 (>= 4.20.1), libxfconf-0-3 (>= 4.12.1)
 Filename: ./xfce4-panel_6.0_amd64.deb
-Size: 915250
-MD5sum: a2fb648131e3cc7c27b77d32aa14d105
-SHA1: 400c980689c09cad1ea6ae08fe8002854cec6df4
-SHA256: 4e6a6ab73e0835c0b331b4a79d16bb096a39910c8973c761e20e595d46c9126b
+Size: 915264
+MD5sum: 6eb7607979b1d2f477465e1013e62d43
+SHA1: b4c4c63b46e5ced3cb36ded0ce7e14d12ddf25ff
+SHA256: bc956ff815a00615286a95ea40d111fd4151280424ac6f693ed8137f06f669e3
 Section: xfce
 Priority: optional
 Homepage: https://docs.xfce.org/xfce/xfce4-panel/start
