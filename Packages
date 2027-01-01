@@ -44,13 +44,13 @@ Package: desert-app-plugins
 Version: 6.0
 Architecture: amd64
 Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
-Installed-Size: 136
+Installed-Size: 140
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6
 Filename: ./desert-app-plugins_6.0_amd64.deb
-Size: 36960
-MD5sum: f04624d23f6e3c7f0bd782487aab1f75
-SHA1: 549ef7edda3731a58f0cc9c94019f1f34511602d
-SHA256: 42cb54ac139b3a45944fc07e72ac11d4300aef5f6a0ba566a51b1007662b76a2
+Size: 37944
+MD5sum: c1007247a897a171d30b41235066f3a2
+SHA1: a52395de019ad2ddd8f4972f2a5d4d547c679bf8
+SHA256: 5319b7c724e5b962d385a7f2e6a850b82096c712724ba79307d3dfdc01145543
 Section: x11
 Priority: optional
 Description: Application launcher plugin for the XFCE panel
@@ -1238,10 +1238,10 @@ Maintainer: Yaroslav Kernitskiy <yaroslavsadova1@gmail.com>
 Installed-Size: 6296
 Depends: xfce4-panel, libxfce4panel-2.0-4, libxfce4windowing-0-0, libxfce4ui-2-0, libcairo2
 Filename: ./xfce4-docklike-plugin_6.0_amd64.deb
-Size: 1663966
-MD5sum: 4313916c00d57264ff793d9fb99eda57
-SHA1: 88d5ea6eae74cf908efbc5a3245d8f9269c67363
-SHA256: adb85a0a4326fd1587f66445a135dd9b5f1f6156cc9d35843b67beb71de3c05f
+Size: 1683080
+MD5sum: 05e901cbb8adca38b7e7894c681b3b6f
+SHA1: 4a443f37a77e7942bd78170a414d3c1d3906550a
+SHA256: 3cd372a22bd4f61d2039903e926e94ca435944bcaf20c2cc273e63d2f7a273d4
 Section: xfce
 Priority: optional
 Description: Modern macOS-style docklike taskbar plugin for Xfce panel
@@ -1256,10 +1256,10 @@ Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
 Installed-Size: 6597
 Depends: exo-utils, libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.34), libcairo2 (>= 1.10.0), libdbusmenu-gtk3-4 (>= 0.4.2), libexo-2-0 (>= 0.11.0), libgarcon-1-0 (>= 4.17.0), libgarcon-gtk3-1-0 (>= 4.17.0), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0t64 (>= 2.70.0), libgtk-3-0t64 (>= 3.22.29), libgtk-layer-shell0 (>= 0.6.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libwayland-client0 (>= 1.20.0), libwnck-3-0 (>= 43.0), libx11-6, libxext6, libxfce4panel-2.0-4 (>= 4.20.3), libxfce4ui-2-0 (>= 4.17.2), libxfce4util7 (>= 4.17.2), libxfce4windowing-0-0 (>= 4.20.1), libxfconf-0-3 (>= 4.12.1)
 Filename: ./xfce4-panel_6.0_amd64.deb
-Size: 915020
-MD5sum: b819053b00c766c54535e71555161a9a
-SHA1: 0f3fd04aa09afda04f5dc0fe5a06e1db61932ecf
-SHA256: a7a96155e66f948c1818e35c67a092a6d494b9609047e956a6147f77b3659fc7
+Size: 915722
+MD5sum: 444e0bf4b32e73608e4019bf6480f439
+SHA1: 33261073bb3b26383db51041c4caba99ae1eeae6
+SHA256: 5b5b2ba2cc565e25f4e21ef66550fb7ac16847f0d72f8ec69676b8061b7a923b
 Section: xfce
 Priority: optional
 Homepage: https://docs.xfce.org/xfce/xfce4-panel/start
@@ -1328,10 +1328,10 @@ Conflicts: desert-tile-tray
 Replaces: desert-tile-tray
 Provides: x-window-manager
 Filename: ./xfwm4_6.0_amd64.deb
-Size: 1743728
-MD5sum: 97b9fe6019e455101f637b2e936340f2
-SHA1: 2ef0f3ffb476be2bb2ac26ab903847f5bbe489f1
-SHA256: b71dadcdd031b3d0da3d60bffa796ee5549a706e6a21a2e958ed03c01ba7a1c9
+Size: 1743680
+MD5sum: 77abb747c25b162a34d5b14a437e520c
+SHA1: 440c8371469aee0b640d3f881bfd4ee281b27a83
+SHA256: 0778fc52add186265fe2740b6facdb175c8ad4d9a25551ca2b777d588874c58a
 Section: xfce
 Priority: optional
 Homepage: https://docs.xfce.org/xfce/xfwm4/start
