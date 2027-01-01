@@ -546,10 +546,10 @@ Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 172
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6, apt
 Filename: ./desert-menu-plugins_6.0_amd64.deb
-Size: 37486
-MD5sum: 9f219a51027741ad89867a2262966200
-SHA1: dddc44cb838eaebd6e60a435aedceca7ba0971c1
-SHA256: 527aee1deb03059c851c1a51465352d9ca6620e450550501af69235429700d14
+Size: 37560
+MD5sum: 553e362656e67deff1b656d9a567bfa0
+SHA1: 1a1c4bc1ddcdfd2d593b26697cade189522b0e9a
+SHA256: 9343ca5442638e158fec394613fa5516294233cd303c4c6f63c57ad4ee6e41ef
 Section: x11
 Priority: optional
 Description: Custom application menu and system plugins for XFCE panel
@@ -1496,10 +1496,10 @@ Conflicts: desert-tile-tray
 Replaces: desert-tile-tray
 Provides: x-window-manager
 Filename: ./xfwm4_6.0_amd64.deb
-Size: 1743872
-MD5sum: 200c164708c34310fc11f0985011e87c
-SHA1: 4d55327c507d4afbbc672426b82998298f175184
-SHA256: 2e6474781a8e6a30c8bdab616eb2d5cbfaaa0cbbdbfa4d34f80b7ef783c5a2d0
+Size: 1743992
+MD5sum: 0b8bf7be102d8605dac2cadfc2deda67
+SHA1: ecf2887a7bd49189c27d50dcbbcbba0aafd9c74e
+SHA256: fc7ade3bde630b2826419938374659532bdbb4593c93de1fad97d939f2250d90
 Section: xfce
 Priority: optional
 Homepage: https://docs.xfce.org/xfce/xfwm4/start
