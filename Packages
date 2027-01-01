@@ -1,3 +1,60 @@
+Package: appmenu-gtk-module-common
+Source: appmenu-gtk-module
+Version: 1:6.0
+Architecture: all
+Maintainer: Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>
+Installed-Size: 21
+Depends: dconf-gsettings-backend | gsettings-backend, libglib2.0-bin
+Filename: ./appmenu-gtk-module-common_6.0_all.deb
+Size: 4880
+MD5sum: f70c96de04dbdef7e6e0b711fc11a993
+SHA1: f77e702f28e23ac9edf6a9055a50d11e84861f4a
+SHA256: d6c5706c1c12d0f631bb55237b8f4f9561e2077e614c82d5518bd50dcd4dcf77
+Section: libs
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://github.com/rilian-la-te/vala-panel-appmenu/tree/master/subprojects/appmenu-gtk-module
+Description: Common files for GtkMenuShell D-Bus exporter
+ GTK+ module for exporting old-style menus as GMenuModels.
+ .
+ Many applications implement menus as GtkMenuShells and GtkMenuItems and
+ aren't looking to migrate to the newer GMenuModel API.
+ .
+ The AppMenu GTK+ module watches for these types of menus and exports the
+ appropriate GMenuModel implementation.
+ .
+ This package contains common data files of the actual appmenu module.
+
+Package: appmenu-gtk3-module
+Source: appmenu-gtk-module
+Version: 1:6.0
+Architecture: amd64
+Maintainer: Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>
+Installed-Size: 58
+Depends: libappmenu-gtk3-parser0 (>= 1:6.0), libc6 (>= 2.4), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.22.0), appmenu-gtk-module-common (>= 1:6.0)
+Conflicts: appmenu-gtk3
+Replaces: appmenu-gtk3
+Provides: appmenu-gtk3
+Filename: ./appmenu-gtk3-module_6.0_amd64.deb
+Size: 15638
+MD5sum: 5b258a4cc36901d2d6279d4ad1e1a3e5
+SHA1: 66ba6614c1a46b0fbf78cf77835bc2147a596171
+SHA256: 016dfe603dbe419b74fde86b4668a9588d2078462de88b1545388c968f7f45be
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/rilian-la-te/vala-panel-appmenu/tree/master/subprojects/appmenu-gtk-module
+Description: GtkMenuShell D-Bus exporter (GTK+3.0)
+ GTK+ module for exporting old-style menus as GMenuModels.
+ .
+ Many applications implement menus as GtkMenuShells and GtkMenuItems and
+ aren't looking to migrate to the newer GMenuModel API.
+ .
+ The AppMenu GTK+ module watches for these types of menus and exports the
+ appropriate GMenuModel implementation.
+ .
+ This package contains the GTK+3.0 AppMenu module.
+
 Package: base-files
 Version: 14ubuntu6.5desert6.0
 Architecture: amd64
@@ -365,10 +422,10 @@ Installed-Size: 304
 Depends: libc6, libglib2.0-0t64 | libglib2.0-0, libgtk-3-0t64 | libgtk-3-0, libwnck-3-0, libxfce4panel-2.0-4, libx11-6, libxtst6, xfce4-panel
 Recommends: appmenu-gtk2-module, appmenu-gtk3-module
 Filename: ./desert-global-menu-plugins_6.0_amd64.deb
-Size: 29156
-MD5sum: 846f6d6130a20960ca0f69039b0c4321
-SHA1: e922a904fbe4af1ed51f7915293707017a32fdee
-SHA256: f205147d54a79d9df05a96cc2eababefe6430d14c052abb87e59f33ea910e87b
+Size: 29914
+MD5sum: 7d72702f7377cd839b9c5b1ede399a47
+SHA1: 09fdace0509c62bf682fb25ff90267aef392a7bf
+SHA256: 7bc8476b6e4a049aa779eb5c6a159ad078bdb5f35c2426a2434b24abd3648c99
 Section: x11
 Priority: optional
 Description: Global menu for panel XFCE.
@@ -489,10 +546,10 @@ Maintainer: Kernitskiy Yaroslav <yaroslavsadova1@gmail.com>
 Installed-Size: 172
 Depends: libgtk-3-0t64, libxfce4panel-2.0-4, libglib2.0-0t64, libc6, apt
 Filename: ./desert-menu-plugins_6.0_amd64.deb
-Size: 37418
-MD5sum: b8ee9d29cb30e55267c8ad8356702e3e
-SHA1: 5a20112a658f8903b83f2ba8666ee4cec4a64026
-SHA256: 05a740c32ea92c61e4ddfa4254f7d47ce8d7213cd69d9957d80f39ebf38e255f
+Size: 37440
+MD5sum: 4c0c85a48801644daa83e6800e1e741d
+SHA1: 17b226164f952faea15eb65119e79e5165b92d08
+SHA256: 0ed39a4cf9cf2a0c215b6353c9d6923d01fa1549bd0322a854103e2c08f2e42f
 Section: x11
 Priority: optional
 Description: Custom application menu and system plugins for XFCE panel
@@ -968,6 +1025,88 @@ Description: Typelib file for thunar
  .
  This package provides the introspection data for thunar.
 
+Package: libappmenu-gtk-parser-dev-common
+Source: appmenu-gtk-module
+Version: 1:6.0
+Architecture: all
+Maintainer: Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>
+Installed-Size: 18
+Filename: ./libappmenu-gtk-parser-dev-common_6.0_all.deb
+Size: 4452
+MD5sum: 5f5ec4a085118f437330a1bf3657186d
+SHA1: 7e64b6df8b41ffd0bf89b31d44a217d97f310b8a
+SHA256: 9eb6dc618ac1f886437864bbf335835e3f099dca666329eb66cffeb66c3c6e31
+Section: libdevel
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://github.com/rilian-la-te/vala-panel-appmenu/tree/master/subprojects/appmenu-gtk-module
+Description: Common header files for GtkMenuShell to GMenuModel parser
+ GTK+ module for exporting old-style menus as GMenuModels.
+ .
+ Many applications implement menus as GtkMenuShells and GtkMenuItems and
+ aren't looking to migrate to the newer GMenuModel API.
+ .
+ The AppMenu GTK+ module watches for these types of menus and exports the
+ appropriate GMenuModel implementation.
+ .
+ This package contains common header files.
+
+Package: libappmenu-gtk3-parser-dev
+Source: appmenu-gtk-module
+Version: 1:6.0
+Architecture: amd64
+Maintainer: Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>
+Installed-Size: 16
+Depends: libgtk-3-dev (>= 3.2.0), libappmenu-gtk-parser-dev-common (>= 1:6.0), libappmenu-gtk3-parser0 (= 1:6.0)
+Filename: ./libappmenu-gtk3-parser-dev_6.0_amd64.deb
+Size: 3812
+MD5sum: 93d63f3ac4a767719d3c5097df474c36
+SHA1: e99ff48957721cc0ce34dd511124873501c7a2d8
+SHA256: 67815e119a4d6bd3a37c937485d4e4e96cd2f2d68b0f4357b4252330a7aab7a2
+Section: libdevel
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/rilian-la-te/vala-panel-appmenu/tree/master/subprojects/appmenu-gtk-module
+Description: GtkMenuShell to GMenuModel parser (GTK+3.0 development files)
+ GTK+ module for exporting old-style menus as GMenuModels.
+ .
+ Many applications implement menus as GtkMenuShells and GtkMenuItems and
+ aren't looking to migrate to the newer GMenuModel API.
+ .
+ The AppMenu GTK+ module watches for these types of menus and exports the
+ appropriate GMenuModel implementation.
+ .
+ This package contains GTK+ 3 pkg-config files and library headers
+ for libappmenu-gtk3-parser0.
+
+Package: libappmenu-gtk3-parser0
+Source: appmenu-gtk-module
+Version: 1:6.0
+Architecture: amd64
+Maintainer: Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>
+Installed-Size: 87
+Depends: libc6 (>= 2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.22.0)
+Filename: ./libappmenu-gtk3-parser0_6.0_amd64.deb
+Size: 25336
+MD5sum: 34fbe66fc455aef857ac702bf37460ff
+SHA1: 37e0ba5b298fc28eb916cb66645e1aa43a7e6d04
+SHA256: 6d68caff2233d7f6b7a7e71dd1c629ab1bad41d39048a6b176800af945d9f8b9
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/rilian-la-te/vala-panel-appmenu/tree/master/subprojects/appmenu-gtk-module
+Description: GtkMenuShell to GMenuModel parser (GTK+3.0)
+ GTK+ module for exporting old-style menus as GMenuModels.
+ .
+ Many applications implement menus as GtkMenuShells and GtkMenuItems and
+ aren't looking to migrate to the newer GMenuModel API.
+ .
+ The AppMenu GTK+ module watches for these types of menus and exports the
+ appropriate GMenuModel implementation.
+ .
+ This library converts GtkMenuShells into GMenuModels for GTK+3.0
+ applications.
+
 Package: libgbinder
 Version: 1.1.43
 Architecture: amd64
@@ -1267,6 +1406,35 @@ Description: panel for Xfce4 desktop environment
  This is the panel provided by the Xfce4 desktop project.  If you want a
  multi-functional panel that can even handle plugins and the like, xfce4-panel
  might be worth a try.
+
+Package: xfce4-windowck-plugin
+Version: 1:6.0
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 552
+Depends: libc6 (>= 2.4), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.42.0), libgtk-3-0t64 (>= 3.22.0), libpango-1.0-0 (>= 1.14.0), libwnck-3-0 (>= 3.22.0), libxfce4panel-2.0-4 (>= 4.14.0), libxfce4ui-2-0 (>= 4.15.2), libxfce4util7 (>= 4.14.0), libxfconf-0-3 (>= 4.14.0)
+Filename: ./xfce4-windowck-plugin_6.0_amd64.deb
+Size: 74576
+MD5sum: 3e9169f7c45043094e0dec5d570edf3e
+SHA1: 70ea1571bc5c0eec2a71b869a0dd467b4bdb947b
+SHA256: 4cef7ce935e297ccc2092ef8c16df9bc90a3d256b983b45f57f78fc59e66ecd8
+Section: xfce
+Priority: optional
+Multi-Arch: same
+Homepage: https://docs.xfce.org/panel-plugins/xfce4-windowck-plugin/start
+Description: window buttons, title & menu on Xfce panel
+ This plugin allows adding buttons, title and menu for either active or
+ maximized windows to the panel, separately.
+ .
+ Original plugin's features:
+  * Three separate plugins that can individually be set to appear for either
+    active or maximized windows.
+  * Allow window actions on button and title clicks
+    (activate, (un)maximize, close).
+  * Allow window action menu on left button click.
+  * Title formatting options.
+  * Xfwm4/Unity theming support for buttons.
+Original-Maintainer: Akbarkhon Variskhanov <akbarkhon.variskhanov@gmail.com>
 
 Package: xfdesktop4
 Version: 6.0
